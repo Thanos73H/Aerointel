@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:59:51Z",
+ "generated": "2026-12-12T23:50:10Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-11T21:01:42Z",
    "error": null,
-   "ms": 241
+   "ms": 532
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-12T02:01:21Z",
    "error": null,
-   "ms": 141
+   "ms": 95
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-11T22:27:00Z",
    "error": null,
-   "ms": 272
+   "ms": 254
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-12T02:48:12Z",
    "error": null,
-   "ms": 557
+   "ms": 299
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-11T14:17:38Z",
    "error": null,
-   "ms": 154
+   "ms": 103
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-11T22:05:00Z",
    "error": null,
-   "ms": 236
+   "ms": 211
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-11T08:30:45Z",
    "error": null,
-   "ms": 360
+   "ms": 266
   },
   {
    "id": "rand",
@@ -244,23 +244,23 @@
    "count": 6,
    "latest": "2026-12-09T13:00:00Z",
    "error": null,
-   "ms": 224
+   "ms": 234
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-12T07:00:26Z",
+   "latest": "2026-12-12T13:37:53Z",
    "error": null,
-   "ms": 791
+   "ms": 884
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-10T11:25:46Z",
+   "latest": "2026-12-11T22:24:34Z",
    "error": null,
-   "ms": 87
+   "ms": 111
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-11T00:00:00Z",
    "error": null,
-   "ms": 215
+   "ms": 394
   },
   {
    "id": "eurosd",
@@ -276,35 +276,40 @@
    "count": 6,
    "latest": "2026-12-08T11:21:26Z",
    "error": null,
-   "ms": 431
+   "ms": 494
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-12T07:37:30Z",
+   "latest": "2026-12-12T12:19:57Z",
    "error": null,
-   "ms": 734
+   "ms": 750
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-11T18:34:54Z",
+   "latest": "2026-12-12T17:51:11Z",
    "error": null,
-   "ms": 1472
+   "ms": 2099
   }
  ],
  "trending": [
   {
-   "term": "F-16",
-   "n": 6,
-   "sources": 4
+   "term": "USAF",
+   "n": 4,
+   "sources": 3
   },
   {
    "term": "Typhoon",
    "n": 4,
    "sources": 3
+  },
+  {
+   "term": "F-16",
+   "n": 4,
+   "sources": 4
   },
   {
    "term": "China",
@@ -315,14 +320,137 @@
    "term": "BAE",
    "n": 4,
    "sources": 3
-  },
-  {
-   "term": "USAF",
-   "n": 3,
-   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "İran: ABD’ye ait MQ-9 tipi İHA düşürüldü",
+   "link": "https://defensehere.com/tr/iran-abdye-ait-mq-9-tipi-iha-dusuruldu/",
+   "date": "2026-12-12T17:51:11Z",
+   "desc": "İran Devrim Muhafızları Ordusu, ülkenin güneyindeki Buşehr eyaletinde ABD’ye ait MQ-9 tipi insansız hava aracının (İHA) düşürüldüğünü duyurdu. Devrim Muhafızları Ordusu tarafından yapılan yazılı açıklamada, ABD’ye ait MQ",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HZWgZ8wWIAAhGEi.jpeg",
+   "source": "defensehere"
+  },
+  {
+   "title": "Cumhurbaşkanı Erdoğan, Suudi Arabistan Savunma Bakanı’nı kabul etti",
+   "link": "https://defensehere.com/tr/cumhurbaskani-erdogan-suudi-arabistan-savunma-bakanini-kabul-etti/",
+   "date": "2026-12-12T17:05:30Z",
+   "desc": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suudi Arabistan Savunma Bakanı Prens Halid bin Selman bin Abdulaziz El Suud’u kabul etti. Cumhurbaşkanlığı Dolmabahçe Çalışma Ofisi’nde basına kapalı gerçekleştirilen kabulde, Savunma ",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261212-43342665-43342662-MILLI_SAVUNMA_BAKANI_GULER_SUUDI_ARABISTAN_SAVUNMA_BAKANI_EL_SUUDLA_GORUSTU.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "SAHA MBA katılımcıları Gaziantepli sanayicilerle bir araya geldi",
+   "link": "https://defensehere.com/tr/saha-mba-katilimcilari-gaziantepli-sanayicilerle-bir-araya-geldi/",
+   "date": "2026-12-12T14:18:12Z",
+   "desc": "Gaziantep Sanayi Odası ile SAHA İstanbul iş birliğinde düzenlenen SAHA MBA Sektör Buluşması Programı’nda, Gaziantep sanayiinin savunma sanayii ekosistemine entegrasyonu, dijital dönüşüm ve nitelikli iş gücü konuları ele ",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HZVrTtSWsAAmsLD.webp",
+   "source": "defensehere"
+  },
+  {
+   "title": "Yunanistan silahlı kuvvetlerini yeniden yapılandırıyor: 56 birlik ve 126 tesis kapatılacak",
+   "link": "https://defensehere.com/tr/yunanistan-silahli-kuvvetlerini-yeniden-yapilandiriyor-56-birlik-ve-126-tesis-kapatilacak/",
+   "date": "2026-12-12T14:06:26Z",
+   "desc": "Yunanistan Hükümet Ulusal Güvenlik Konseyi, silahlı kuvvetlerin yeniden yapılandırılmasını ve yeni silahlanma programlarını onayladı. 2030 Ajandası kapsamında 56 birlik ve 126 tesis kapatılacak, 15 bin 300 personel yenid",
+   "img": "https://defensehere.com/wp-content/uploads/2026/08/F35-scaled.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "Defence Growth Board has no meetings scheduled",
+   "link": "https://ukdefencejournal.org.uk/defence-growth-board-has-no-meetings-scheduled/",
+   "date": "2026-12-12T13:37:53Z",
+   "desc": "The Defence Growth Board, created to give strategic oversight of defence-led economic growth across government, has no meetings currently scheduled, Luke Pollard has said, according to a written answer . Ben Obese-Jecty,",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Almanya’dan 3 Milyar Euroluk Dev Silah Paketi",
+   "link": "https://www.savunmasanayist.com/almanyadan-3-milyar-euroluk-dev-silah-paketi/",
+   "date": "2026-12-12T12:19:57Z",
+   "desc": "Alman parlamentosu, Alman Silahlı Kuvvetleri’nin ihtiyaçları kapsamında yaklaşık 3 milyar euro değerindeki askerî tedarik ve geliştirme projelerini onayladı. Paket kapsamında en büyük pay, Ukrayna’ya gönderilen füzelerin",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Patriot-GEM-T.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "CTech’in SecureARX teknolojisi geleceğin savaşlarında güvenli haberleşmenin anahtarı",
+   "link": "https://defensehere.com/tr/ctechin-securearx-teknolojisi-gelecegin-savaslarinda-guvenli-haberlesmenin-anahtari/",
+   "date": "2026-12-12T12:07:25Z",
+   "desc": "Güvenlik ve Strateji Uzmanı Dr. Eray Güçlüer, World of Türkiye’de yayımlanan “Geleceğin Savaşlarında İnsansız Sistemlerin Görünmeyen Gücü” başlıklı köşe yazısında ; insansız sistemlerde haberleşme güvenliğinin stratejik ",
+   "img": "https://defensehere.com/wp-content/uploads/2026/08/securearx-3600X1600-02-scaled.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "Army sniper rifle due out of service in twenty thirty",
+   "link": "https://ukdefencejournal.org.uk/army-sniper-rifle-due-out-of-service-in-twenty-thirty/",
+   "date": "2026-12-12T12:00:50Z",
+   "desc": "The L115A4 long-range rifle used by British snipers is planned to leave service in 2030, although the date could be extended if it remains effective, according to an answer given in Parliament . Luke Pollard, the Ministe",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Baltık ülkelerinden Rusya’ya karşı ortak savunma hattı: Hendekler, mayınlar ve beton engeller",
+   "link": "https://defensehere.com/tr/baltik-ulkelerinden-rusyaya-karsi-ortak-savunma-hatti-hendekler-mayinlar-ve-beton-engeller/",
+   "date": "2026-12-12T11:25:39Z",
+   "desc": "Estonya, Letonya ve Litvanya, Rusya ile olası bir çatışmaya karşı Baltık Savunma Hattı olarak adlandırılan ortak savunma projesini hayata geçirdi. Orta Avrupa Enstitüsü (EE) kaynaklı bilgilere göre proje, üç Baltık ülkes",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "TİKA’dan Kazakistan’daki gençlere robotik kodlama ve elektronik üretim desteği",
+   "link": "https://defensehere.com/tr/tikadan-kazakistandaki-genclere-robotik-kodlama-ve-elektronik-uretim-destegi/",
+   "date": "2026-12-12T09:21:30Z",
+   "desc": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA) , Kazakistan’da gençlerin teknoloji ve inovasyon alanındaki yetkinliklerini geliştirmek amacıyla Robotik Kodlama ve Elektronik Üretim Sınıfı kurdu. Projeyle 2 binde",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/HZQGJe5X0AApTk_.webp",
+   "source": "defensehere"
+  },
+  {
+   "title": "Storm Shadow supply for Ukraine sustainable, says Streeting",
+   "link": "https://ukdefencejournal.org.uk/storm-shadow-supply-for-ukraine-sustainable-says-streeting/",
+   "date": "2026-12-12T09:00:14Z",
+   "desc": "The new package of Storm Shadow cruise missiles for Ukraine can be sustained from British stockpiles, Defence Secretary Wes Streeting has told MPs, after the shadow Defence Secretary asked what would fill the gap left by",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Havacılıkta yapay zeka için 2027 ve 2028 dönemi öne çıkıyor",
+   "link": "https://defensehere.com/tr/havacilikta-yapay-zeka-icin-2027-ve-2028-donemi-one-cikiyor/",
+   "date": "2026-12-12T08:58:00Z",
+   "desc": "Uluslararası Hava Taşımacılığı Birliği (IATA) Bilgi ve Veri Yönetiminden Sorumlu Kıdemli Başkan Yardımcısı Kim Macaulay, havacılık sektöründe yapay zeka uygulamalarının 2027 ve 2028 yıllarında hız kazanmasının beklendiği",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Türkiye’de İHA pilotu sayısı 2 milyona yaklaştı",
+   "link": "https://defensehere.com/tr/turkiyede-iha-pilotu-sayisi-2-milyona-yaklasti/",
+   "date": "2026-12-12T08:20:28Z",
+   "desc": "Türkiye’de insansız hava araçlarına (İHA) yönelik ilgi artarken Sivil Havacılık Genel Müdürlüğü ne (SHGM) kayıtlı İHA Pilot Lisansı sahibi kişi sayısı 1 milyon 900 bin 448’e, İHA sayısı ise 96 bine ulaştı. Ulaştırma ve A",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Sırbistan’da Mühimmat Deposunda Patlama: Yüzlerce Yaralı",
+   "link": "https://www.savunmasanayist.com/sirbistanda-muhimmat-deposunda-patlama-yuzlerce-yarali/",
+   "date": "2026-12-12T08:15:01Z",
+   "desc": "Sırbistan’ın başkenti Belgrad yakınlarındaki savunma sanayii şirketi Prva Iskra-Namenska Proizvodnja’ya ait tesiste patlama meydana geldi. Şiddetli patlamanın ardından bölgede yangın çıktı. Olayda 11 kişi hayatını kaybet",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Sirbistan-patlama.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Katar ve Hollanda savunma işbirliği için üst düzey askeri komite kurdu",
+   "link": "https://defensehere.com/tr/katar-ve-hollanda-savunma-isbirligi-icin-ust-duzey-askeri-komite-kurdu/",
+   "date": "2026-12-12T08:09:02Z",
+   "desc": "Katar ve Hollanda arasında savunma alanındaki işbirliğini geliştirmek amacıyla üst düzey bir askeri komite kuruldu. Katar Dışişleri Bakanlığının yayımladığı ortak açıklamada, Hollanda Kralı Willem-Alexander’ın, Katar Emi",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Women’s body armour challenge not yet met, says minister",
+   "link": "https://ukdefencejournal.org.uk/womens-body-armour-challenge-not-yet-met-says-minister/",
+   "date": "2026-12-12T08:00:27Z",
+   "desc": "The Ministry of Defence has so far failed to meet the challenge of providing body armour designed for servicewomen, Calvin Bailey, the Minister for Veterans and People, has told MPs, according to Hansard . Speaking in a ",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "F-16’nın Arkasına Atış Yaptı: TOLUN F’den Türkiye’de Bir İlk",
    "link": "https://www.savunmasanayist.com/f-16nin-arkasina-atis-yapti-tolun-fden-turkiyede-bir-ilk/",
@@ -378,6 +506,14 @@
    "desc": "A classified version of the Pentagon’s long-awaited cybersecurity strategy received approval in recent weeks, according to a former defense official and a second source familiar with the matter. Its details have been gen",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/11/121126PentagonNG-1/large.jpg",
    "source": "defenseone"
+  },
+  {
+   "title": "USAF Awards Seven Contracts for MQ-9 Reaper Successor Program",
+   "link": "https://theaviationist.com/2026/12/11/usaf-contracts-mq-9-reaper-successor-mma/",
+   "date": "2026-12-11T22:24:34Z",
+   "desc": "Partnering with the Defense Innovation Unit, the Air Force has awarded contracts to seven companies to develop prototypes of low-cost, modular drones for ISR and strike that can also carry missiles like the JASSM and LRA",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/USAF-Reaper-Replacement-MMA-1-.jpg",
+   "source": "aviationist"
   },
   {
    "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
@@ -444,6 +580,14 @@
    "source": "breakingdefense"
   },
   {
+   "title": "German Pilots Fly F-35As for the First Time",
+   "link": "https://theaviationist.com/2026/12/11/german-pilots-fly-f-35as-for-the-first-time/",
+   "date": "2026-12-11T19:03:13Z",
+   "desc": "Two Luftwaffe pilots took to the skies in German F-35As at Ebbing ANGB following intensive simulator and theoretical training, just three months after the maiden flight of the first German F-35. German Air Force (Luftwaf",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Germany-F-35-Pilots-1.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "Procurement arm to cut another sixteen hundred staff",
    "link": "https://ukdefencejournal.org.uk/procurement-arm-to-cut-another-sixteen-hundred-staff/",
    "date": "2026-12-11T19:00:01Z",
@@ -458,14 +602,6 @@
    "desc": "While there aren’t hard plans to replace the current TLS Manpack solution, the Army is testing the waters to see what else might exist in industry.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/12/Army-TLS-Manpack-8771417-e1777477078340-1024x574.jpg",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Meteksan Savunma, Vietnamlı HITACO ile iş birliği anlaşması imzaladı",
-   "link": "https://defensehere.com/tr/meteksan-savunma-vietnamli-hitaco-ile-is-birligi-anlasmasi-imzaladi/",
-   "date": "2026-12-11T18:34:54Z",
-   "desc": "Meteksan Savunma, Vietnam Uluslararası Savunma Fuarı kapsamında Vietnam devlet şirketi HITACO ile İş Birliği Anlaşması imzaladı. Şirketin sosyal medya hesabından yapılan açıklamada, anlaşmayla Türkiye ve Vietnam arasında",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil",
@@ -548,6 +684,14 @@
    "source": "defensenews"
   },
   {
+   "title": "Northrop Grumman and the U.S. Air Force Complete SiAW Developmental Flight Test",
+   "link": "https://theaviationist.com/2026/12/11/siaw-developmental-flight-test/",
+   "date": "2026-12-11T15:05:04Z",
+   "desc": "The flight test demonstrated SiAW’s integrated performance and validated critical guidance, navigation and mission execution functions, which will provide the U.S. Air Force with next-generation strike capabilities. Nort",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/SiAW_Flight_Test2-e1797001439233.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
    "link": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
    "date": "2026-12-11T15:02:41Z",
@@ -580,28 +724,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "NATO jets to fly low-level training over Estonia",
-   "link": "https://ukdefencejournal.org.uk/nato-jets-to-fly-low-level-training-over-estonia/",
-   "date": "2026-12-11T14:00:55Z",
-   "desc": "NATO air defence aircraft based in the Baltic states will carry out training flights over Estonia from 7 to 13 December, including low flying and possibly supersonic flights, according to the Estonian Defence Forces . Th",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "From factory floor to front line: Super Intelligence scales when it’s trusted and secure",
    "link": "https://breakingdefense.com/2026/12/from-factory-floor-to-front-line-super-intelligence-scales-when-its-trusted-and-secure/",
    "date": "2026-12-11T13:54:00Z",
    "desc": "[Sponsored] Warfighter trust, data quality, and compute limits define whether SI becomes operational.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Breaking-Defense-Accenture-Gamechanger-featured-image-1-1024x576.png",
    "source": "breakingdefense"
-  },
-  {
-   "title": "NATO jets in Baltics scrambled five times in a week",
-   "link": "https://ukdefencejournal.org.uk/nato-jets-in-baltics-scrambled-five-times-in-a-week/",
-   "date": "2026-12-11T13:00:41Z",
-   "desc": "NATO fighters on the Baltic Air Policing mission scrambled five times to identify and escort aircraft breaking flight rules and flew one patrol along the border in Poland between 30 November and 6 December, according to ",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Estonia selects CSG to build nation’s explosives plant",
@@ -620,38 +748,6 @@
    "source": "airforcetech"
   },
   {
-   "title": "U.S. Marines hold live-fire range on USS Portland flight deck",
-   "link": "https://ukdefencejournal.org.uk/u-s-marines-hold-live-fire-range-on-uss-portland-flight-deck/",
-   "date": "2026-12-11T12:00:10Z",
-   "desc": "Marines from the 11th Marine Expeditionary Unit have carried out a live-fire range on the flight deck of the amphibious transport dock USS Portland while deployed with the Boxer Amphibious Ready Group in the US 7th Fleet",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Baltık ülkelerinden Rusya’ya karşı ortak savunma hattı: Hendekler, mayınlar ve beton engeller",
-   "link": "https://defensehere.com/tr/baltik-ulkelerinden-rusyaya-karsi-ortak-savunma-hatti-hendekler-mayinlar-ve-beton-engeller/",
-   "date": "2026-12-11T11:40:14Z",
-   "desc": "Estonya, Letonya ve Litvanya, Rusya ile olası bir çatışmaya karşı Baltık Savunma Hattı olarak adlandırılan ortak savunma projesini hayata geçirdi. Orta Avrupa Enstitüsü (EE) kaynaklı bilgilere göre proje, üç Baltık ülkes",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Türkiye’nin yapay zekası BİLGE kullanıma sunuldu: İşte özellikleri ve yol haritası",
-   "link": "https://defensehere.com/tr/turkiyenin-yapay-zekasi-bilge-kullanima-sunuldu-iste-ozellikleri-ve-yol-haritasi/",
-   "date": "2026-12-11T11:26:45Z",
-   "desc": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye’nin Türkçe büyük dil modeli BİLGE ‘yi kullanıma sunduklarını açıkladı. Tamamen yerli imkanlarla sıfırdan eğitilen 1B ve 9B modelleriyle dikkat çeken BİLGE, kurumları",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261209-43309818-43309817-5_SORUDA_TURK_YAPAY_ZEKASI_BILGE_VE_ACIK_MODEL_SISTEMI-625303.webp",
-   "source": "defensehere"
-  },
-  {
-   "title": "Germany orders hundreds more Patria 6×6 armoured vehicles",
-   "link": "https://ukdefencejournal.org.uk/germany-orders-hundreds-more-patria-6x6-armoured-vehicles/",
-   "date": "2026-12-11T11:00:45Z",
-   "desc": "Germany has exercised an option worth more than €500 million for 248 Patria 6×6 armoured vehicles under the Common Armoured Vehicle System programme, according to Patria . The order covers two variants, including vehicle",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Burkina Faso’da Türk Savunma Sanayii Şovu: AKINCI’dan MAM-L’ye",
    "link": "https://www.savunmasanayist.com/burkina-fasoda-turk-savunma-sanayii-sovu-akincidan-mam-lye/",
    "date": "2026-12-11T10:54:26Z",
@@ -668,28 +764,12 @@
    "source": "defensenews"
   },
   {
-   "title": "NATO, 22 müttefik ülkeden 140 yenilikçi şirketi savunma teknolojileri programına seçti",
-   "link": "https://defensehere.com/tr/nato-22-muttefik-ulkeden-140-yenilikci-sirketi-savunma-teknolojileri-programina-secti/",
-   "date": "2026-12-11T09:07:32Z",
-   "desc": "NATO’nun Kuzey Atlantik Savunma İnovasyon Hızlandırıcısı (DIANA), 22 müttefik ülkeden 140 yenilikçi şirket ve girişimin 2027 Hızlandırma Programı’na seçildiğini duyurdu. NATO’dan yapılan yazılı açıklamada, Ocak 2027’de b",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Tayvan İlk İki MQ-9B İHA’sını Teslim Aldı",
    "link": "https://www.savunmasanayist.com/60772-2/",
    "date": "2026-12-11T09:00:13Z",
    "desc": "Tayvan, dört adetlik tedarik programı kapsamında ilk iki MQ-9B SeaGuardian insansız hava aracını teslim aldı. 8 Aralık’ta düzenlenen törenin ardından uçakların operasyonel hizmete hazırlanması için eğitim, bakım altyapıs",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/06/MQ-9B-SkyGuardian.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Irak’tan hava savunma sistemleri için bütçe dışı özel finansman",
-   "link": "https://defensehere.com/tr/iraktan-hava-savunma-sistemleri-icin-butce-disi-ozel-finansman/",
-   "date": "2026-12-11T08:36:28Z",
-   "desc": "Irak Başbakanının Askeri Sözcüsü Sabah en-Numan, ülkenin hava savunma kapasitesini güçlendirmek amacıyla yeni sistemlerin satın alınması için bütçe dışında özel finansman tahsis edildiğini bildirdi. Irak haber ajansı INA",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
@@ -700,52 +780,12 @@
    "source": "warontherocks"
   },
   {
-   "title": "Macron: Yapay zeka 5. savaş çağını başlattı",
-   "link": "https://defensehere.com/tr/macron-yapay-zeka-5-savas-cagini-baslatti/",
-   "date": "2026-12-11T08:29:08Z",
-   "desc": "Fransa Cumhurbaşkanı Emmanuel Macron, yapay zekanın teknolojik bir devrim niteliğinde olduğunu ve 5. savaş çağını başlattığını ifade etti. Macron, Paris’te ülkenin üst düzey komutanlarının yetiştirildiği Savaş Okulu’nun ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "E-ZPT’nin 8’inci aracı Kara Kuvvetleri Komutanlığına teslim edildi",
-   "link": "https://defensehere.com/tr/e-zptnin-8inci-araci-kara-kuvvetleri-komutanligina-teslim-edildi/",
-   "date": "2026-12-11T07:49:59Z",
-   "desc": "Makine ve Kimya Endüstrisi (MKE) tarafından geliştirilen Türkiye’nin ilk elektrikli zırhlı personel taşıyıcısı E-ZPT’nin 8’inci aracı, Kara Kuvvetleri Komutanlığına teslim edildi. MKE’nin sosyal medya hesabından yapılan ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "ASELSAN ile Vietnam Savunma Sanayii Genel Müdürlüğü arasında iş birliği mutabakatı imzalandı",
-   "link": "https://defensehere.com/tr/aselsan-ile-vietnam-savunma-sanayii-genel-mudurlugu-arasinda-is-birligi-mutabakati-imzalandi/",
-   "date": "2026-12-11T07:46:11Z",
-   "desc": "Türk savunma sanayii şirketi ASELSAN, Vietnam Savunma Sanayii Genel Müdürlüğü (General Department of Defence Industry) ile mutabakat zaptı imzaladı. ASELSAN, Vietnam’daki faaliyetlerini genişletiyor. Şirket, Vietnam Ulus",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "HİSAR-O hava savunma sistemlerinin kabul faaliyetleri tamamlandı",
-   "link": "https://defensehere.com/tr/hisar-o-hava-savunma-sistemlerinin-kabul-faaliyetleri-tamamlandi/",
-   "date": "2026-12-11T07:42:34Z",
-   "desc": "Millî Savunma Bakanlığı (MSB), Kara Kuvvetleri Komutanlığı için tedarik edilen muhtelif miktarda HİSAR-O Hava Savunma Füze Sisteminin muayene ve kabul faaliyetlerinin tamamlandığını bildirdi. ASELSAN’ın sosyal medya hesa",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "ABD’den F-35’lere 6,7 Milyar Dolarlık Sözleşme Dalgası",
    "link": "https://www.savunmasanayist.com/abdden-f-35lere-67-milyar-dolarlik-sozlesme-dalgasi/",
    "date": "2026-12-11T07:26:42Z",
    "desc": "ABD Savunma Bakanlığı, F-35 savaş uçağı programı kapsamında savunma şirketleri Lockheed Martin ve Pratt & Whitney ile toplam 6,7 milyar dolarlık sözleşme imzaladı. Anlaşmalar, F-35 filosunun dünya genelindeki lojistik ve",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/F-35-Italya-3.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Defensehere, Vietnam Özel Kuvvetler Parkuru’nda",
-   "link": "https://defensehere.com/tr/defensehere-vietnam-ozel-kuvvetler-parkurunda/",
-   "date": "2026-12-11T07:00:11Z",
-   "desc": "Defensehere olarak Vietnam Savunma Fuarı’nda bu kez savunma sanayisini takip etmekle kalmadık, özel kuvvetler parkurunu da bizzat deneyimledik. Vietnam Uluslararası Savunma Fuarı’nda kurulan özel kuvvetler deneyim alanı,",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Facing Cyberattack Swarms, Air Force Turns to AI Tools for Faster Analysis",
@@ -858,6 +898,14 @@
    "desc": "“I appreciate your long career [and] service [to the] nation, but I have questions about your aptitude for this particular command,” Sen. Jack Reed said to Lt. Gen. Patrick Frank.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261210_patrick_frank_norad_nom_GettyImages-2308616487-e1796937024806.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "Anduril UK Wins British Army Project NYX Loyal Wingman Contract",
+   "link": "https://theaviationist.com/2026/12/10/anduril-uk-project-nyx/",
+   "date": "2026-12-10T20:59:16Z",
+   "desc": "Anduril UK beat other firms to become the industry partner for Project NYX, an effort to develop a ‘loyal wingman’ drone that will fly alongside the British Army’s Apaches. A £27 million contract to Anduril UK will see t",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/AndurilThunderProjectNYX_1.jpg",
+   "source": "aviationist"
   },
   {
    "title": "EU lawmakers reach agreement to create a military Schengen zone in case of war",
@@ -1156,22 +1204,6 @@
    "source": "aviationist"
   },
   {
-   "title": "BAYKAR K2 GÖZÜKARA Hazırlıksız Yoldan Kalktı, AZAK E6 ile Vurdu",
-   "link": "https://www.savunmasanayist.com/baykar-k2-gozukara-hazirliksiz-yoldan-kalkti-azak-e6-ile-vurdu/",
-   "date": "2026-12-09T14:01:22Z",
-   "desc": "BAYKAR üretimi K2 GÖZÜKARA’nın seri üretimdeki versiyonu hazırlıksız yoldan kalkış yaptı. Taşıdığı MKE üretimi AZAK E6 mühimmatıyla hedefi tam isabetle vurdu. BAYKAR’ın milli ve özgün olarak geliştirdiği yeni nesil insan",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/BAYKAR-GOZUKARA-MKE-AZAK-E6.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "Denizlerde Görünmez Sürü: ASELSAN KILIÇ Seri Üretimde",
-   "link": "https://www.savunmasanayist.com/denizlerde-gorunmez-suru-aselsan-kilic-seri-uretimde/",
-   "date": "2026-12-09T13:06:07Z",
-   "desc": "Deniz Kuvvetleri Komutanı Oramiral Ercüment Tatlıoğlu, ASELSAN’ı ziyaret ederek Türkiye’nin ilk kamikaze otonom su altı aracı ailesi KILIÇ’ın üretim faaliyetlerini yerinde inceledi. Denizlerdeki caydırıcılığı artırmak am",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/ASELSAN-KILIC-10-1.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "One School Subject Is the Best Predictor of Future Earnings",
    "link": "https://www.rand.org/pubs/commentary/2026/12/one-school-subject-is-the-best-predictor-of-future.html",
    "date": "2026-12-09T13:00:00Z",
@@ -1324,14 +1356,6 @@
    "source": "airforcetech"
   },
   {
-   "title": "Royal Navy Formally Announces Plan to Fly YFQ-48 from Aircraft Carrier",
-   "link": "https://theaviationist.com/2026/12/07/royal-navy-yfq-48-project-vanquish/",
-   "date": "2026-12-07T17:17:35Z",
-   "desc": "The Royal Navy formally announced the launch of a program to test the YFQ-48 Talon Blue CCA aboard a Queen Elizabeth-class aircraft carrier in 2027, after an agreement was signed with Northrop Grumman in November. The Ro",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/YFQ-48_Royal__Navy.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "US clears potential $432m AIM-9X missile sale to Qatar",
    "link": "https://www.airforce-technology.com/news/us-qatar-aim-9x-missile/",
    "date": "2026-12-07T14:24:05Z",
@@ -1370,30 +1394,6 @@
    "desc": "Estonia’s border closure exposes a wider dilemma: measures to constrain Russian covert operations may give Moscow scope to adapt its strategy and interfere politically.",
    "img": null,
    "source": "rusi"
-  },
-  {
-   "title": "“Incorrect Targeting” Brought Down the F-16 in the Strait of Hormuz",
-   "link": "https://theaviationist.com/2026/12/06/incorrect-targeting-brought-down-the-f-16-in-the-strait-of-hormuz/",
-   "date": "2026-12-06T21:39:51Z",
-   "desc": "The loss of a U.S. Air Force F-16 in the Strait of Hormuz on Dec. 4 was caused by friendly fire, a name that the Pentagon now wants to replace with “incorrect targeting.” A U.S. Air Force F-16 Fighting Falcon went down f",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/F-16_CENTCOM.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "Japanese F-35B Displayed with 25mm Gun Pod for the First Time",
-   "link": "https://theaviationist.com/2026/12/06/japanese-f-35b-25mm-gun-pod/",
-   "date": "2026-12-06T17:25:37Z",
-   "desc": "The JASDF has publicly displayed the GPU-9/A gun pod for the F-35B at the 2026 Nyutabaru Air Base Air Festival. The Japan Air Self-Defense Force (JASDF) has publicly displayed the GPU-9/A (Gun Pod Unit 9, Airborne) pod f",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/JASDF_GPU-9_Gunpod_Nyutabaru.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "‘Unicorn Catch’: Spotters Photograph Two F-117s Flying With an F-16 In Trail on the Sidewinder Low-Level Route",
-   "link": "https://theaviationist.com/2026/12/06/unicorn-catch-f-117/",
-   "date": "2026-12-06T13:33:41Z",
-   "desc": "Earlier the same day, one of the two Nighthawks, sporting 18 bomb symbols, flew through the “gap” at Point Delta, nearly at eye level with the photographers. Two F-117 Nighthawk stealth jets flying low level with an F-16",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/F-117s-and-Viper-1.jpg",
-   "source": "aviationist"
   },
   {
    "title": "Shahed Drones: Iran Increases Production",
