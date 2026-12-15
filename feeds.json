@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:46:06Z",
+ "generated": "2026-12-15T13:34:48Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,123 +186,133 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-14T15:56:37Z",
+   "latest": "2026-12-15T09:43:30Z",
    "error": null,
-   "ms": 355
+   "ms": 325
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-14T17:16:49Z",
+   "latest": "2026-12-14T21:38:08Z",
    "error": null,
-   "ms": 241
+   "ms": 147
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-11T22:27:00Z",
+   "latest": "2026-12-14T22:00:00Z",
    "error": null,
-   "ms": 297
+   "ms": 164
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-14T03:40:23Z",
+   "latest": "2026-12-15T02:58:10Z",
    "error": null,
-   "ms": 278
+   "ms": 346
   },
   {
    "id": "airforcetech",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-14T16:36:19Z",
+   "latest": "2026-12-15T13:02:42Z",
    "error": null,
-   "ms": 159
+   "ms": 137
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-14T15:41:48Z",
+   "latest": "2026-12-14T23:38:11Z",
    "error": null,
-   "ms": 281
+   "ms": 260
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-14T09:00:20Z",
+   "latest": "2026-12-15T08:30:22Z",
    "error": null,
-   "ms": 598
+   "ms": 333
   },
   {
    "id": "rand",
    "status": "ok",
-   "count": 6,
-   "latest": "2026-12-09T13:00:00Z",
+   "count": 7,
+   "latest": "2026-12-15T03:01:00Z",
    "error": null,
-   "ms": 160
+   "ms": 246
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-14T14:50:37Z",
+   "latest": "2026-12-15T13:30:11Z",
    "error": null,
-   "ms": 962
+   "ms": 1377
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-13T17:59:21Z",
+   "latest": "2026-12-14T21:20:23Z",
    "error": null,
-   "ms": 371
+   "ms": 119
   },
   {
    "id": "rusi",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-14T00:00:00Z",
+   "latest": "2026-12-15T00:00:00Z",
    "error": null,
-   "ms": 389
+   "ms": 384
   },
   {
    "id": "eurosd",
    "status": "ok",
    "count": 6,
-   "latest": "2026-12-08T11:21:26Z",
+   "latest": "2026-12-15T10:10:29Z",
    "error": null,
-   "ms": 491
+   "ms": 442
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-14T17:14:54Z",
+   "latest": "2026-12-15T12:32:49Z",
    "error": null,
-   "ms": 1038
+   "ms": 734
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-14T08:17:03Z",
+   "latest": "2026-12-15T06:59:11Z",
    "error": null,
-   "ms": 1555
+   "ms": 1618
   }
  ],
  "trending": [
+  {
+   "term": "F-35",
+   "n": 5,
+   "sources": 2
+  },
+  {
+   "term": "Russian",
+   "n": 4,
+   "sources": 4
+  },
   {
    "term": "Pentagon",
    "n": 4,
    "sources": 3
   },
   {
-   "term": "F-16",
+   "term": "European",
    "n": 4,
    "sources": 4
   },
@@ -310,19 +320,353 @@
    "term": "Command",
    "n": 4,
    "sources": 3
-  },
-  {
-   "term": "China",
-   "n": 4,
-   "sources": 4
-  },
-  {
-   "term": "USAF",
-   "n": 3,
-   "sources": 2
   }
  ],
  "items": [
+  {
+   "title": "Russia’s first attributed cyber attack on UK hit energy sector",
+   "link": "https://ukdefencejournal.org.uk/russias-first-attributed-cyber-attack-on-uk-hit-energy-sector/",
+   "date": "2026-12-15T13:30:11Z",
+   "desc": "A unit of Russia’s FSB intelligence service almost certainly carried out an offensive cyber attack against a target in Britain’s energy sector in June, the first known attack of its kind by the Russian state against the ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "UK military weaknesses exposed at CDS’ RUSI speech",
+   "link": "https://www.airforce-technology.com/features/uk-military-weaknesses-exposed-at-cds-rusi-speech/",
+   "date": "2026-12-15T13:02:42Z",
+   "desc": "The UK military is run-down and ineffectual as a sovereign fighting force, although defence and government figures contest any criticism.",
+   "img": null,
+   "source": "airforcetech"
+  },
+  {
+   "title": "New nuclear missile subs still within budget envelope, MPs told",
+   "link": "https://ukdefencejournal.org.uk/new-nuclear-missile-subs-still-within-budget-envelope-mps-told/",
+   "date": "2026-12-15T13:00:24Z",
+   "desc": "The Dreadnought submarine programme remains within its £31 billion budget and £10 billion contingency, while the nuclear enterprise has grown to nine programmes worth over £10 billion each, the Permanent Secretary has sa",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "NATO’dan Dev Sözleşme: 4 Avrupa Ülkesi İçin Patriot",
+   "link": "https://www.savunmasanayist.com/natodan-dev-sozlesme-4-avrupa-ulkesi-icin-patriot/",
+   "date": "2026-12-15T12:32:49Z",
+   "desc": "NATO Destek ve Tedarik Ajansı; Almanya, Hollanda, İspanya ve İsveç için 2,6 milyar dolarlık Patriot GEM-T tedarik sözleşmesi imzaladı. ABD merkezli Raytheon ile Almanya merkezli MBDA Deutschland’ın ortak girişimi olan CO",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/05/patriot-GEM-T.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Royal Navy Tomahawks to get multi-effects warhead upgrade",
+   "link": "https://ukdefencejournal.org.uk/royal-navy-tomahawks-to-get-multi-effects-warhead-upgrade/",
+   "date": "2026-12-15T12:30:44Z",
+   "desc": "The Royal Navy will introduce a combination of Block V and Block Vb Tomahawk cruise missiles, but has no current plans to adopt the Block Va Maritime Strike Tomahawk anti-ship variant, according to an answer given in Par",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Ukraine to get Gripen help, not retired British Typhoons",
+   "link": "https://ukdefencejournal.org.uk/ukraine-to-get-gripen-help-not-retired-british-typhoons/",
+   "date": "2026-12-15T12:15:58Z",
+   "desc": "Britain is backing Ukraine’s Gripen fleet in place of gifting its last Tranche 1 Typhoons when they retire from the Falkland Islands in 2027, according to an answer given in Parliament. Ben Obese-Jecty, the Conservative ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "RAF would lose North Sea skies within weeks, MPs warn",
+   "link": "https://ukdefencejournal.org.uk/raf-would-lose-north-sea-skies-within-weeks-mps-warn/",
+   "date": "2026-12-15T12:00:09Z",
+   "desc": "The RAF would run out of missiles and lose air superiority over the North Sea within weeks of a war with Russia, according to a report by the All-Party Parliamentary Group on Rearmament. The report says: “On current stoc",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Aircraft carrier Phalanx gun gets a Santa hat for Christmas",
+   "link": "https://ukdefencejournal.org.uk/aircraft-carrier-phalanx-gun-gets-a-santa-hat-for-christmas/",
+   "date": "2026-12-15T11:51:32Z",
+   "desc": "HMS Queen Elizabeth’s starboard Phalanx close-in weapon system has been dressed in an oversized Santa hat after a busy month of Operational Sea Training, according to the ship . In a post on social media, the carrier sai",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Carriers should go if they cannot be escorted, MPs say",
+   "link": "https://ukdefencejournal.org.uk/carriers-should-go-if-they-cannot-be-escorted-mps-say/",
+   "date": "2026-12-15T11:30:07Z",
+   "desc": "The government should review whether Britain’s two aircraft carriers can carry out their North Atlantic role given the shortage of escorts and supply ships, and should get rid of them if they cannot, according to a repor",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Doğu Asya’da İlk: Güney Kore C-390’ı Envanterine Kattı",
+   "link": "https://www.savunmasanayist.com/dogu-asyada-ilk-guney-kore-c-390i-envanterine-katti/",
+   "date": "2026-12-15T11:29:10Z",
+   "desc": "Güney Kore Hava Kuvvetleri, Brezilyalı Embraer tarafından geliştirilen C-390 Millennium askeri nakliye uçağının ilkini envanterine kattı. Üç uçaklık tedarik programı kapsamında teslimatların 2027 yılına kadar tamamlanmas",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/05/C-390-Millennium.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "British warship home after tracking Russian submarines",
+   "link": "https://ukdefencejournal.org.uk/british-warship-home-after-tracking-russian-submarines/",
+   "date": "2026-12-15T11:26:25Z",
+   "desc": "The Type 23 frigate HMS St Albans has returned to Devonport in time for Christmas after a year spent tracking Russian submarines and protecting undersea infrastructure in the North Atlantic, Arctic and northern Europe, a",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Russia lost ground in November, British defence chief says",
+   "link": "https://ukdefencejournal.org.uk/russia-lost-ground-in-november-british-defence-chief-says/",
+   "date": "2026-12-15T11:19:41Z",
+   "desc": "Russia lost ground on the front line in Ukraine in November and has suffered more than 50,000 casualties a month since October, the Chief of the Defence Staff, Air Chief Marshal Sir Richard Knighton, has said. Sir Richar",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Allies keep asking Britain to lead, defence chief says",
+   "link": "https://ukdefencejournal.org.uk/allies-keep-asking-britain-to-lead-defence-chief-says/",
+   "date": "2026-12-15T10:31:40Z",
+   "desc": "Britain’s allies repeatedly look to the UK to step forward and lead, and the country is seen as the strongest and most trusted European power in NATO, the Chief of the Defence Staff, Air Chief Marshal Sir Richard Knighto",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Schiebel’s CAMCOPTER S-100 part of European CBRN capability",
+   "link": "https://euro-sd.com/2026/12/news/air/54969/schiebel-camcopter/",
+   "date": "2026-12-15T10:10:29Z",
+   "desc": "Schiebel’s CAMCOPTER® S-100 Unmanned Air System (UAS) is a key component of the European Chemical, Biological, Radiological and Nuclear Surveillance … mehr... The post Schiebel’s CAMCOPTER S-100 part of European CBRN cap",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Schiebel-CAMCOPTER-S-100-CBRN-300x200.jpg",
+   "source": "eurosd"
+  },
+  {
+   "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+   "link": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+   "date": "2026-12-15T09:43:30Z",
+   "desc": "VIENNA — The NATO Support and Procurement Agency has awarded COMLOG, a German-based joint venture of Raytheon and MBDA Deutschland, a €2.42 billion ($2.6 billion) contract to produce Patriot GEM-T interceptors for German",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2053754518.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "8 Yıldır ABD’de Bekleyen Türk F-35’leri Ne Zaman Gelir?",
+   "link": "https://www.savunmasanayist.com/abdde-bekleyen-turk-f-35leri-ne-zaman-gelir/",
+   "date": "2026-12-15T09:26:18Z",
+   "desc": "Cumhurbaşkanı Erdoğan ile ABD Başkanı Trump arasında geçtiğimiz gün G20 Zirvesi marjında gerçekleştirilen özel görüşmenin ardından, Türkiye ile ABD arasındaki S-400/F-35/CAATSA krizine yönelik önemli bir açıklama geldi. ",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2018/08/IMG_20180802_002951.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+   "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+   "date": "2026-12-15T08:52:47Z",
+   "desc": "DORAL, Florida — President Donald Trump said on Monday that Turkey has made a deal to get rid of its Russian S-400 missile defenses that paves the way for the possible and long-anticipated U.S. sale of F-35 fighter jets ",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2309293474.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "Under Prabowo, Indonesia’s Foreign Policy is Failing",
+   "link": "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing/",
+   "date": "2026-12-15T08:30:22Z",
+   "desc": "Mohammad Hatta, Indonesia’s first vice president, described his country’s foreign policy during the Cold War as “rowing between two reefs.” Successive leaders, including President Prabowo Subianto, have repeated Hatta’s ",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "FNSS, International Armoured Vehicles 2027 Fuarı’na Katılacak",
+   "link": "https://defensehere.com/tr/fnss-international-armoured-vehicles-2027-fuarina-katilacak/",
+   "date": "2026-12-15T06:59:11Z",
+   "desc": "FNSS Savunma, 19-21 Ocak 2027 tarihlerinde İngiltere’de düzenlenecek International Armoured Vehicles (IAV) 2027 fuarına katılacak. Şirketin sosyal medya hesabından yapılan paylaşımda, fuarın Farnborough Uluslararası Serg",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Trump: Türkiye ile F-35 Konusunda Anlaşmaya Vardık",
+   "link": "https://www.savunmasanayist.com/trump-turkiye-ile-f-35-konusunda-anlasmaya-vardik/",
+   "date": "2026-12-15T06:41:04Z",
+   "desc": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi’nde Türkiye’ye F-35 savaş uçaklarının satışı ve S-400 hava savunma sistemlerine ilişkin açıklamalarda bulundu. Trump, Türkiye’nin S-400 sistemlerini elden çıkarmak üzere anl",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/G-20.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "2026 RAND Wrap-Up: Research That Defined Our Year",
+   "link": "https://www.rand.org/pubs/commentary/2026/12/2026-rand-wrap-up-research-that-defined-our-year.html",
+   "date": "2026-12-15T03:01:00Z",
+   "desc": "For almost 80 years, RAND has helped leaders make decisions in the face of turmoil, technological change, and deep uncertainty. Here is how we brought clarity and evidence to some of the defining policy challenges of 202",
+   "img": null,
+   "source": "rand"
+  },
+  {
+   "title": "Sentinel ICBM, After Major Cost Breach, Ready for Big Year Ahead",
+   "link": "https://www.airandspaceforces.com/sentinel-icbm-after-major-cost-breach-ready-for-big-year-ahead/",
+   "date": "2026-12-15T02:58:10Z",
+   "desc": "The Air Force’s next intercontinental ballistic missile is set to reach a major—and long-awaited—milestone in 2027 with the first test launch of the LGM-35A Sentinel. But even as Sentinel is set to replace the Cold War-e",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/09/260914-F-AF000-1003-900x600.jpeg",
+   "source": "afmag"
+  },
+  {
+   "title": "The Accidental Conscript: Lessons from Turkey for UK National Service",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/accidental-conscript-lessons-turkey-uk-national-service",
+   "date": "2026-12-15T00:00:00Z",
+   "desc": "When a British taxi driver unexpectedly found himself completing military service in Turkey, it prompted a question: might the UK be asking the wrong question about national service?",
+   "img": null,
+   "source": "rusi"
+  },
+  {
+   "title": "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
+   "link": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
+   "date": "2026-12-14T23:38:11Z",
+   "desc": "The U.S. Air Force is looking to broaden the pool of potential vendors to work on parts of a new air-to-air missile able to reach targets a minimum of 1,000 nautical miles away. The service hopes this will help meet an “",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/air-force-long-range-weapon-vendor-pool-acceleration.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Trump settlement gives hiring preference to federal workers laid off last year",
+   "link": "https://www.defenseone.com/policy/2026/12/federal-workers-layoff-lawsuit/417780/",
+   "date": "2026-12-14T22:00:00Z",
+   "desc": "The Trump administration will give hiring preference to former federal employees laid off as a result of the president's February 2025 executive order, as part of a settlement in a lawsuit challenging those removals. The",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/14/trump_6-1/large.png",
+   "source": "defenseone"
+  },
+  {
+   "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
+   "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
+   "date": "2026-12-14T21:58:25Z",
+   "desc": "Instead of bringing in cranes to extricate C-130s stuck in mud or sand, the U.S. Air Force wants to acquire portable self-recovery kits that allow the aircraft to free themselves. The idea comes just months after two C-1",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10153716.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "PACOM, state of Hawaii using AI to detect potential biothreats",
+   "link": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
+   "date": "2026-12-14T21:40:22Z",
+   "desc": "KO OLINA, Hawaii —U.S. Pacific Command and the Hawaii governor’s office are piloting a biodefense program that uses artificial intelligence tools “to monitor air quality and wastewater for pathogens,” Adm. Samuel Paparo ",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/14/8830684_1/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "EU backs visa ban for foreign personnel who served with Russian military",
+   "link": "https://breakingdefense.com/2026/12/eu-backs-visa-ban-for-foreign-personnel-who-served-with-russian-military/",
+   "date": "2026-12-14T21:38:08Z",
+   "desc": "The ban would require member states to deny short-stay Schengen visas to Russian and other foreign nationals who have fought alongside Moscow’s forces in Ukraine since February 2022, with limited exceptions.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/ursulua-eu-scaled-e1789565012748-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Integrated F-35 and IBCS Capability Demonstrated by Northrop Grumman and Lockheed Martin",
+   "link": "https://theaviationist.com/2026/12/14/integrated-f-35-and-ibcs-capability-demonstrated/",
+   "date": "2026-12-14T21:20:23Z",
+   "desc": "The lab-based demonstration marks another step toward integrating the F-35’s sensor data into the U.S. Army’s IBCS air and missile defense network, with an in-flight demonstration planned for the future. Northrop Grumman",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/9766581.jpg",
+   "source": "aviationist"
+  },
+  {
+   "title": "Government funding bill includes $27B boost for military",
+   "link": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+   "date": "2026-12-14T21:14:50Z",
+   "desc": "Legislation signed Friday by President Donald Trump to keep the federal government funded until March 19 includes an additional $27 billion for the Defense Department for equipment, shipbuilding, cybersecurity and artifi",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/08/20_naval_shipbuilding.jpg.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "CISA installed partially-untested cybersecurity tools at 96 agencies, watchdog finds",
+   "link": "https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/",
+   "date": "2026-12-14T21:00:00Z",
+   "desc": "The Cybersecurity and Infrastructure Security Agency’s Continuous Diagnostics and Mitigation program failed to fully test cybersecurity tools before deploying them across the 96 participating federal agencies, potentiall",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/14/121426CISANG-2/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice",
+   "link": "https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice",
+   "date": "2026-12-14T20:59:58Z",
+   "desc": "The first of three Tiger Mk III attack helicopter prototypes has taken to the air at Airbus Helicopters’ Marignane facility in southern France, marking a significant milestone for a program that has endured years of dela",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/Tiger-III-first-flight.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Air Force Wants New Portable Air Traffic Control Hub Called TACOS",
+   "link": "https://www.airandspaceforces.com/air-force-air-traffic-command-hub-tacos/",
+   "date": "2026-12-14T20:44:13Z",
+   "desc": "The Air Force wants an industry blueprint for a portable air traffic control hub that fits in a 20-by-20-foot space and fuses multi-domain data from radar, Link 16 tactical data links, weather feeds, battle management, a",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/ATC-NJ-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "The Information Front: Ukraine Looks to Europe as Elections Near",
+   "link": "https://warontherocks.com/the-information-front-ukraine-looks-to-europe-as-elections-near/",
+   "date": "2026-12-14T20:30:34Z",
+   "desc": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukr",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "Carrier Tracker December 14, 2026: USS George Washington Returns Home To Japan",
+   "link": "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran",
+   "date": "2026-12-14T20:24:49Z",
+   "desc": "The Navy’s only forward-deployed aircraft carrier, USS George Washington , moored at Commander, Fleet Activities in Yokosuka, Japan, over the weekend after a nearly seven-month deployment that included three months of co",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-14-2026.png?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "What Exactly Is the Rapidly Expanding Space Data Network? Space Force Leaders Explain",
+   "link": "https://www.airandspaceforces.com/space-data-network-space-force-leaders-explain/",
+   "date": "2026-12-14T20:15:56Z",
+   "desc": "ORLANDO, Fla. —The Space Force has launched 200-plus communications satellites in a matter of months as part of its new Space Data Network Backbone and will have regional coverage imminently, leaders said recently. In th",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/9995753-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "Space firm Katalyst to demo on-orbit fuel depot for Space Force",
+   "link": "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/",
+   "date": "2026-12-14T19:57:35Z",
+   "desc": "Katalyst touts the Propellant Orbital Delivery (POD) as able to carry different types of fuel and multiple refueling interfaces in order to service both government and commercial satellites.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Screenshot-2026-12-14-at-2.23.34-PM-1024x577.png",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Here’s What Collaborative Combat Aircraft Did at Emerald Flag Exercise",
+   "link": "https://www.airandspaceforces.com/heres-what-collaborative-combat-aircraft-did-at-emerald-flag-exercise-and-how-air-force-chief-wilsbach-played-a-part/",
+   "date": "2026-12-14T19:55:06Z",
+   "desc": "An Air Force’s Collaborative Combat Aircraft has fired a missile at a live target for the first time—with Air Force Chief of Staff Gen. Ken Wilsbach at the controls of the fighter directing the drone. The YFQ-42A Vengean",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/Emerald-Flag-F-15EX-CCA-900x600.jpeg",
+   "source": "afmag"
+  },
+  {
+   "title": "ALKIN Kompresör, ASME U Stamp ve National Board yetki belgelerini yeniledi",
+   "link": "https://defensehere.com/tr/alkin-kompresor-asme-u-stamp-ve-national-board-yetki-belgelerini-yeniledi/",
+   "date": "2026-12-14T19:34:10Z",
+   "desc": "ALKIN Kompresör Sanayi ve Ticaret Limited Şirketi, uluslararası üretim standartları kapsamındaki yetkinliğini gösteren ASME U Stamp ve National Board yetki belgelerini yeniledi. Şirket tarafından yapılan açıklamaya göre,",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/1797251035180.jpeg",
+   "source": "defensehere"
+  },
+  {
+   "title": "Oshkosh Defense tapped as second JLTV supplier for Marine Corps, firm says",
+   "link": "https://breakingdefense.com/2026/12/oshkosh-defense-tapped-as-second-jltv-supplier-for-marine-corps-firm-says/",
+   "date": "2026-12-14T19:23:41Z",
+   "desc": "The firm offered a so-called “production bridge” to deliver JLTVs to the Marine Corps in less than a year, amid delays from competitor AM General.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/09/7376919-scaled-e1663702547702-1024x576.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
+   "link": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
+   "date": "2026-12-14T19:20:14Z",
+   "desc": "[Sponsored] A steady flow of big-picture intelligence helps paint a clear picture of what is changing and why it matters.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Planet-1.png",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
+   "link": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
+   "date": "2026-12-14T18:42:13Z",
+   "desc": "The crew of a U.S. Air Force F-15EX Eagle II has directed a YFQ-44 Fury Collaborative Combat Aircraft (CCA) to fire an AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM) at a live target in a first-of-its-kind tes",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/f-15ex-yfq-44-emerald-flag-aim-120-fired-live-target.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
+   "link": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
+   "date": "2026-12-14T18:36:20Z",
+   "desc": "Little-seen weapons systems, from stealth fighters to collaborative combat aircraft, were front and center at the recent six-day China International Aviation & Aerospace Exhibition.",
+   "img": "https://cdn.jwplayer.com/videos/Lo86qoTI-5ZsksG4j.mp4",
+   "source": "defensenews"
+  },
   {
    "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
    "link": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
@@ -346,6 +690,14 @@
    "desc": "The search for a new installation must take into account its surrounding roads, railways and ports to support a major military mobilization.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2018/07/M2A3-Bradleys-delivered-scaled-e1796937773749-1024x577.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "Airbus begins flight testing of upgraded Tiger Mk III attack helicopter",
+   "link": "https://www.airforce-technology.com/news/airbus-tiger-mk-helicopter/",
+   "date": "2026-12-14T16:42:12Z",
+   "desc": "Airbus Helicopters has started flight testing the first prototype of the Tiger Mk III attack helicopter, marking the next stage of a French Spanish upgrade programme intended to extend the platform’s service capability.",
+   "img": null,
+   "source": "airforcetech"
   },
   {
    "title": "Allied space leaders gather in Oslo amid concerns over Russian threats",
@@ -372,12 +724,36 @@
    "source": "twz"
   },
   {
-   "title": "MPs say Navy should come first, then RAF, then Army",
-   "link": "https://ukdefencejournal.org.uk/mps-say-navy-should-come-first-then-raf-then-army/",
-   "date": "2026-12-14T14:50:37Z",
-   "desc": "The Royal Navy should take first call on defence resources, followed by the RAF and then the Army, which should concentrate on one full-strength warfighting division, according to a report by the All-Party Parliamentary ",
+   "title": "MSB, Hava Kuvvetleri Komutanlığı için pilot sınıfı muvazzaf subay adayı alacak",
+   "link": "https://defensehere.com/tr/msb-hava-kuvvetleri-komutanligi-icin-pilot-sinifi-muvazzaf-subay-adayi-alacak/",
+   "date": "2026-12-14T15:36:06Z",
+   "desc": "Millî Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığı bünyesinde görevlendirilmek üzere pilot sınıfı muvazzaf subay adayı teminine ilişkin başvuru ilanı yayımladı. Bakanlığın sosyal medya hesabından yapılan duyuruda",
    "img": null,
-   "source": "ukdj"
+   "source": "defensehere"
+  },
+  {
+   "title": "HAVELSAN, Vietnam Uluslararası Savunma Fuarı’na katıldı",
+   "link": "https://defensehere.com/tr/havelsan-vietnam-uluslararasi-savunma-fuarina-katildi/",
+   "date": "2026-12-14T15:31:56Z",
+   "desc": "HAVELSAN, Vietnam’ın başkenti Hanoi’de düzenlenen Vietnam Uluslararası Savunma Fuarı 2026’ya (Vietnam International Defence Expo 2026) katıldı. Dört gün süren fuar boyunca şirketin standı, farklı ülkelerden askerî ve sek",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Pakistan, Çin’den J-35 savaş uçağı alacak",
+   "link": "https://defensehere.com/tr/pakistan-cinden-j-35-savas-ucagi-alacak/",
+   "date": "2026-12-14T15:29:02Z",
+   "desc": "Pakistan Savunma Bakanı Khawaja Asif, 11 Aralık’ta Pakistan merkezli ARY News’e verdiği röportajda, Çin tarafından geliştirilen beşinci nesil J-35 savaş uçaklarının Pakistan’a teslim edileceğini söyledi. Tedarik sürecini",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/Zaheer-Ahmed-Babar-Sidhu-1797245323561-3982.webp",
+   "source": "defensehere"
+  },
+  {
+   "title": "STM NETA 300, Akdeniz’de batık C-47 tipi uçağı görüntüledi",
+   "link": "https://defensehere.com/tr/stm-neta-300-akdenizde-batik-c-47-tipi-ucagi-goruntuledi/",
+   "date": "2026-12-14T15:24:22Z",
+   "desc": "STM tarafından millî imkânlarla geliştirilen insansız otonom sualtı aracı STM NETA 300, Akdeniz’de gerçekleştirdiği keşif faaliyetleri kapsamında bu kez batık bir uçağı görüntüledi. Daha önce Antalya’nın Kaş ilçesi açıkl",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "STM NETA 300, Batık C-47’yi Görüntüledi",
@@ -404,6 +780,14 @@
    "source": "defensenews"
   },
   {
+   "title": "STM, Vietnam Uluslararası Savunma Fuarı’nda deniz ve insansız sistemlerini sergiledi",
+   "link": "https://defensehere.com/tr/stm-vietnam-uluslararasi-savunma-fuarinda-deniz-ve-insansiz-sistemlerini-sergiledi/",
+   "date": "2026-12-14T14:07:17Z",
+   "desc": "STM, Vietnam’ın başkenti Hanoi’de düzenlenen Vietnam Uluslararası Savunma Fuarı 2026’ya (Vietnam International Defence Expo 2026) katılarak askerî denizcilik ve insansız sistemler alanındaki millî teknolojilerini uluslar",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "Global arms makers notch record sales | Defense Dollars",
    "link": "https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/",
    "date": "2026-12-14T14:06:47Z",
@@ -420,6 +804,14 @@
    "source": "savunmasanayist"
   },
   {
+   "title": "SARSILMAZ, Vietnam Uluslararası Savunma Fuarı’nda ürünlerini tanıttı",
+   "link": "https://defensehere.com/tr/sarsilmaz-vietnam-uluslararasi-savunma-fuarinda-urunlerini-tanitti/",
+   "date": "2026-12-14T13:52:44Z",
+   "desc": "Türk savunma sanayii şirketlerinden SARSILMAZ, Vietnam’ın başkenti Hanoi’de düzenlenen Vietnam Uluslararası Savunma Fuarı 2026’ya (Vietnam International Defence Expo 2026) katılarak hafif silah sistemlerini uluslararası ",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "Beyond the tyranny of distance: Rethinking military readiness in the Pacific",
    "link": "https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific/",
    "date": "2026-12-14T13:50:00Z",
@@ -434,6 +826,22 @@
    "desc": "“There’s going to be massive consolidation,” Jordan Blashek, a general partner with Overmatch Ventures, told Breaking Defense during the recent Reagan National Defense Forum.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/moneyplane-scaled-e1797023218324-1024x577.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "NYT: Çin, nükleer silah envanterini üç katından fazlasına çıkarabilecek kapasiteye sahip olabilir",
+   "link": "https://defensehere.com/tr/nyt-cin-nukleer-silah-envanterini-uc-katindan-fazlasina-cikarabilecek-kapasiteye-sahip-olabilir/",
+   "date": "2026-12-14T12:56:26Z",
+   "desc": "ABD’deki Harvard Üniversitesi bünyesinde yürütülen bir araştırmada, Çin’in mevcut nükleer silah envanterinin üç katından fazlasını üretmeye yetecek miktarda nükleer yakıt biriktirmiş olabileceği iddia edildi. The New Yor",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Cumhurbaşkanı Erdoğan’dan Endonezya ile savunma sanayisinde stratejik işbirliğini derinleştirme mesajı",
+   "link": "https://defensehere.com/tr/cumhurbaskani-erdogandan-endonezya-ile-savunma-sanayisinde-stratejik-isbirligini-derinlestirme-mesaji/",
+   "date": "2026-12-14T12:42:43Z",
+   "desc": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi’ne katılmak üzere bulunduğu ABD’nin Miami kentinde Endonezya Cumhurbaşkanı Prabowo Subianto ile bir araya geldi. Cumhurbaşkanlığı İletişim Başkanlığı ndan yapılan ",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "HÜRJET’e Avustralya Kapısı: Jet İhalesinde Adaylar Arasında",
@@ -476,68 +884,12 @@
    "source": "warontherocks"
   },
   {
-   "title": "New UK factory can build a hundred thousand drone engines",
-   "link": "https://ukdefencejournal.org.uk/new-uk-factory-can-build-a-hundred-thousand-drone-engines/",
-   "date": "2026-12-14T08:37:07Z",
-   "desc": "Minister for Defence Readiness and Industry Luke Pollard has opened a new Greenjets facility in Milton Keynes that the electric propulsion company says can produce 100,000 engines a year, according to remarks made at the",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed",
    "link": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/",
    "date": "2026-12-14T08:30:12Z",
    "desc": "In recent months, the cyber risks posed by frontier artificial intelligence models have become impossible to ignore. Just two years ago, the world’s most powerful AI models were inferior to a high-school-level hacker on ",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Lithuania takes stalled Hunt minehunter refit home",
-   "link": "https://ukdefencejournal.org.uk/lithuania-takes-stalled-hunt-minehunter-refit-home/",
-   "date": "2026-12-14T08:26:04Z",
-   "desc": "Lithuania has signed a contract worth more than €33 million with Western Shiprepair to finish modernising the M55, a former Royal Navy Hunt-class minehunter, moving the work home from the United Kingdom, according to the",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Kuveyt: Hava savunma sistemleri İran’ın İHA saldırılarını önlemeye çalışıyor",
-   "link": "https://defensehere.com/tr/kuveyt-hava-savunma-sistemleri-iranin-iha-saldirilarini-onlemeye-calisiyor/",
-   "date": "2026-12-14T08:17:03Z",
-   "desc": "Kuveyt Savunma Bakanlığı, hava savunma sistemlerinin ülkeye yönelik İHA saldırılarını engellemeye çalıştığını duyurdu. İran Devrim Muhafızları ise ABD’ye ait İHA’ların radyo kontrol ve iletişim merkezinin Kuveyt’teki Ali",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "KEYVAN Havacılık ve LXNAV’dan aviyonik teknolojilerde iş birliği",
-   "link": "https://defensehere.com/tr/keyvan-havacilik-ve-lxnavdan-aviyonik-teknolojilerde-is-birligi/",
-   "date": "2026-12-14T08:08:13Z",
-   "desc": "Türkiye merkezli havacılık veri sağlayıcısı KEYVAN Havacılık, Slovenya merkezli aviyonik sistem geliştiricisi ve üreticisi LXNAV ile iş birliğine imza attı. İş birliği kapsamında KEYVAN, LXNAV aviyonik cihazları için yük",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak: Başvurular başladı",
-   "link": "https://defensehere.com/tr/cumhurbaskanligi-siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak-basvurular-basladi/",
-   "date": "2026-12-14T08:05:43Z",
-   "desc": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, merkez teşkilatı ve İstanbul İl Temsilciliğinde görevlendirilmek üzere 255 sözleşmeli personel alımı gerçekleştirecek. Avukat, mühendis, diyetisyen, büro personeli, teknisyen, ",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/1.png",
-   "source": "defensehere"
-  },
-  {
-   "title": "Defence chief warns AI could help enemies build bioweapons",
-   "link": "https://ukdefencejournal.org.uk/defence-chief-warns-ai-could-help-enemies-build-bioweapons/",
-   "date": "2026-12-14T07:31:39Z",
-   "desc": "Freely available AI models are only around six months behind the most advanced systems, raising the risk of adversaries using them for cyber attacks or chemical and biological weapons, the Chief of the Defence Staff is t",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "CV90’lar Mayın Testinden Kaldı: Çekya’nın Zırhlıları Gecikiyor",
-   "link": "https://www.savunmasanayist.com/cv90lar-mayin-testinden-kaldi-cekyanin-zirhlilari-gecikiyor/",
-   "date": "2026-12-14T06:58:59Z",
-   "desc": "Çekya’nın 246 adet CV90 paletli zırhlı muharebe aracı tedarikinde mayın ve el yapımı patlayıcı testleri nedeniyle gecikme yaşanıyor. İlk gerçek koşullardaki patlama testlerinde araçların dayanma gerekliliklerini karşılay",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/CV9035-2.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Blue Flag Exercise Marks 50 Years of Command and Control Training",
@@ -548,12 +900,12 @@
    "source": "afmag"
   },
   {
-   "title": "Russia set to step up hybrid attacks on NATO, UK spies say",
-   "link": "https://ukdefencejournal.org.uk/russia-set-to-step-up-hybrid-attacks-on-nato-uk-spies-say/",
-   "date": "2026-12-14T00:01:02Z",
-   "desc": "Russia will highly likely intensify pressure on Ukraine and probably step up hybrid activity against NATO in 2027, Air Chief Marshal Sir Richard Knighton is to reveal from a declassified Joint Intelligence Committee asse",
+   "title": "Recording: Annual CDS Lecture 2026",
+   "link": "https://www.rusi.org/members-event-recordings/recording-annual-cds-lecture-2026",
+   "date": "2026-12-14T00:00:00Z",
+   "desc": "Our flagship Annual Chief of the Defence Staff Lecture examining the state of our Armed Forces and the security challenges shaping our future, given by Air Chief Marshal Sir Richard Knighton.",
    "img": null,
-   "source": "ukdj"
+   "source": "rusi"
   },
   {
    "title": "Serbian Defence Industry Disaster: New Government's Extraordinary Challenge",
@@ -572,100 +924,12 @@
    "source": "aviationist"
   },
   {
-   "title": "US special forces call in air strike on Scottish island",
-   "link": "https://ukdefencejournal.org.uk/us-special-forces-call-in-air-strike-on-scottish-island/",
-   "date": "2026-12-13T17:51:11Z",
-   "desc": "US Army Green Berets and British soldiers have called in live air strikes on Garvie Island, off Cape Wrath in the far north-west of Scotland, during joint close air support training that included RAF Typhoons, the UK Def",
-   "img": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/10147944.jpg",
-   "source": "ukdj"
-  },
-  {
    "title": "China’s New Civilian Tiltrotor Makes Public Debut at Zhuhai Airshow",
    "link": "https://theaviationist.com/2026/12/13/china-civilian-tiltrotor-zhuhai-airshow/",
    "date": "2026-12-13T17:39:28Z",
    "desc": "CCTV’s report from Zhuhai Airshow provides clearer footage of the manned tiltrotor’s flight testing, which has apparently been undergoing for some time, and reveals some interesting differences from earlier unofficial im",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/China-Tiltrotor-Zhuhai-1.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "ASELSAN Tekno Macera, 12 şehirde 90 bin çocukla buluştu",
-   "link": "https://defensehere.com/tr/aselsan-tekno-macera-12-sehirde-90-bin-cocukla-bulustu/",
-   "date": "2026-12-13T17:26:34Z",
-   "desc": "ASELSAN Genel Müdürü Ahmet Akyol, ASELSAN Tekno Macera etkinliklerinin Kültür Yolu Festivali boyunca 12 şehirde 90 bin çocuğa ulaştığını bildirdi. Akyol, sosyal medya hesabından yaptığı paylaşımda, festival süresince çoc",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/HZbjKvxXkAA-eIX.jpeg",
-   "source": "defensehere"
-  },
-  {
-   "title": "HAVELSAN, 2 kıtada 4 ülkede faaliyetlerini sürdürdü",
-   "link": "https://defensehere.com/tr/havelsan-2-kitada-4-ulkede-faaliyetlerini-surdurdu/",
-   "date": "2026-12-13T17:19:22Z",
-   "desc": "HAVELSAN Genel Müdürü Mehmet Akif Nacar, şirketin son iki haftada Güney Amerika ve Güneydoğu Asya’da 4 ülkede faaliyet gösterdiğini bildirdi. Nacar, sosyal medya hesabından yaptığı paylaşımda, HAVELSAN’ın Şili, Endonezya",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/HZbnvVJWIAEbE7n.jpeg",
-   "source": "defensehere"
-  },
-  {
-   "title": "Katmerciler, Peru’daki 44 araçlık TOMA anlaşmasının detaylarını Defensehere’ye anlattı",
-   "link": "https://defensehere.com/tr/katmerciler-perudaki-44-araclik-toma-anlasmasinin-detaylarini-defensehereye-anlatti/",
-   "date": "2026-12-13T16:42:24Z",
-   "desc": "Katmerciler Yurt Dışı Satış Direktörü İsmail Hakkı Kırkıl, Vietnam International Defence Expo’da DefenseHere’e yaptığı açıklamada, Güneydoğu Asya pazarında da yeni projeler üzerinde çalıştıklarını belirtti. Katmerciler, ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Brezilya’nın MANSUP-ER füzesinin karadan ilk atış testi başarıyla gerçekleştirildi",
-   "link": "https://defensehere.com/tr/brezilyanin-mansup-er-fuzesinin-karadan-ilk-atis-testi-basariyla-gerceklestirildi/",
-   "date": "2026-12-13T16:19:30Z",
-   "desc": "Brezilya merkezli savunma sanayii şirketi SIATT tarafından EDGE ve Brezilya Deniz Kuvvetleri iş birliğiyle geliştirilen MANSUP-ER gemisavar füzesinin karadan ilk atış testi başarıyla gerçekleştirildi. SIATT tarafından ya",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Avrupa ortak korvet programı MMPC’de ikinci aşamaya geçildi",
-   "link": "https://defensehere.com/tr/avrupa-ortak-korvet-programi-mmpcde-ikinci-asamaya-gecildi/",
-   "date": "2026-12-13T15:36:25Z",
-   "desc": "OCCAR-EA, Navantia, Fincantieri, Naval Group ve Hydrus, Modüler ve Çok Rollü Devriye Korveti (MMPC) Programı’nın ikinci aşamasına ilişkin sözleşmeleri imzalayarak Avrupa’nın ortak deniz platformunun geliştirilmesine yöne",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Rheinmetall, FlaRakPz hava savunma aracını tanıttı",
-   "link": "https://defensehere.com/tr/rheinmetall-flarakpz-hava-savunma-aracini-tanitti/",
-   "date": "2026-12-13T15:14:13Z",
-   "desc": "Rheinmetall, Alman Silahlı Kuvvetlerinin kara konuşlu hava savunma kabiliyetlerinin artırılmasına önemli katkı sağlamaya devam ediyor. Şirket geride bıraktığımız günlerde Boxer platformunu temel alan FlaRakPz hava savunm",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Yapay zeka devleri 2027’de 420 milyar dolarlık borçlanmaya hazırlanıyor",
-   "link": "https://defensehere.com/tr/yapay-zeka-devleri-2027de-420-milyar-dolarlik-borclanmaya-hazirlaniyor/",
-   "date": "2026-12-13T14:59:26Z",
-   "desc": "Yapay zeka alanındaki yatırımlarını hızlandıran teknoloji devlerinin, artan finansman ihtiyacını karşılamak için 2027’de rekor düzeyde borçlanmaya gitmesi bekleniyor. Amazon, Alphabet, Meta, Microsoft ve Oracle’ın gelece",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/oracle.webp",
-   "source": "defensehere"
-  },
-  {
-   "title": "Military aid tasks top a hundred since start of last year",
-   "link": "https://ukdefencejournal.org.uk/military-aid-tasks-top-a-hundred-since-start-of-last-year/",
-   "date": "2026-12-13T12:10:59Z",
-   "desc": "The armed forces delivered 130 Military Aid to the Civil Authorities tasks between January 2025 and December 2026, involving around 1,126 service personnel, according to answers given in Parliament . Stuart Anderson, the",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "US spy plane diverts after apparent French airspace refusal",
-   "link": "https://ukdefencejournal.org.uk/us-spy-plane-diverts-after-apparent-french-airspace-refusal/",
-   "date": "2026-12-13T10:03:58Z",
-   "desc": "A US Air Force RC-135W Rivet Joint spy plane on its way to Crete appears to have been refused permission to fly over France, turning back off the French coast and diverting to Ramstein Air Base in Germany, according to p",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Senior women target met four years early, says minister",
-   "link": "https://ukdefencejournal.org.uk/senior-women-target-met-four-years-early-says-minister/",
-   "date": "2026-12-13T07:00:13Z",
-   "desc": "Women now account for 11.5 per cent of armed forces personnel above one-star rank, up from 3.8 per cent in 2018, meeting the Ministry of Defence’s 2030 target four years early, Calvin Bailey, the Minister for Veterans an",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "F-15EX Eagle II Tasks YFQ-44 CCA to Fire AIM-120 at Live Target for the First Time",
@@ -682,38 +946,6 @@
    "desc": "Airbus Helicopters has begun flight testing the upgraded Tiger, featuring new sensors, avionics, electronic warfare systems and weapons for the French and Spanish armies. The first Tiger Mark III (Mk III) helicopter prot",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/Tiger-MkIII-Upgrade-1-scaled.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Defence Growth Board has no meetings scheduled",
-   "link": "https://ukdefencejournal.org.uk/defence-growth-board-has-no-meetings-scheduled/",
-   "date": "2026-12-12T13:37:53Z",
-   "desc": "The Defence Growth Board, created to give strategic oversight of defence-led economic growth across government, has no meetings currently scheduled, Luke Pollard has said, according to a written answer . Ben Obese-Jecty,",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Almanya’dan 3 Milyar Euroluk Dev Silah Paketi",
-   "link": "https://www.savunmasanayist.com/almanyadan-3-milyar-euroluk-dev-silah-paketi/",
-   "date": "2026-12-12T12:19:57Z",
-   "desc": "Alman parlamentosu, Alman Silahlı Kuvvetleri’nin ihtiyaçları kapsamında yaklaşık 3 milyar euro değerindeki askerî tedarik ve geliştirme projelerini onayladı. Paket kapsamında en büyük pay, Ukrayna’ya gönderilen füzelerin",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Patriot-GEM-T.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "Sırbistan’da Mühimmat Deposunda Patlama: Yüzlerce Yaralı",
-   "link": "https://www.savunmasanayist.com/sirbistanda-muhimmat-deposunda-patlama-yuzlerce-yarali/",
-   "date": "2026-12-12T08:15:01Z",
-   "desc": "Sırbistan’ın başkenti Belgrad yakınlarındaki savunma sanayii şirketi Prva Iskra-Namenska Proizvodnja’ya ait tesiste patlama meydana geldi. Şiddetli patlamanın ardından bölgede yangın çıktı. Olayda 14 kişi hayatını kaybet",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Sirbistan-patlama.jpg",
-   "source": "savunmasanayist"
-  },
-  {
-   "title": "F-16’nın Arkasına Atış Yaptı: TOLUN F’den Türkiye’de Bir İlk",
-   "link": "https://www.savunmasanayist.com/f-16nin-arkasina-atis-yapti-tolun-fden-turkiyede-bir-ilk/",
-   "date": "2026-12-12T07:37:30Z",
-   "desc": "ASELSAN tarafından geliştirilen parçacık etkili güdümlü mühimmat TOLUN F, Türk savunma sanayii tarihinde bir ilke daha imza attı. F-16 savaş uçağından gerçekleştirilen test atışında 80 kilometrenin üzerindeki hedefi başa",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/TOLUN-F.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Senate Passes Three-Month Spending Bill to Avert Shutdown",
@@ -772,14 +1004,6 @@
    "source": "twz"
   },
   {
-   "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
-   "link": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
-   "date": "2026-12-11T21:01:42Z",
-   "desc": "The consequences of growing adversary drone capabilities are proving worse than previously understood. New reporting reveals that at least 43 U.S. service members were wounded in the March 1 drone strike in Kuwait that a",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/08/GettyImages-2147784933.jpg.jpg",
-   "source": "defensenews"
-  },
-  {
    "title": "Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns",
    "link": "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns",
    "date": "2026-12-11T20:56:53Z",
@@ -812,14 +1036,6 @@
    "source": "afmag"
   },
   {
-   "title": "Troops’ pay raises outlined as Congress debates budget | Headlines",
-   "link": "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines/",
-   "date": "2026-12-11T19:16:12Z",
-   "desc": "Lawmakers are poised to finalize the amount of pay increases for service members as the Department of War suffers a setback on an official name change — those and other stories in this week’s headlines.",
-   "img": "https://cdn.jwplayer.com/videos/1GiT39uu-5ZsksG4j.mp4",
-   "source": "defensenews"
-  },
-  {
    "title": "From orbit to operations: Turning space intelligence into actionable insights",
    "link": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights/",
    "date": "2026-12-11T19:11:00Z",
@@ -844,22 +1060,6 @@
    "source": "breakingdefense"
   },
   {
-   "title": "Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil",
-   "link": "https://breakingdefense.com/2026/12/space-force-leaders-say-ties-with-canada-closest-allies-remain-strong-despite-political-turmoil/",
-   "date": "2026-12-11T18:13:22Z",
-   "desc": "“I’ve been given no new direction to change any of the partnership activities,” US Space Command head Gen. Stephen Whiting said Dec. 9.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Maj.-Gen.-Kyle-Paul--1024x576.jpeg",
-   "source": "breakingdefense"
-  },
-  {
-   "title": "Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake",
-   "link": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
-   "date": "2026-12-11T17:16:30Z",
-   "desc": "ROME — Italy’s state-controlled defense giant Leonardo has announced plans to increase its stake in Italian missile fuel and space firm Avio following moves by a Finnish firm to buy out the company . Leonardo said its bo",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-10T212701Z_1_LYNXMPEMB92FX_RTROPTP_4_FRANCE-AIRSHOW.jpg",
-   "source": "defensenews"
-  },
-  {
    "title": "US Air Force restricts Platform One access amid Chinese code discovery",
    "link": "https://www.airforce-technology.com/news/usaf-chinese-code-platform/",
    "date": "2026-12-11T17:10:12Z",
@@ -868,44 +1068,12 @@
    "source": "airforcetech"
   },
   {
-   "title": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher",
-   "link": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
-   "date": "2026-12-11T17:09:00Z",
-   "desc": "The autonomous mobility platform is the part of the CAML that controls the self-driving, optionally crewed base and the munitions pallet of the platform.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261211_oshkosh_caml_launcher_HANDOUT-e1797027485765-1024x577.png",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence",
    "link": "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence",
    "date": "2026-12-11T16:53:55Z",
    "desc": "For the first time in nearly a decade, the U.S. Navy has created a new numbered fleet . The 9th Fleet will assume control of the service’s leg of the nation’s nuclear triad that includes 10 Ohio class nuclear-armed balli",
    "img": "https://www.twz.com/wp-content/uploads/2024/06/navy-ssbn-doomsday-plane-show-of-force-norway.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "The Army’s wheeled fleet needs Congress’s help",
-   "link": "https://breakingdefense.com/2026/12/the-armys-wheeled-fleet-needs-congresss-help/",
-   "date": "2026-12-11T16:23:10Z",
-   "desc": "The Army must adapt its existing vehicles for an era of contested logistics while Congress provides the funding and flexibility to sustain them, John Ferrari argues.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/03/230302_-FMTV_japan_3762685-scaled-e1677771558530-1024x576.jpg",
-   "source": "breakingdefense"
-  },
-  {
-   "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
-   "link": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
-   "date": "2026-12-11T16:07:28Z",
-   "desc": "VIENNA — Germany’s parliamentary budget committee cleared several military procurement and development proposals this week, led by a purchase of additional Patriot air defense interceptors to help replenish stocks after ",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2280243566.jpg",
-   "source": "defensenews"
-  },
-  {
-   "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
-   "link": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
-   "date": "2026-12-11T15:37:12Z",
-   "desc": "Lockheed Martin on Thursday announced two tests aimed at both sides of the drone fight. In one, a single operator directed a swarm of more than 30 small uncrewed aircraft, including defensive swarms cued by a counter-dro",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-88.jpg",
-   "source": "defensenews"
   },
   {
    "title": "Northrop Grumman and the U.S. Air Force Complete SiAW Developmental Flight Test",
@@ -924,14 +1092,6 @@
    "source": "airforcetech"
   },
   {
-   "title": "Space Force standing up new acquisition shop for global orbital cargo delivery network",
-   "link": "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/",
-   "date": "2026-12-11T14:06:00Z",
-   "desc": "The new acquisition program is aimed at creating a “mature space logistics network,” Maj. Gen. Stephen Purdy said.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/07/rocket_Cargo-1024x576.png",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Forecasts: global electronic warfare market (2026-2036)",
    "link": "https://www.airforce-technology.com/features/forecasts-global-electronic-warfare-market-2026-2036/",
    "date": "2026-12-11T12:17:50Z",
@@ -948,44 +1108,12 @@
    "source": "warontherocks"
   },
   {
-   "title": "Facing Cyberattack Swarms, Air Force Turns to AI Tools for Faster Analysis",
-   "link": "https://www.airandspaceforces.com/cyberattack-swarms-air-force-ai-tools-analysis/",
-   "date": "2026-12-11T03:53:56Z",
-   "desc": "SAN ANTONIO —Facing swarms of cyberattacks, the Air Force is deploying two commercial AI tools to assist human analysts in defending the service’s networks. Lt. Gen. Thomas Hensley, commander of the 16th Air Force, detai",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/profile-900x600.jpg",
-   "source": "afmag"
-  },
-  {
-   "title": "Space Development Agency Will Close, but Its ‘Model’ Will Live On",
-   "link": "https://www.airandspaceforces.com/space-development-agency-entity-model-space-force-acquisition/",
-   "date": "2026-12-11T02:04:05Z",
-   "desc": "ORLANDO, Fla. —The Space Development Agency will soon be dissolved, but Space Force leaders say the coming reorganization is a necessary step on the road to sweeping acquisition reforms. The House and Senate released dif",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/55531287735_542f349589_o-900x600.jpg",
-   "source": "afmag"
-  },
-  {
-   "title": "CCAs Flew Unescorted Across the Nation—Without Refueling",
-   "link": "https://www.airandspaceforces.com/four-ccas-flew-cross-country-unescorted-no-refueling/",
-   "date": "2026-12-11T01:34:46Z",
-   "desc": "ORLANDO, Fla. —Four Collaborative Combat Aircraft flew autonomously across the country Dec. 3 without any manned planes to escort them, Air Force Secretary Troy Meink confirmed Dec. 9, marking a significant milestone for",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/04/260408-F-AT754-1046-900x600.jpeg",
-   "source": "afmag"
-  },
-  {
    "title": "Foreign hackers targeted Cyber Command: sources",
    "link": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/",
    "date": "2026-12-11T01:00:00Z",
    "desc": "U.S. Cyber Command was targeted by foreign hackers who may have used AI-backed tools, according to two people familiar with the matter. Chinese government-linked hackers are suspected in attempts to penetrate networks of",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/10/GettyImages_2300322205-1/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "Lawmakers Question NORAD Nominee over Deadly Aerial Attack in Iran War",
-   "link": "https://www.airandspaceforces.com/lawmakers-grill-norad-nominee-over-deadly-aerial-attacks/",
-   "date": "2026-12-11T00:57:39Z",
-   "desc": "The Army general nominated to oversee the defense of North America, including its integrated air and missile defense, faced tough questions from lawmakers over his handling of a deadly drone attack on U.S. forces during ",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/11/7932504-900x600.jpg",
-   "source": "afmag"
   },
   {
    "title": "F-15s Could Carry A Whopping 70 Laser-Guided Rockets With New Adapters",
@@ -1068,28 +1196,12 @@
    "source": "defenseone"
   },
   {
-   "title": "Trump Class Battleship Faces New Hurdles In Dueling Defense Policy Bills",
-   "link": "https://www.twz.com/sea/trump-class-battleship-faces-new-hurdles-in-dueling-defense-policy-bills",
-   "date": "2026-12-10T17:44:37Z",
-   "desc": "The House and Senate have put forward different versions of an annual defense policy bill, but are in agreement on many points. Among them are demands for key weapons and propulsion systems testing to be completed before",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/congress-presses-forward-with-trump-class-battleship-guardrails.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "Defense One Futures, Ep. 2: ‘Robot War, Part II’",
    "link": "https://www.defenseone.com/technology/2026/12/robot-wars-part-ii-defense-one-futures-ep-2/417690/",
    "date": "2026-12-10T17:38:14Z",
    "desc": "Just beyond Ukraine’s battle lines in the east, where robotic forces face off above once-occupied villages and barren fields, NATO planners are watching, learning, and changing how the alliance trains. Allied militaries ",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/10/Screenshot_2026_12_10_at_11.52.21AM-1/large.png",
    "source": "defenseone"
-  },
-  {
-   "title": "British AH-64 Apaches To Get Anduril’s Autonomous Wingmen (Updated)",
-   "link": "https://www.twz.com/air/british-ah-64-apaches-to-get-andurils-autonomous-wingmen-reports",
-   "date": "2026-12-10T16:21:13Z",
-   "desc": "Anduril Industries has been selected to develop autonomous loyal wingman drones for the British Army’s AH-64E Apache attack helicopters, according to multiple reports . The decision gives the U.S. defense technology comp",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/BRITISH-ARMY-AH-64-APACHE.jpg?quality=85",
-   "source": "twz"
   },
   {
    "title": "NSA is working with AI companies to ward off spies",
@@ -1164,22 +1276,6 @@
    "source": "defenseone"
   },
   {
-   "title": "Biggest obstacle to Trump's contracting reforms? The loss of federal workers, industry group says",
-   "link": "https://www.defenseone.com/policy/2026/12/trumps-contracting-reforms-loss-federal-workers/417693/",
-   "date": "2026-12-10T01:00:00Z",
-   "desc": "The Trump administration has issued several directives aimed at reducing fraud in federal contracting and ensuring that such spending is aligned with the president’s priorities. Even so, a trade association for federal c",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/09/120926_Getty_GovExec_White_House-2/large.jpg",
-   "source": "defenseone"
-  },
-  {
-   "title": "The Space Force has a war plan for its orbital weapons, combatant commander says",
-   "link": "https://www.defenseone.com/threats/2026/12/space-force-has-war-plan-its-orbital-weapons-combatant-commander-says/417689/",
-   "date": "2026-12-10T00:21:31Z",
-   "desc": "ORLANDO, Fla.—U.S. Space Command has been thinking about space weapons lately, including a plan to use its own. Gen. Stephen Whiting, who leads the combatant command, revealed the existence of that plan on Wednesday. Kno",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/09/10146312/large.jpg",
-   "source": "defenseone"
-  },
-  {
    "title": "The Counterterrorist Financing Challenge of Territorial Control and Coercive Economic Governance",
    "link": "https://www.rusi.org/explore-our-research/publications/external-publications/counterterrorist-financing-challenge-territorial-control-and-coercive-economic-governance",
    "date": "2026-12-10T00:00:00Z",
@@ -1228,36 +1324,12 @@
    "source": "aviationist"
   },
   {
-   "title": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
-   "link": "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
-   "date": "2026-12-09T20:58:55Z",
-   "desc": "U.S. Air Force YFQ-42 Vengeance and YFQ-44 Fury Collaborative Combat Aircraft (CCA) flew 1,700 nautical miles without any escorting chase planes last week to make their first appearance at a large-force employment (LFE) ",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/usaf-cca-drones-long-range-trip-details-implications.jpg?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "France Eyes Conventional Medium-Range Ballistic Missile Capability",
-   "link": "https://www.twz.com/land/france-eyes-conventional-medium-range-ballistic-missile-capability",
-   "date": "2026-12-09T19:41:09Z",
-   "desc": "France is examining the feasibility of a new 2,500-kilometer (1,550-mile) ground-launched ballistic missile equipped with a conventional warhead, for potential deployment from 2035. The Directorate General of Armaments (",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/PLUTON-BALLISTIC-MISSILE.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "What Surprised Us in 2026",
    "link": "https://warontherocks.com/what-surprised-us-in-2026/",
    "date": "2026-12-09T19:30:35Z",
    "desc": "The past year brought some major developments in international affairs, including the U.S. capture and removal of Venezuelan President Nicolás Maduro, war with Iran and its many consequences, the Houthis capturing more t",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "All the ways the latest NDAA draft attempts to rein in Hegseth",
-   "link": "https://www.defenseone.com/threats/2026/12/congress-hegseth-iran-oversight/417661/",
-   "date": "2026-12-09T18:54:29Z",
-   "desc": "After a long year of contentious hearings and unanswered requests for information , Congress is poised to put accountability requirements into law in an attempt to rein in beleaguered Defense Secretary Pete Hegseth. Most",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/09/hegseth_GettyImages_2273127506/large.jpg",
-   "source": "defenseone"
   },
   {
    "title": "BAE Systems receives second US Air Force order for dual-mode APKWS",
@@ -1308,44 +1380,12 @@
    "source": "rusi"
   },
   {
-   "title": "Missiles or Medicines? The Health–Defence Security Trade-Off",
-   "link": "https://www.rusi.org/explore-our-research/publications/commentary/missiles-or-medicines-health-defence-security-trade",
-   "date": "2026-12-09T00:00:00Z",
-   "desc": "Cutting health aid to fund defence may help deter Russia, but it risks weakening UK pandemic preparedness, conflict prevention and soft power.",
-   "img": null,
-   "source": "rusi"
-  },
-  {
-   "title": "USAF Says F-35 Damaged in Combat in Early 2026 Prompted Rush to Clear Supersonic Internal Weapons Release",
-   "link": "https://theaviationist.com/2026/12/08/usaf-f-35-damaged-supersonic-internal-weapons-release/",
-   "date": "2026-12-08T22:59:13Z",
-   "desc": "The U.S. Air Force says it certified supersonic internal release of four munitions after an F-35 was damaged during combat operations, possibly referring to the emergency landing in Middle East in March. The U.S. Air For",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/260410-F-F3413-1001.jpg",
-   "source": "aviationist"
-  },
-  {
    "title": "Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal",
    "link": "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal/",
    "date": "2026-12-08T19:45:51Z",
    "desc": "In 2025, Henry Ziemer wrote “The Future of Criminal Drone Use in Latin America,” where he argued the dangers of criminal groups in Latin America innovating their drone tactics so quickly. A year later, we asked him to re",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "AeroVironment to supply LOCUST X3 laser system to US Air Force",
-   "link": "https://www.airforce-technology.com/news/av-locust-x3-laser-system-air-force-testers/",
-   "date": "2026-12-08T18:13:20Z",
-   "desc": "AeroVironment (AV) has been awarded a $12.93m US Air Force (USAF) contract to supply the 704th Test Group with its LOCUST X3 high-energy laser weapon system.",
-   "img": null,
-   "source": "airforcetech"
-  },
-  {
-   "title": "Thales UK secures RAF High-G centrifuge extension",
-   "link": "https://www.airforce-technology.com/news/thales-uk-secures-raf-high-g-centrifuge-extension/",
-   "date": "2026-12-08T13:34:24Z",
-   "desc": "Thales UK has secured a multi-year extension to maintain and provide High-G training at a specialist centrifuge facility at RAF Cranwell.",
-   "img": null,
-   "source": "airforcetech"
   },
   {
    "title": "Stellarion unveils Dominor",
@@ -1364,14 +1404,6 @@
    "source": "warontherocks"
   },
   {
-   "title": "Episode 135: The View from Doha: What the Gulf Wants from Europe",
-   "link": "https://www.rusi.org/podcasts/global-security-briefing/episode-135-view-doha-what-gulf-wants-europe",
-   "date": "2026-12-08T00:00:00Z",
-   "desc": "Three experts on Middle East security join Dr Burcu Özçelik at the Doha Forum to discuss US–Iran diplomacy and Europe's role in the Gulf region.",
-   "img": null,
-   "source": "rusi"
-  },
-  {
    "title": "When AI Does the Homework, Students Lose the Skills That Matter Most",
    "link": "https://www.rand.org/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills.html",
    "date": "2026-12-07T21:00:00Z",
@@ -1380,28 +1412,12 @@
    "source": "rand"
   },
   {
-   "title": "The Two Zelenskys, Part II",
-   "link": "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii/",
-   "date": "2026-12-07T19:50:43Z",
-   "desc": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukr",
-   "img": null,
-   "source": "warontherocks"
-  },
-  {
    "title": "Uplift360 flies a drone component built from fully sovereign, supply-chain-secure advanced materials",
    "link": "https://euro-sd.com/2026/12/news/exclusive-news/54950/uplift360/",
    "date": "2026-12-07T10:11:19Z",
    "desc": "Uplift360 has broken new ground by achieving the flight of a drone component made from advanced material that is secure … mehr... The post Uplift360 flies a drone component built from fully sovereign, supply-chain-secure",
    "img": "https://euro-sd.com/wp-content/uploads/2026/12/Volander-UAV-300x156.jpg",
    "source": "eurosd"
-  },
-  {
-   "title": "The Promise and Peril of Underwater Autonomy",
-   "link": "https://warontherocks.com/cogs-of-war/the-promise-and-peril-of-underwater-autonomy/",
-   "date": "2026-12-07T09:00:30Z",
-   "desc": "As the Navy rethinks the balance between crewed and unmanned platforms, a new crop of startups is building vehicles that must operate in the ocean’s depths with no GPS and minimal communications. Rep. Jack Bergman and Ne",
-   "img": null,
-   "source": "warontherocks"
   },
   {
    "title": "Shahed Drones: Iran Increases Production",
@@ -1434,14 +1450,6 @@
    "desc": "In July, Montana became the first state to license clinics to offer patients who are not terminally ill drugs and devices that are not FDA-approved. Access to experimental treatments may provide patients with hope, but t",
    "img": null,
    "source": "rand"
-  },
-  {
-   "title": "With support from Daimler Truck",
-   "link": "https://euro-sd.com/2026/12/news/exclusive-news/54928/daimler/",
-   "date": "2026-12-03T09:44:41Z",
-   "desc": "Global Truck Systems launches truck assembly in Senegal for the West African market Daimler Truck and Global Truck Systems (GTS) … mehr... The post With support from Daimler Truck appeared first on European Security & De",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/26DT192_010-300x212.jpg",
-   "source": "eurosd"
   },
   {
    "title": "A 'Perfect Storm' of U.S. Security Risks: Q&A with Anu Narayanan",
