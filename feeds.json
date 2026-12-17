@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:38:36Z",
+ "generated": "2026-12-17T03:55:17Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,9 +186,9 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-16T20:10:17Z",
+   "latest": "2026-12-17T02:29:45Z",
    "error": null,
-   "ms": 135
+   "ms": 279
   },
   {
    "id": "breakingdefense",
@@ -196,15 +196,15 @@
    "count": 12,
    "latest": "2026-12-16T20:48:58Z",
    "error": null,
-   "ms": 108
+   "ms": 186
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-16T03:58:03Z",
+   "latest": "2026-12-17T03:26:24Z",
    "error": null,
-   "ms": 119
+   "ms": 366
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-16T20:52:39Z",
    "error": null,
-   "ms": 136
+   "ms": 375
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-16T16:24:12Z",
    "error": null,
-   "ms": 187
+   "ms": 161
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-16T21:01:52Z",
+   "latest": "2026-12-17T00:36:33Z",
    "error": null,
-   "ms": 99
+   "ms": 268
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-16T09:00:06Z",
    "error": null,
-   "ms": 103
+   "ms": 331
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 9,
    "latest": "2026-12-16T15:35:00Z",
    "error": null,
-   "ms": 344
+   "ms": 274
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-16T20:00:35Z",
    "error": null,
-   "ms": 962
+   "ms": 1103
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-14T21:20:23Z",
    "error": null,
-   "ms": 131
+   "ms": 224
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-16T00:00:00Z",
    "error": null,
-   "ms": 536
+   "ms": 616
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-16T19:04:24Z",
    "error": null,
-   "ms": 350
+   "ms": 527
   },
   {
    "id": "savunmasanayist",
@@ -284,15 +284,15 @@
    "count": 10,
    "latest": "2026-12-16T14:13:37Z",
    "error": null,
-   "ms": 648
+   "ms": 771
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-16T18:57:47Z",
+   "latest": "2026-12-16T20:33:46Z",
    "error": null,
-   "ms": 1305
+   "ms": 1644
   }
  ],
  "trending": [
@@ -303,7 +303,12 @@
   },
   {
    "term": "F-35",
-   "n": 8,
+   "n": 7,
+   "sources": 3
+  },
+  {
+   "term": "Sentinel ICBM",
+   "n": 6,
    "sources": 4
   },
   {
@@ -315,14 +320,49 @@
    "term": "CDS",
    "n": 6,
    "sources": 3
-  },
-  {
-   "term": "Sentinel ICBM",
-   "n": 5,
-   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "Army’s new munitions tracker uses AI to forecast usage, solve problems",
+   "link": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
+   "date": "2026-12-17T03:26:24Z",
+   "desc": "In the age of AI, it’s not enough for the Army to just keep track of how many munitions it has and how many it’s using downrange and in training. So when it came time to sunset the 20-year-old Total Ammunitions Managemen",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/16/10161381/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "The estimated cost of the Sentinel ICBM program has doubled",
+   "link": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
+   "date": "2026-12-17T02:47:23Z",
+   "desc": "The Sentinel intercontinental ballistic missile program could cost $185 billion over the coming decades, Pentagon officials said Wednesday, more than double what the Air Force had expected to spend in 2020. The officials",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/16/9523938/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
+   "link": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
+   "date": "2026-12-17T02:29:45Z",
+   "desc": "Veteran Sen. Thom Tillis, R-N.C., said lawmakers will extend their session to talk through major bills, including the National Defense Authorization Act.",
+   "img": "https://cdn.jwplayer.com/videos/h4hFBY8r-5ZsksG4j.mp4",
+   "source": "defensenews"
+  },
+  {
+   "title": "Senators prepared to work through weekend as NDAA remains unresolved",
+   "link": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+   "date": "2026-12-17T01:20:54Z",
+   "desc": "Senators have been told to prepare to stay in Washington through the weekend to pass the National Defense Authorization Act , a defense bill approved every year to fund the U.S. military. “There are certain things like t",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Tillis-2.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators",
+   "link": "https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
+   "date": "2026-12-17T00:36:33Z",
+   "desc": "The U.S. Army is exploring options for roll-on/roll-off systems to provide oxygen to MV-75 Cheyenne II tiltrotor crews. The service is interested in this capability specifically to expand options for MV-75 self-deploymen",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/mv-75-supplemental-oxygen-long-distance-self-deployment.jpg?quality=85",
+   "source": "twz"
+  },
   {
    "title": "Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost",
    "link": "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost",
@@ -335,7 +375,7 @@
    "title": "Sentinel ICBM Costs Rise as Air Force Restructures Program",
    "link": "https://www.airandspaceforces.com/sentinel-icbm-cost-up-air-force-program-restructure/",
    "date": "2026-12-16T20:52:39Z",
-   "desc": "The Air Force now expects its next-generation intercontinental ballistic missile, the LGM-35A Sentinel, to cost anywhere from $155 billion to $185 billion following a major restructuring of the program. Air Force Gen. Da",
+   "desc": "The Air Force now expects its next-generation intercontinental ballistic missile, the LGM-35A Sentinel , to cost anywhere from $155 billion to $185 billion following a major restructuring of the program. Air Force Gen. D",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/09/260914-F-AF000-1003-900x600.jpeg",
    "source": "afmag"
   },
@@ -354,6 +394,14 @@
    "desc": "New language in the annual defense policy bill would give defense contractors greater control over their intellectual property.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU49-Copy-01.00_00_28_20.Still003-1024x576.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "İngiltere’den Rolls-Royce’a denizaltı reaktörü üretimi için 600 milyon sterlinlik sözleşme",
+   "link": "https://defensehere.com/tr/ingiltereden-rolls-roycea-denizalti-reaktoru-uretimi-icin-600-milyon-sterlinlik-sozlesme/",
+   "date": "2026-12-16T20:33:46Z",
+   "desc": "İngiltere Savunma Bakanlığı, SSN-AUKUS denizaltıları için reaktör çekirdeği üretim kapasitesinin artırılması amacıyla Rolls-Royce Submarines ile şirketin Derby’deki Raynesway yerleşkesinde kurulacak yeni tesislerin tasar",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "New Sentinel ICBM costs rise again in newest estimate, up to $185 billion",
@@ -380,6 +428,14 @@
    "source": "defensenews"
   },
   {
+   "title": "Fincantieri, Seven Seas Prestige’i teslim etti",
+   "link": "https://defensehere.com/tr/fincantieri-seven-seas-prestigei-teslim-etti/",
+   "date": "2026-12-16T20:08:09Z",
+   "desc": "Fincantieri, dünyanın önde gelen ultra lüks kruvaziyer şirketlerinden Regent Seven Seas Cruises için inşa ettiği yeni ultra lüks kruvaziyer gemisi Seven Seas Prestige’i Marghera Tersanesi’nde teslim etti. Seven Seas Pres",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "Britain must spell out how it would hit back, MPs say",
    "link": "https://ukdefencejournal.org.uk/britain-must-spell-out-how-it-would-hit-back-mps-say/",
    "date": "2026-12-16T20:00:35Z",
@@ -394,6 +450,14 @@
    "desc": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/07/kadena-scaled-e1720024672342-1024x577.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "L3Harris, artırılmış menzilli roket motorunun statik ateşleme testini tamamladı",
+   "link": "https://defensehere.com/tr/l3harris-artirilmis-menzilli-roket-motorunun-statik-atesleme-testini-tamamladi/",
+   "date": "2026-12-16T19:40:43Z",
+   "desc": "L3Harris, öz kaynaklarıyla geliştirdiği ve ABD Kara Kuvvetlerinin Artırılmış Menzilli Güdümlü Çok Namlulu Roketatar Sistemi (ER GMLRS) gibi programlarında kullanılabilecek katı yakıtlı roket motorunun statik ateşleme tes",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Skyranger 35: Rheinmetall Delivers to International Customers",
@@ -504,30 +568,6 @@
    "link": "https://defensehere.com/tr/hollandali-tersane-damenden-almanyaya-19-milyar-avroluk-firkateyn-davasi/",
    "date": "2026-12-16T17:36:03Z",
    "desc": "Hollandalı tersane Damen, Alman donanması için inşa edilmesi planlanan ancak haziran ayında iptal edilen F126 tipi fırkateyn projesi nedeniyle Alman hükümetine karşı yaklaşık 1,9 milyar avro tutarında tazminat davası açt",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "STM, 8 tersanede 28 askerî geminin inşasında eş zamanlı görev alıyor",
-   "link": "https://defensehere.com/tr/stm-8-tersanede-28-askeri-geminin-insasinda-es-zamanli-gorev-aliyor/",
-   "date": "2026-12-16T17:34:32Z",
-   "desc": "Türkiye’nin savunma sanayisi şirketlerinden STM , askerî deniz platformları alanındaki mühendislik ve proje yönetimi kabiliyetini büyütmeye devam ediyor. Şirket, bugün 8 farklı tersanede toplam 28 askerî geminin inşa sür",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/videoframe_5671.png",
-   "source": "defensehere"
-  },
-  {
-   "title": "Türkiye’nin F-35’leri “hızlı bir şekilde” alacak olması İsrail’in gündeminde",
-   "link": "https://defensehere.com/tr/turkiyenin-f-35leri-hizli-bir-sekilde-alacak-olmasi-israilin-gundeminde/",
-   "date": "2026-12-16T17:30:44Z",
-   "desc": "ABD Başkanı Donald Trump’ın Türkiye’nin F-35 savaş uçaklarını “hızlı bir şekilde” alacağını açıklaması, İsrail basınında gündem oldu. İsrail basını, Trump’ın G20 Liderler Zirvesi’nde Türkiye’ye F-35 satışına ilişkin açık",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Avrupa ülkeleri Ukrayna için ortak Patriot füze rezervi oluşturmayı planlıyor",
-   "link": "https://defensehere.com/tr/avrupa-ulkeleri-ukrayna-icin-ortak-patriot-fuze-rezervi-olusturmayi-planliyor/",
-   "date": "2026-12-16T17:27:32Z",
-   "desc": "Bazı Avrupa ülkeleri, Rusya-Ukrayna savaşında Kiev’in hava savunmasındaki açıklarını kapatmak amacıyla Avrupa’daki müttefikler arasında ortak bir Patriot hava savunma füzesi havuzu oluşturmayı planlıyor. Almanya’nın önde",
    "img": null,
    "source": "defensehere"
   },
@@ -844,14 +884,6 @@
    "source": "defensenews"
   },
   {
-   "title": "These robot chefs will take your order now",
-   "link": "https://www.defensenews.com/video/2026/12/15/these-robot-chefs-will-take-your-order-now/",
-   "date": "2026-12-15T19:57:25Z",
-   "desc": "In a bid to serve up fresh, healthy meals to troops who can’t visit a dining facility during regular hours, the Army is turning to technology for a solution.",
-   "img": "https://cdn.jwplayer.com/videos/6EYqHgCE-5ZsksG4j.mp4",
-   "source": "defensenews"
-  },
-  {
    "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
    "link": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting/",
    "date": "2026-12-15T19:40:00Z",
@@ -898,14 +930,6 @@
    "desc": "In an unexpected announcement, General Atomics says it restarted production of MQ-9A Reaper drones to meet demands from the U.S. Air Force and other customers. A new Block 10 version is also in the works. A key driver he",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/mq-9-reaper-production-restart-new-variant-development.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Automatic draft registration set to begin",
-   "link": "https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/",
-   "date": "2026-12-15T18:03:17Z",
-   "desc": "Automatic registration into the U.S. military draft pool is scheduled by law to begin on Friday for eligible men — but details of the rollout of the process remain unclear.",
-   "img": "https://cdn.jwplayer.com/videos/0XBnfpVb-5ZsksG4j.mp4",
-   "source": "defensenews"
   },
   {
    "title": "General Atomics Reopens MQ-9 Production Line After Reaper Losses Against Iran",
@@ -1188,14 +1212,6 @@
    "source": "airforcetech"
   },
   {
-   "title": "The Story Of The Next Generation Air Dominance Program That Gave Birth To The F-47 From Its Creator",
-   "link": "https://www.twz.com/air/the-story-of-the-next-generation-air-dominance-program-that-gave-birth-to-the-f-47-from-its-creator",
-   "date": "2026-12-14T15:41:48Z",
-   "desc": "It isn’t a stretch to suggest that ex-Air Force Secretary Frank Kendall is the father of America’s Next Generation Air Dominance (NGAD) program. In a prior role as the Pentagon’s chief weapons buyer, he developed the sec",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/NGAD-history-1.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
    "link": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
    "date": "2026-12-14T09:00:20Z",
@@ -1377,22 +1393,6 @@
    "date": "2026-12-10T18:00:00Z",
    "desc": "Republicans and Democrats on the House Homeland Security Committee appeared to accept that U.S. institutions need to more quickly adopt the latest cryptographic security standards after a classified Wednesday briefing fr",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/10/GettyImages_2308575156-1/large.jpg",
-   "source": "defenseone"
-  },
-  {
-   "title": "Defense One Futures, Ep. 2: ‘Robot War, Part II’",
-   "link": "https://www.defenseone.com/technology/2026/12/robot-wars-part-ii-defense-one-futures-ep-2/417690/",
-   "date": "2026-12-10T17:38:14Z",
-   "desc": "Just beyond Ukraine’s battle lines in the east, where robotic forces face off above once-occupied villages and barren fields, NATO planners are watching, learning, and changing how the alliance trains. Allied militaries ",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/10/Screenshot_2026_12_10_at_11.52.21AM-1/large.png",
-   "source": "defenseone"
-  },
-  {
-   "title": "NSA is working with AI companies to ward off spies",
-   "link": "https://www.defenseone.com/threats/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417705/",
-   "date": "2026-12-10T16:00:00Z",
-   "desc": "The NSA said Tuesday that it is “collaborating” with artificial intelligence labs in an effort to defend them against overseas spies and to help advance research relevant to national security. A spokesperson for the fore",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/10/120826NSANG/large.jpg",
    "source": "defenseone"
   },
   {
