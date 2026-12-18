@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:42:21Z",
+ "generated": "2026-12-18T11:46:15Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,9 +186,9 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-17T22:49:09Z",
+   "latest": "2026-12-18T11:21:06Z",
    "error": null,
-   "ms": 181
+   "ms": 171
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-17T20:34:46Z",
    "error": null,
-   "ms": 137
+   "ms": 136
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-17T20:32:11Z",
    "error": null,
-   "ms": 647
+   "ms": 142
   },
   {
    "id": "afmag",
@@ -212,15 +212,15 @@
    "count": 9,
    "latest": "2026-12-18T00:26:00Z",
    "error": null,
-   "ms": 205
+   "ms": 223
   },
   {
    "id": "airforcetech",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-17T15:46:04Z",
+   "latest": "2026-12-17T18:00:40Z",
    "error": null,
-   "ms": 125
+   "ms": 132
   },
   {
    "id": "twz",
@@ -228,15 +228,15 @@
    "count": 12,
    "latest": "2026-12-18T01:06:00Z",
    "error": null,
-   "ms": 209
+   "ms": 130
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-17T21:05:42Z",
+   "latest": "2026-12-18T08:30:12Z",
    "error": null,
-   "ms": 376
+   "ms": 167
   },
   {
    "id": "rand",
@@ -244,15 +244,15 @@
    "count": 10,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 140
+   "ms": 411
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-17T11:00:18Z",
+   "latest": "2026-12-18T11:00:30Z",
    "error": null,
-   "ms": 1026
+   "ms": 1153
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-17T01:03:32Z",
    "error": null,
-   "ms": 94
+   "ms": 67
   },
   {
    "id": "rusi",
@@ -268,47 +268,43 @@
    "count": 12,
    "latest": "2026-12-17T00:00:00Z",
    "error": null,
-   "ms": 77
+   "ms": 171
   },
   {
    "id": "eurosd",
    "status": "ok",
    "count": 6,
-   "latest": "2026-12-17T08:58:56Z",
+   "latest": "2026-12-18T10:10:54Z",
    "error": null,
-   "ms": 553
+   "ms": 185
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-17T12:38:04Z",
+   "latest": "2026-12-18T11:09:31Z",
    "error": null,
-   "ms": 467
+   "ms": 674
   },
   {
    "id": "defensehere",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 166"
+   "status": "ok",
+   "count": 10,
+   "latest": "2026-12-17T18:58:15Z",
+   "error": null,
+   "ms": 1376
   }
  ],
  "trending": [
   {
    "term": "F-35",
    "n": 7,
-   "sources": 4
-  },
-  {
-   "term": "Reaper",
-   "n": 5,
-   "sources": 4
+   "sources": 5
   },
   {
    "term": "Lockheed",
-   "n": 5,
-   "sources": 4
+   "n": 6,
+   "sources": 5
   },
   {
    "term": "Iran",
@@ -319,9 +315,102 @@
    "term": "Sentinel",
    "n": 4,
    "sources": 4
+  },
+  {
+   "term": "Reaper",
+   "n": 4,
+   "sources": 3
   }
  ],
  "items": [
+  {
+   "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
+   "link": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
+   "date": "2026-12-18T11:21:06Z",
+   "desc": "WARSAW, Poland — Authorities in Poland are tightening security at Europe’s only major production facility of trinitrotoluene (TNT) in the country, following a deadly blast at a Serbian plant this month. Outside Russia, t",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2309138753.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "Eurofighter’da 2. Türk Pilotun Yalnız Uçuşu da Tamam",
+   "link": "https://www.savunmasanayist.com/eurofighterda-2-turk-pilotun-yalniz-ucusu-da-tamam/",
+   "date": "2026-12-18T11:09:31Z",
+   "desc": "Türkiye’nin Eurofighter Typhoon tedarik süreci kapsamında Birleşik Krallık’ta eğitim gören ikinci Türk pilot, ilk yalnız uçuşunu başarıyla tamamladı. Türkiye’nin Eurofighter Typhoon savaş uçağı tedarik sürecine yönelik e",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/09/eurofighter-ingiltere-pilot-egitim.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "BAE wins US Army deal to upgrade Hercules recovery vehicles",
+   "link": "https://ukdefencejournal.org.uk/bae-wins-us-army-deal-to-upgrade-hercules-recovery-vehicles/",
+   "date": "2026-12-18T11:00:30Z",
+   "desc": "BAE Systems has received a $136.8 million contract from the US Army to upgrade fielded M88A2 HERCULES armoured recovery vehicles, the only operational vehicle able to recover the M1 Abrams tank, according to the company ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "No plan to hand Army Wildcats to the Fleet Air Arm",
+   "link": "https://ukdefencejournal.org.uk/no-plan-to-hand-army-wildcats-to-the-fleet-air-arm/",
+   "date": "2026-12-18T11:00:11Z",
+   "desc": "There are no plans to convert any of the British Army’s Wildcat AH1 helicopters to the Royal Navy’s HMA2 standard for the Fleet Air Arm once they start leaving service from 2027, according to an answer given in Parliamen",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Babcock picks Devonport to build Patria 6×6 armoured vehicle",
+   "link": "https://ukdefencejournal.org.uk/babcock-picks-devonport-to-build-patria-6x6-armoured-vehicle/",
+   "date": "2026-12-18T10:41:52Z",
+   "desc": "Babcock intends to build the Patria 6×6 armoured vehicle at Devonport Royal Dockyard, where it built more than 700 Jackals for the British Army, subject to contract and approvals under the Common Armoured Vehicle System ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Enforce Tac 2027 combines growth with new momentum",
+   "link": "https://euro-sd.com/2026/12/news/exclusive-news/55006/enforce-tac-2027-combines-growth-with-new-momentum/",
+   "date": "2026-12-18T10:10:54Z",
+   "desc": "Ten exhibition halls, new hall layout and the Czech Republic as the partner country Under the theme “ Integrated Security … mehr... The post Enforce Tac 2027 combines growth with new momentum appeared first on European S",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/258_NM_Enforce_Tac_01_Main_Stage-300x200.jpg",
+   "source": "eurosd"
+  },
+  {
+   "title": "British Army on standby for secret Arctic operation",
+   "link": "https://ukdefencejournal.org.uk/british-army-on-standby-for-secret-arctic-operation/",
+   "date": "2026-12-18T09:59:28Z",
+   "desc": "The British Army has been placed on standby to support a secret multinational operation involving the movement of a substantial quantity of cargo across the United Kingdom later this month, the UK Defence Journal underst",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "TUSAŞ’tan KAAN Takvimi: P1 Uçuşuna Günler Kaldı",
+   "link": "https://www.savunmasanayist.com/tusastan-kaan-takvimi-p1-ucusuna-gunler-kaldi/",
+   "date": "2026-12-18T09:31:56Z",
+   "desc": "TUSAŞ Genel Müdürü Mehmet Demiroğlu, KAAN P1 prototipinin ilk uçuşu için günler kaldığını açıkladı. P2 prototipinin ise 2027’nin başında havalanması planlanıyor. Aviation Week’e konuşan Demiroğlu Milli Muharip Uçak KAAN ",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/11/kaan.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "North Korea’s Emerging Drone-Enabled Way of War",
+   "link": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
+   "date": "2026-12-18T08:30:12Z",
+   "desc": "What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched it",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "Kraken Technology Group Opens First U.S. Manufacturing Facility",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55001/kraken-2/",
+   "date": "2026-12-18T07:44:49Z",
+   "desc": "The 65-acre facility establishes U.S. domestic design, manufacturing and integration capabilities for Kraken’s growing portfolio of uncrewed maritime systems. Kraken … mehr... The post Kraken Technology Group Opens First",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/K5-300x200.jpg",
+   "source": "eurosd"
+  },
+  {
+   "title": "Almanya Ordusu’na Dev Takviye: 15 Projeye 20,7 Milyar Avro",
+   "link": "https://www.savunmasanayist.com/almanya-ordusuna-dev-takviye-15-projeye-207-milyar-avro/",
+   "date": "2026-12-18T07:38:38Z",
+   "desc": "Almanya Federal Meclisi Bütçe Komisyonu, 2026’nın son savunma tedarik kararları kapsamında 20,7 milyar avroluk 15 projeye onay verdi. Pakette Taurus NEO seyir füzeleri, 75 Leopard 2 A8 tankı ve EuroPULS roketatar sistemi",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/EuroPULS.jpg",
+   "source": "savunmasanayist"
+  },
   {
    "title": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
    "link": "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
@@ -451,6 +540,14 @@
    "source": "defenseone"
   },
   {
+   "title": "Almanya’dan Rheinmetall’e 1 milyar avroyu aşan mühimmat siparişi",
+   "link": "https://defensehere.com/tr/almanyadan-rheinmetalle-1-milyar-avroyu-asan-muhimmat-siparisi/",
+   "date": "2026-12-17T18:58:15Z",
+   "desc": "Alman Silahlı Kuvvetleri (Bundeswehr), savunma sanayisi şirketi Rheinmetall’e 1 milyar avroyu aşan değerde 155 milimetrelik topçu mühimmatı siparişi verdi. Rheinmetall tarafından yapılan açıklamaya göre sipariş, 20 Hazir",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/images.jpeg",
+   "source": "defensehere"
+  },
+  {
    "title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
    "link": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
    "date": "2026-12-17T18:47:22Z",
@@ -473,6 +570,14 @@
    "desc": "After homicides spiked in 2020 and 2021, the Biden administration introduced a series of measures intended to keep guns out of the hands of those most likely to use them to commit crimes. Did those new policies play a de",
    "img": null,
    "source": "rand"
+  },
+  {
+   "title": "Türkiye ile Kuveyt savunma sanayisi işbirliğini görüştü",
+   "link": "https://defensehere.com/tr/turkiye-ile-kuveyt-savunma-sanayisi-isbirligini-gorustu/",
+   "date": "2026-12-17T18:34:07Z",
+   "desc": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Kuveyt Savunma Bakanı Şeyh Abdullah Ali Abdullah Al Salem Al Sabah ile bir araya gelerek iki ülke arasındaki savunma sanayisi işbirliğini görüştü. Görgün, ",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
@@ -499,12 +604,44 @@
    "source": "breakingdefense"
   },
   {
+   "title": "Saab to supply Poland with deployable digital air traffic towers",
+   "link": "https://www.airforce-technology.com/news/saab-poland-digital-air-traffic/",
+   "date": "2026-12-17T18:00:40Z",
+   "desc": "Saab has secured a contract from Polish Armament Agency to supply its Deployable Digital Tower Solution, with deliveries scheduled for 2027 and 2028.",
+   "img": null,
+   "source": "airforcetech"
+  },
+  {
+   "title": "Altı Avrupa ülkesi ortak KBRN izleme sistemi tedarik edecek",
+   "link": "https://defensehere.com/tr/alti-avrupa-ulkesi-ortak-kbrn-izleme-sistemi-tedarik-edecek/",
+   "date": "2026-12-17T17:47:47Z",
+   "desc": "Avusturya, Hırvatistan, Almanya, Litvanya, Slovakya ve Slovenya, Schiebel’in CAMCOPTER S-100 insansız hava sistemini de içeren Avrupa KBRN izleme sisteminin ortak tedarikine yönelik bir Ortak Bildiri imzaladı. Schiebel’i",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "Congress passes sweeping veterans benefits bill",
    "link": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
    "date": "2026-12-17T17:40:31Z",
    "desc": "",
    "img": "https://cdn.jwplayer.com/videos/XuPEDnU1-5ZsksG4j.mp4",
    "source": "defensenews"
+  },
+  {
+   "title": "AB ile Ukrayna arasında stratejik savunma sanayisi ortaklığı mutabakatı imzalandı",
+   "link": "https://defensehere.com/tr/ab-ile-ukrayna-arasinda-stratejik-savunma-sanayisi-ortakligi-mutabakati-imzalandi/",
+   "date": "2026-12-17T17:18:17Z",
+   "desc": "Avrupa Birliği (AB) ile Ukrayna arasında savunma sanayisinde işbirliğinin güçlendirilmesi amacıyla stratejik ortaklık mutabakat zaptı imzalandı. Ukrayna Devlet Başkanı Volodimir Zelenskiy, Brüksel’deki temasları kapsamın",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Danimarka, F-35 filosu için JSM füzesi tedarik edecek",
+   "link": "https://defensehere.com/tr/danimarka-f-35-filosu-icin-jsm-fuzesi-tedarik-edecek/",
+   "date": "2026-12-17T17:11:54Z",
+   "desc": "KONGSBERG, Danimarka’ya Joint Strike Missile (JSM) füzesi tedarik etmek üzere yaklaşık 2,4 milyar Norveç kronu değerinde bir sözleşme imzaladı. Böylece Danimarka, F-35 savaş uçakları için JSM’yi tercih eden yedinci ülke ",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Outgoing HASC Cyber chair talks CYBERCOM, cyber rules of engagement and more",
@@ -515,12 +652,44 @@
    "source": "breakingdefense"
   },
   {
+   "title": "Rosatom, modernize edilmiş nükleer yakıtla Akademik Lomonosov Yüzer NGS’nin ekonomik verimliliğini artıracak",
+   "link": "https://defensehere.com/tr/rosatom-modernize-edilmis-nukleer-yakitla-akademik-lomonosov-yuzer-ngsnin-ekonomik-verimliligini-artiracak/",
+   "date": "2026-12-17T17:02:33Z",
+   "desc": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom, Çukotka’nın Pevek kentinde faaliyet gösteren dünyanın tek yüzer nükleer güç santrali (NGS) Akademik Lomonosov’un reaktörleri için yeni nesil nükleer yakıt geliştirme çalışmal",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Lockheed Martin, PrSM Increment 4 füzesinin ilk uçuş testini gerçekleştirdi",
+   "link": "https://defensehere.com/tr/lockheed-martin-prsm-increment-4-fuzesinin-ilk-ucus-testini-gerceklestirdi/",
+   "date": "2026-12-17T17:02:28Z",
+   "desc": "Lockheed Martin, ABD Kara Kuvvetlerinin PrSM Increment 4 programı için geliştirdiği füzenin ilk uçuş testini gerçekleştirdi. Testte füzenin HIMARS üzerinden fırlatılması ve hızlandırıcı motordan ramjet motoruna geçişi il",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
    "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
    "date": "2026-12-17T16:59:43Z",
    "desc": "U.S. lawmakers scrambled on Wednesday to find a way to pass a $1.15 trillion defense policy bill after opposition by Democrats and conservative Republicans stalled it in the House of Representatives. The Republican-contr",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-17T105238Z_3_LYNXNPEMBF2C8_RTROPTP_4_USA-CONGRESS.jpg",
    "source": "defensenews"
+  },
+  {
+   "title": "Avrupa ülkeleri Ukrayna için ortak Patriot füze rezervi oluşturmayı planlıyor",
+   "link": "https://defensehere.com/tr/avrupa-ulkeleri-ukrayna-icin-ortak-patriot-fuze-rezervi-olusturmayi-planliyor/",
+   "date": "2026-12-17T16:52:33Z",
+   "desc": "Bazı Avrupa ülkeleri, Rusya-Ukrayna savaşında Kiev’in hava savunmasındaki açıklarını kapatmak amacıyla Avrupa’daki müttefikler arasında ortak bir Patriot hava savunma füzesi havuzu oluşturmayı planlıyor. Almanya’nın önde",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Haluk Görgün, Kuveyt Birinci Başbakan Yardımcısı ve İçişleri Bakanı ile görüştü",
+   "link": "https://defensehere.com/tr/haluk-gorgun-kuveyt-birinci-basbakan-yardimcisi-ve-icisleri-bakani-ile-gorustu/",
+   "date": "2026-12-17T16:40:23Z",
+   "desc": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Kuveyt Birinci Başbakan Yardımcısı ve İçişleri Bakanı Şeyh Fahad Yousuf Saud Al Sabah tarafından Beyan Sarayı’nda kabul edildi. Görgün, sosyal medya hesabı",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons",
@@ -537,6 +706,14 @@
    "desc": "The arrangement amounts to “one of the largest defense export deals in Israel’s history,” the Israeli Defense Ministry said.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261217_elbit_missile_HANDOUT-e1797524585102-1024x577.png",
    "source": "breakingdefense"
+  },
+  {
+   "title": "Ukrayna-Avrupa ortak yapımı antibalistik füze 2027’de göreve başlayacak",
+   "link": "https://defensehere.com/tr/ukrayna-avrupa-ortak-yapimi-antibalistik-fuze-2027de-goreve-baslayacak/",
+   "date": "2026-12-17T16:20:27Z",
+   "desc": "Fransa Cumhurbaşkanı Emmanuel Macron, Ukrayna ve Avrupa ülkelerinin ortaklaşa geliştirdiği ilk antibalistik füzenin 2027’nin başında test edileceğini ve aynı yıl içerisinde operasyonel hale getirileceğini açıkladı. Freyj",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/bot-1786092225-84a01a.webp",
+   "source": "defensehere"
   },
   {
    "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
@@ -593,14 +770,6 @@
    "desc": "Babcock has signed an MoU with Leonardo to offer the UK Royal Air Force an M-346-based system for advanced pilot training and the Red Arrows.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
-   "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
-   "date": "2026-12-17T13:00:30Z",
-   "desc": "VIENNA — German lawmakers approved €20.7 billion ($22.16 billion) in defense procurement projects on Wednesday, rounding out a year of significant purchases by the Berlin government. Included in the new package are decis",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2299606946.jpg",
-   "source": "defensenews"
   },
   {
    "title": "STM, 8 Tersanede 28 Askeri Gemi İnşa Ediyor",
@@ -867,36 +1036,12 @@
    "source": "eurosd"
   },
   {
-   "title": "Small firms did not survive plan delay, arms chief says",
-   "link": "https://ukdefencejournal.org.uk/small-firms-did-not-survive-plan-delay-arms-chief-says-2/",
-   "date": "2026-12-16T19:00:26Z",
-   "desc": "Some small defence firms did not survive the long wait for the Defence Investment Plan, the National Armaments Director, Rupert Pearce, has said, telling MPs the delay “did us no favours” , according to evidence given to",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test",
    "link": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
    "date": "2026-12-16T19:00:22Z",
    "desc": "HAVOC, a lower-cost hypersonic missile from Ursa Major, got to stretch its legs again earlier this month. On December 8th, HAVOC launched from NASA’s Wallops Island test facility on Virginia’s coast. The test was paid fo",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/UMHS_MR1.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "No crewed replacement for Army Wildcat, minister says",
-   "link": "https://ukdefencejournal.org.uk/no-crewed-replacement-for-army-wildcat-minister-says/",
-   "date": "2026-12-16T18:00:59Z",
-   "desc": "The British Army’s Wildcat AH1 helicopters will not be replaced by a like-for-like crewed helicopter when they begin a phased retirement from 2027, and work is still under way on how their capabilities will be delivered,",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "GCAP test aircraft will be crewed, minister says",
-   "link": "https://ukdefencejournal.org.uk/gcap-test-aircraft-will-be-crewed-minister-says/",
-   "date": "2026-12-16T17:00:41Z",
-   "desc": "The Global Combat Air Programme test aircraft will be crewed when it begins flight testing, according to an answer given in Parliament. Ben Obese-Jecty, the Conservative MP for Huntingdon, asked, pursuant to an answer of",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Marshall awarded up to five-year support contract for French C-130Hs",
@@ -913,14 +1058,6 @@
    "desc": "General Atomics Aeronautical Systems (GA-ASI) is using its own funds to restart MQ-9A Reaper production and expand repair capacity, as the US Air Force seeks to replenish aircraft lost during sustained operations.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "Only US and China have more carriers than UK, says Knighton",
-   "link": "https://ukdefencejournal.org.uk/only-us-and-china-have-more-carriers-than-uk-says-knighton/",
-   "date": "2026-12-16T16:00:29Z",
-   "desc": "Only the United States and China have more aircraft carriers than the UK, Air Chief Marshal Sir Richard Knighton, the Chief of the Defence Staff, has said in a lecture listing what he called Britain’s military strengths ",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "F-35 Lightning II Celebrates 20 Years From First Flight",
@@ -995,36 +1132,12 @@
    "source": "warontherocks"
   },
   {
-   "title": "Türk F-35’leri Hazır: Yunanistan ve İsrail Endişeli",
-   "link": "https://www.savunmasanayist.com/turk-f-35leri-hazir-yunanistan-ve-israil-endiseli/",
-   "date": "2026-12-16T08:49:20Z",
-   "desc": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi’nde düzenlenen imza töreninde Cumhurbaşkanı Erdoğan’a hitaben F-35 ve F-16 savaş uçaklarının hazır olduğunu ve hızla teslim edileceğini açıkladı. Donald Trump, Ankara’nın S-",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2021/10/F-35.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "How Sudan’s Conflict Explains the World",
    "link": "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
    "date": "2026-12-16T08:30:46Z",
    "desc": "A casual observer may be taken aback by the geopolitical contradictions at play in Sudan. A world that many in the global north see organized into somewhat blurred yet still visible geopolitical blocs of power is turned ",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "General Atomics Reopens Legendary MQ-9A Reaper Production Line",
-   "link": "https://euro-sd.com/2026/12/news/air/54976/mq-9a-reaper/",
-   "date": "2026-12-16T07:52:15Z",
-   "desc": "Manufacturing Reset on Company Investment Fills Critical Warfighting Gap General Atomics Aeronautical Systems, Inc. (GA-ASI), the world leader in unmanned … mehr... The post General Atomics Reopens Legendary MQ-9A Reaper",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Reopens-legendary-mq9a-reaper-production-line-300x158.jpg",
-   "source": "eurosd"
-  },
-  {
-   "title": "Çin’in Hayalet Savaş Uçağı J-35 Pakistan Yolcusu",
-   "link": "https://www.savunmasanayist.com/cinin-hayalet-savas-ucagi-j-35-pakistan-yolcusu/",
-   "date": "2026-12-16T07:18:07Z",
-   "desc": "Pakistan, Çin üretimi beşinci nesil J-35 savaş uçağını teslim almaya hazırlanıyor. Ülkenin savunma bakanı tedarik planını doğruladı ancak kaç uçağın alınacağını açıklamadı. Çin daha önceden Pakistan’a 40 adet J-35 teklif",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/02/J-35A.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "General Atomics bets $600M to restart Reaper fleet production",
@@ -1155,14 +1268,6 @@
    "source": "warontherocks"
   },
   {
-   "title": "SİPER BLOK 2’den İlk Dik Atış: Yeni Hedefi Doğrudan Vurdu",
-   "link": "https://www.savunmasanayist.com/siper-blok-2den-ilk-dik-atis-yeni-hedefi-dogrudan-vurdu/",
-   "date": "2026-12-15T17:41:22Z",
-   "desc": "Milli imkanlarla Türk savunma sanayii tarafından geliştirilen SİPER BLOK 2 Hava Savunma Füzesi, monoblok yapısıyla ilk kez dik atış gerçekleştirdi. İlk hedefine doğru ilerleyen füze, uçuş sırasında yaptığı manevrayla ken",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/10/SIPER-BLOK-2.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "South Korean Air Force receives first Embraer C-390 Millennium aircraft",
    "link": "https://www.airforce-technology.com/news/south-korea-c-390-millennium/",
    "date": "2026-12-15T16:45:17Z",
@@ -1201,14 +1306,6 @@
    "desc": "The UK military is run-down and ineffectual as a sovereign fighting force, although defence and government figures contest any criticism.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "Schiebel’s CAMCOPTER S-100 part of European CBRN capability",
-   "link": "https://euro-sd.com/2026/12/news/air/54969/schiebel-camcopter/",
-   "date": "2026-12-15T10:10:29Z",
-   "desc": "Schiebel’s CAMCOPTER® S-100 Unmanned Air System (UAS) is a key component of the European Chemical, Biological, Radiological and Nuclear Surveillance … mehr... The post Schiebel’s CAMCOPTER S-100 part of European CBRN cap",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Schiebel-CAMCOPTER-S-100-CBRN-300x200.jpg",
-   "source": "eurosd"
   },
   {
    "title": "Under Prabowo, Indonesia’s Foreign Policy is Failing",
@@ -1291,14 +1388,6 @@
    "source": "warontherocks"
   },
   {
-   "title": "Airbus begins flight testing of upgraded Tiger Mk III attack helicopter",
-   "link": "https://www.airforce-technology.com/news/airbus-tiger-mk-helicopter/",
-   "date": "2026-12-14T16:42:12Z",
-   "desc": "Airbus Helicopters has started flight testing the first prototype of the Tiger Mk III attack helicopter, marking the next stage of a French Spanish upgrade programme intended to extend the platform’s service capability.",
-   "img": null,
-   "source": "airforcetech"
-  },
-  {
    "title": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
    "link": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
    "date": "2026-12-14T09:00:20Z",
@@ -1361,14 +1450,6 @@
    "desc": "Partnering with the Defense Innovation Unit, the Air Force has awarded contracts to seven companies to develop prototypes of low-cost, modular drones for ISR and strike that can also carry missiles like the JASSM and LRA",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/USAF-Reaper-Replacement-MMA-1-.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
-   "link": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
-   "date": "2026-12-11T08:30:45Z",
-   "desc": "American command of the sea has degraded to its lowest point in 80 years. China has the world’s largest fleet, supported by anti-ship ballistic missiles that have fundamentally changed naval warfare. Third-rate continent",
-   "img": null,
-   "source": "warontherocks"
   },
   {
    "title": "One School Subject Is the Best Predictor of Future Earnings",
