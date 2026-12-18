@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:46:15Z",
+ "generated": "2026-12-18T17:06:29Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,17 +186,17 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-18T11:21:06Z",
+   "latest": "2026-12-18T16:31:25Z",
    "error": null,
-   "ms": 171
+   "ms": 110
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-17T20:34:46Z",
+   "latest": "2026-12-18T16:35:00Z",
    "error": null,
-   "ms": 136
+   "ms": 107
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-17T20:32:11Z",
    "error": null,
-   "ms": 142
+   "ms": 126
   },
   {
    "id": "afmag",
@@ -212,15 +212,15 @@
    "count": 9,
    "latest": "2026-12-18T00:26:00Z",
    "error": null,
-   "ms": 223
+   "ms": 154
   },
   {
    "id": "airforcetech",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-17T18:00:40Z",
+   "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 132
+   "ms": 127
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-18T01:06:00Z",
    "error": null,
-   "ms": 130
+   "ms": 175
   },
   {
    "id": "warontherocks",
@@ -236,23 +236,23 @@
    "count": 12,
    "latest": "2026-12-18T08:30:12Z",
    "error": null,
-   "ms": 167
+   "ms": 218
   },
   {
    "id": "rand",
    "status": "ok",
-   "count": 10,
+   "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 411
+   "ms": 171
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-18T11:00:30Z",
+   "latest": "2026-12-18T16:38:51Z",
    "error": null,
-   "ms": 1153
+   "ms": 1212
   },
   {
    "id": "aviationist",
@@ -260,15 +260,15 @@
    "count": 12,
    "latest": "2026-12-17T01:03:32Z",
    "error": null,
-   "ms": 67
+   "ms": 252
   },
   {
    "id": "rusi",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-17T00:00:00Z",
+   "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 171
+   "ms": 172
   },
   {
    "id": "eurosd",
@@ -276,15 +276,15 @@
    "count": 6,
    "latest": "2026-12-18T10:10:54Z",
    "error": null,
-   "ms": 185
+   "ms": 460
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-18T11:09:31Z",
+   "latest": "2026-12-18T13:36:49Z",
    "error": null,
-   "ms": 674
+   "ms": 515
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2026-12-17T18:58:15Z",
    "error": null,
-   "ms": 1376
+   "ms": 1312
   }
  ],
  "trending": [
@@ -303,13 +303,13 @@
   },
   {
    "term": "Lockheed",
-   "n": 6,
-   "sources": 5
+   "n": 5,
+   "sources": 4
   },
   {
-   "term": "Iran",
+   "term": "Europe",
    "n": 5,
-   "sources": 5
+   "sources": 4
   },
   {
    "term": "Sentinel",
@@ -323,6 +323,150 @@
   }
  ],
  "items": [
+  {
+   "title": "Cabinet wanted next deterrent ‘totally independent’ of US",
+   "link": "https://ukdefencejournal.org.uk/cabinet-wanted-next-deterrent-totally-independent-of-us/",
+   "date": "2026-12-18T16:38:51Z",
+   "desc": "Cabinet heard in November 2006 that any American hardware bought to replace Britain’s nuclear deterrent had to be totally independent, as Washington had not welcomed Britain’s first bomb, according to Cabinet minutes rel",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Boeing completes construction of MQ-28 Ghost Bat facility in Queensland",
+   "link": "https://www.airforce-technology.com/news/boeing-australia-mq-28/",
+   "date": "2026-12-18T16:37:50Z",
+   "desc": "Boeing Defence Australia has completed construction of a production facility for its MQ-28 Ghost Bat autonomous aircraft at the Wellcamp Defence and Aerospace Precinct in Toowoomba, Queensland.",
+   "img": null,
+   "source": "airforcetech"
+  },
+  {
+   "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
+   "link": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/",
+   "date": "2026-12-18T16:35:00Z",
+   "desc": "GM Defense will produce “precision-engineered components essential to Tomahawk’s long-range strike capabilities,” Raytheon’s parent company RTX stated in a news release.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/11/241115_DVIDS_tomahawk_8198875-scaled-e1731684014664-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+   "link": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+   "date": "2026-12-18T16:31:25Z",
+   "desc": "ROME — Italian shipyard Fincantieri and defense firm Leonardo will team to design and build up to two new spy ships for the Italian navy in a deal worth an estimated €1.1 billion ($1.2 billion). Announcing the deal on Fr",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2302911860.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "RTX awards subcontract to GM for Tomahawk missile components",
+   "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+   "date": "2026-12-18T16:10:00Z",
+   "desc": "Defense contractor RTX said on Friday it awarded General Motors’ defense unit a subcontract to build components for Tomahawk missiles. The subcontract supports a seven-year, $22.9 billion contract awarded to Raytheon by ",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-18T135147Z_1_LYNXNPEMBH1AI_RTROPTP_4_GM-CEO.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
+   "link": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/",
+   "date": "2026-12-18T15:51:34Z",
+   "desc": "“The Israeli ATMOS was the only tender that met the military capability requirements for a Finnish Navy coastal artillery system,” Defense Minister Antti Häkkänen said.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/atmos-scaled-e1797609053393-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
+   "link": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
+   "date": "2026-12-18T15:09:00Z",
+   "desc": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/11/AUKUS-Combat-Systems-Collaborative-Team-MoU-Signing-2-scaled-e1762352398790-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Sweden’s French-designed frigates to get Bofors guns",
+   "link": "https://ukdefencejournal.org.uk/swedens-french-designed-frigates-to-get-bofors-guns/",
+   "date": "2026-12-18T15:00:11Z",
+   "desc": "BAE Systems has been awarded a contract by Naval Group for eight naval gun systems for Sweden’s new Luleå-class frigates, made up of four Bofors 57Mk3 and four Bofors 40Mk4 mounts, enough for one of each on every ship in",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Brazil to buy 16 more Gripens in $2.1B deal",
+   "link": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
+   "date": "2026-12-18T14:16:29Z",
+   "desc": "The new contract amendment boosts Brazil’s total Gripen order to 52 fighters, with deliveries now set to extend until 2036.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/06/sweden-brazil-1-scaled-e1780589556778-1024x575.jpeg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "Precision Strike Missile buy approved by UK",
+   "link": "https://ukdefencejournal.org.uk/precision-strike-missile-buy-approved-by-uk/",
+   "date": "2026-12-18T14:00:01Z",
+   "desc": "The Ministry of Defence has approved the procurement programme for the Precision Strike Missile, the long-range weapon the British Army plans to fire from its upgraded M270 rocket launchers, according to an answer given ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review/",
+   "date": "2026-12-18T14:00:00Z",
+   "desc": "US defense and foreign policy officials had a busy year while also dealing with some more under-the-radar topics, like new weapons testing along the border with Mexico and questions about the drone demand signal.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/03/hegseth-caine-march-31-scaled-e1774976987305-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "TOTE Services taps Fincantieri as lead shipyard for LSM program",
+   "link": "https://breakingdefense.com/2026/12/tote-services-taps-fincantieri-as-lead-shipyard-for-lsm-program/",
+   "date": "2026-12-18T13:58:19Z",
+   "desc": "Fincantieri will oversee finalization of the ship’s production design in the coming months, and construction is expected to get underway next spring.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2024/04/60071-home-MediumLandingShips-e1712928985995-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "İkinci Duyurdu: SİPER Ailesinde Seri Üretim ve Yeni Kabiliyet",
+   "link": "https://www.savunmasanayist.com/ikinci-duyurdu-siper-ailesinde-seri-uretim-ve-yeni-kabiliyet/",
+   "date": "2026-12-18T13:36:49Z",
+   "desc": "ROKETSAN Genel Müdürü Murat İkinci, SİPER ailesinden BLOK 1’in kalifikasyonunun tamamlandığını ve uzun süredir seri üretimde olduğunu açıkladı. İkinci, SİPER BLOK 2’nin de çok kısa bir süre içinde seri üretime geçeceğini",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/06/s2.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Pentagon warned Britain off lobbying for Rolls-Royce engine",
+   "link": "https://ukdefencejournal.org.uk/pentagon-warned-britain-off-lobbying-for-rolls-royce-engine/",
+   "date": "2026-12-18T13:24:18Z",
+   "desc": "The Pentagon warned Britain in 2006 that lobbying to save the Rolls-Royce and General Electric F136 engine for the F-35 would not be well received, months after Rolls-Royce asked Tony Blair to raise it with George W Bush",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Britain eyed Rafale and naval Typhoon if F-35B was axed",
+   "link": "https://ukdefencejournal.org.uk/britain-eyed-rafale-and-naval-typhoon-if-f-35b-was-axed/",
+   "date": "2026-12-18T13:15:03Z",
+   "desc": "Britain identified the French Rafale and a marinised Typhoon as possible alternatives if the short take-off and vertical landing F-35B was cancelled, while warning they would mean less capability, delay and higher cost, ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "UK weighs larger Schiebel drone for submarine hunting",
+   "link": "https://ukdefencejournal.org.uk/uk-weighs-larger-schiebel-drone-for-submarine-hunting/",
+   "date": "2026-12-18T13:00:07Z",
+   "desc": "The Royal Navy is assessing the larger Schiebel S-300 uncrewed helicopter, which the government says offers potential benefits including extended maritime surveillance and anti-submarine warfare capability, according to ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "South Korea bets big on unmanned weaponry in standoff with the North",
+   "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+   "date": "2026-12-18T12:57:56Z",
+   "desc": "SEOUL — Faced by a belligerent neighbor to its north, one whose military outnumbers it by nearly three to one, South Korea is putting its trust in unmanned technology and systems to maintain an edge over Pyongyang. This ",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2308456196.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "No date for restarting exercises cut this year",
+   "link": "https://ukdefencejournal.org.uk/no-date-for-restarting-exercises-cut-this-year/",
+   "date": "2026-12-18T12:00:26Z",
+   "desc": "The Ministry of Defence has not said when training exercises cancelled this year because of financial pressures will restart, telling Parliament instead that thousands of exercises have taken place this year and will nex",
+   "img": null,
+   "source": "ukdj"
+  },
   {
    "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
    "link": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
@@ -372,14 +516,6 @@
    "source": "eurosd"
   },
   {
-   "title": "British Army on standby for secret Arctic operation",
-   "link": "https://ukdefencejournal.org.uk/british-army-on-standby-for-secret-arctic-operation/",
-   "date": "2026-12-18T09:59:28Z",
-   "desc": "The British Army has been placed on standby to support a secret multinational operation involving the movement of a substantial quantity of cargo across the United Kingdom later this month, the UK Defence Journal underst",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "TUSAŞ’tan KAAN Takvimi: P1 Uçuşuna Günler Kaldı",
    "link": "https://www.savunmasanayist.com/tusastan-kaan-takvimi-p1-ucusuna-gunler-kaldi/",
    "date": "2026-12-18T09:31:56Z",
@@ -426,6 +562,22 @@
    "desc": "Congress appears increasingly unlikely to pass a key defense policy bill by the end of the year, which would delay military construction projects and pay raises and bonuses for troops. It could also allow the new Democra",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/06/0525_US_Capitol_editorial-scaled-1-900x600.jpg",
    "source": "afmag"
+  },
+  {
+   "title": "Europe’s Siloed Approach to Deterrence Risks Communicating Impotence",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/europes-siloed-approach-deterrence-risks-communicating-impotence",
+   "date": "2026-12-18T00:00:00Z",
+   "desc": "The emphasis on incident response rather than coherent messaging is emboldening Russia in ways that risk triggering escalation.",
+   "img": null,
+   "source": "rusi"
+  },
+  {
+   "title": "China Wants to Run the World’s Seabeds. Who Will Stop Them?",
+   "link": "https://www.rusi.org/explore-our-research/publications/commentary/china-wants-run-worlds-seabeds-who-will-stop-them",
+   "date": "2026-12-18T00:00:00Z",
+   "desc": "China plans to dominate the subsea domain. Learning from – and working with – Taiwan is critical to meeting the challenge.",
+   "img": null,
+   "source": "rusi"
   },
   {
    "title": "Former Air Force Secretary, Others Sue to Regain Security Clearances",
@@ -644,14 +796,6 @@
    "source": "defensehere"
   },
   {
-   "title": "Outgoing HASC Cyber chair talks CYBERCOM, cyber rules of engagement and more",
-   "link": "https://breakingdefense.com/2026/12/outgoing-hasc-cyber-chair-talks-cybercom-cyber-rules-of-engagement-and-more/",
-   "date": "2026-12-17T17:03:36Z",
-   "desc": "“I was a big brother to Cyber Command,” Rep. Don Bacon, said of his tenure as the chairman of the HASC CITI subcommittee.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/01/don-bacon-scaled-e1738329234382-1024x577.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Rosatom, modernize edilmiş nükleer yakıtla Akademik Lomonosov Yüzer NGS’nin ekonomik verimliliğini artıracak",
    "link": "https://defensehere.com/tr/rosatom-modernize-edilmis-nukleer-yakitla-akademik-lomonosov-yuzer-ngsnin-ekonomik-verimliligini-artiracak/",
    "date": "2026-12-17T17:02:33Z",
@@ -700,28 +844,12 @@
    "source": "twz"
   },
   {
-   "title": "Israel’s Elbit, Germany’s Diehl to set up missile shop as part of $5 billion deal",
-   "link": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal/",
-   "date": "2026-12-17T16:30:29Z",
-   "desc": "The arrangement amounts to “one of the largest defense export deals in Israel’s history,” the Israeli Defense Ministry said.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261217_elbit_missile_HANDOUT-e1797524585102-1024x577.png",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Ukrayna-Avrupa ortak yapımı antibalistik füze 2027’de göreve başlayacak",
    "link": "https://defensehere.com/tr/ukrayna-avrupa-ortak-yapimi-antibalistik-fuze-2027de-goreve-baslayacak/",
    "date": "2026-12-17T16:20:27Z",
    "desc": "Fransa Cumhurbaşkanı Emmanuel Macron, Ukrayna ve Avrupa ülkelerinin ortaklaşa geliştirdiği ilk antibalistik füzenin 2027’nin başında test edileceğini ve aynı yıl içerisinde operasyonel hale getirileceğini açıkladı. Freyj",
    "img": "https://defensehere.com/wp-content/uploads/2026/12/bot-1786092225-84a01a.webp",
    "source": "defensehere"
-  },
-  {
-   "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
-   "link": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
-   "date": "2026-12-17T16:00:02Z",
-   "desc": "",
-   "img": "https://cdn.jwplayer.com/videos/E3uc5ioc-5ZsksG4j.mp4",
-   "source": "defensenews"
   },
   {
    "title": "Defence concerns emerge from UK’s ‘Hope for Britain’ plan",
@@ -732,36 +860,12 @@
    "source": "airforcetech"
   },
   {
-   "title": "77% of US military aircraft types have flunked mission-readiness goal, GAO finds",
-   "link": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
-   "date": "2026-12-17T14:49:49Z",
-   "desc": "More than 77% of U.S. military aircraft models have never met readiness goals over the past decade, according to a new report from the Government Accountability Office. The study looked at the mission-capable rate – defi",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10126716.jpg",
-   "source": "defensenews"
-  },
-  {
-   "title": "Leonardo teams with Babcock to propose M-346 jet trainer for Britain",
-   "link": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
-   "date": "2026-12-17T14:01:39Z",
-   "desc": "ROME — Italy’s Leonardo has teamed with U.K. firm Babcock to offer its M-346 jet trainer to the Royal Air Force as a replacement for the RAF’s ageing fleet of Hawk trainers. The two firms said Thursday they have signed a",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2295266008.jpg",
-   "source": "defensenews"
-  },
-  {
    "title": "Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners",
    "link": "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners",
    "date": "2026-12-17T14:00:44Z",
    "desc": "For troops fighting in close-quarters combat, not knowing where an enemy might be hiding – just through a doorway , around a corner , or over a high barrier – can be deadly. Ukraine on Wednesday unveiled a new system for",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/Spectator-toting-Soldier1.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Russia’s refusal to register military satellites raises concerns over space law",
-   "link": "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law/",
-   "date": "2026-12-17T13:57:00Z",
-   "desc": "Moscow’s move looks to be a deliberate policy decision to violate the UN Registration Convention, which it has abided by consistently for the past 60 years, according to experts.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/12/Screen-Shot-2023-12-16-at-10.53.21-AM-e1716998768725-1024x576.png",
-   "source": "breakingdefense"
   },
   {
    "title": "Babcock and Leonardo propose M-346 system for RAF training and Red Arrows",
@@ -778,14 +882,6 @@
    "desc": "STM, Türk Deniz Kuvvetleri ve dost-müttefik ülke donanmaları için 8 farklı tersanede toplam 28 askeri geminin inşasında görev alıyor. MİLGEM Projesi ile askeri gemi inşa alanındaki tecrübesini geliştiren şirket, bugüne k",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/STM-gemi-insa-3.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "B-1 bomber formation covered U.S. rescue op",
-   "link": "https://ukdefencejournal.org.uk/b-1-bomber-formation-covered-u-s-rescue-op/",
-   "date": "2026-12-17T11:00:18Z",
-   "desc": "Four B-1B Lancer bombers have flown the type’s first combat four-ship formation in more than a decade, providing overhead fires to protect the rescue of an isolated American service member who was brought home safely, ac",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Hollandalı Damen’den Berlin’e Fırkateyn Davası: 1,9 Milyar Avro",
@@ -820,14 +916,6 @@
    "source": "savunmasanayist"
   },
   {
-   "title": "Babcock and Leonardo team up on M-346 for Red Arrows",
-   "link": "https://ukdefencejournal.org.uk/babcock-and-leonardo-team-up-on-m-346-for-red-arrows/",
-   "date": "2026-12-17T09:27:00Z",
-   "desc": "Babcock and Leonardo have agreed to jointly offer the M-346 Block 20 as the RAF’s next advanced jet trainer and the new aircraft for the Red Arrows, proposing to set up aircraft production and flight training in the Unit",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
    "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
    "link": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
    "date": "2026-12-17T09:00:12Z",
@@ -842,14 +930,6 @@
    "desc": "New organization aligns complementary capabilities around customer missions and strengthens operational focus Leonardo DRS, Inc. (Nasdaq: DRS) announced today a … mehr... The post Leonardo DRS Announces Restructure to Ac",
    "img": "https://euro-sd.com/wp-content/uploads/2026/10/leonardo-drs-logo-300x150.jpg",
    "source": "eurosd"
-  },
-  {
-   "title": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment",
-   "link": "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment/",
-   "date": "2026-12-17T08:33:00Z",
-   "desc": "In a special year-end edition of the Middle East Defense Digest, Breaking Defense’s Agnes Helou looks back at the biggest regional defense developments of 2026 and what to watch in 2027.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/MEDD19-pb-1024x576.png",
-   "source": "breakingdefense"
   },
   {
    "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
@@ -874,30 +954,6 @@
    "desc": "I recently sat down with Brent Ingraham , the Army’s acquisition executive, to talk about ongoing reform efforts, including foreign military sales . But I was most curious about the status of the Army’s organic industria",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/17/DBB_lander/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "MPs urge Britain to make northern flank its front line",
-   "link": "https://ukdefencejournal.org.uk/mps-urge-britain-to-make-northern-flank-its-front-line/",
-   "date": "2026-12-17T07:00:19Z",
-   "desc": "Britain should treat NATO’s northern flank as its front line and build a joint force modelled on the Joint Rapid Reaction Force of the late 1990s to defend it, according to a report by the All-Party Parliamentary Group o",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Defence budget faces two hundred million capital squeeze",
-   "link": "https://ukdefencejournal.org.uk/defence-budget-faces-two-hundred-million-capital-squeeze/",
-   "date": "2026-12-17T06:00:54Z",
-   "desc": "The Ministry of Defence is forecasting about £200 million of pressure on its capital budget this year and is about to release its remaining contingency, according to evidence given to the Public Accounts Committee on Mon",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Defence efficiency drive on course for eighty per cent",
-   "link": "https://ukdefencejournal.org.uk/defence-efficiency-drive-on-course-for-eighty-per-cent/",
-   "date": "2026-12-17T06:00:06Z",
-   "desc": "The Ministry of Defence is forecasting savings of £1.117 billion this financial year against an efficiency target of £1.396 billion, about 80 per cent, and expects to reach 69 per cent of next year’s target, according to",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Space Force, Aiming to Maximize Launch, Faces Near Term ‘Crunch’",
@@ -996,36 +1052,12 @@
    "source": "afmag"
   },
   {
-   "title": "Army names Lockheed ‘deployment manager’ for Next Gen Command and Control",
-   "link": "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control/",
-   "date": "2026-12-16T20:48:58Z",
-   "desc": "The $90 million ceiling will ensure delivery execution and optimization across software and hardware with existing C2 and network capabilities, the Army said.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/94902611-scaled-e1792076499416-1024x577.jpg",
-   "source": "breakingdefense"
-  },
-  {
-   "title": "How Congress is tackling the ‘right to repair’ issue",
-   "link": "https://breakingdefense.com/2026/12/how-congress-is-tackling-the-right-to-repair-issue/",
-   "date": "2026-12-16T20:40:25Z",
-   "desc": "New language in the annual defense policy bill would give defense contractors greater control over their intellectual property.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU49-Copy-01.00_00_28_20.Still003-1024x576.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Oil Tankers Face New Threat In Northern Persian Gulf",
    "link": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
    "date": "2026-12-16T20:11:44Z",
    "desc": "Iran struck a crude oil tanker deep in the northern Persian Gulf, far from the Strait of Hormuz, as drones also hit tankers loading at Iraq’s Basrah oil port. While Iran has repeatedly struck ships in and around the Stra",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/AttackedIraqTankerSumer.jpg?quality=85",
    "source": "twz"
-  },
-  {
-   "title": "Britain must spell out how it would hit back, MPs say",
-   "link": "https://ukdefencejournal.org.uk/britain-must-spell-out-how-it-would-hit-back-mps-say/",
-   "date": "2026-12-16T20:00:35Z",
-   "desc": "Britain should set out in advance how it would respond to attacks on its cables, networks and satellites, having boarded one shadow fleet tanker while France boarded six or seven, according to a report by the All-Party P",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Skyranger 35: Rheinmetall Delivers to International Customers",
@@ -1092,14 +1124,6 @@
    "source": "airforcetech"
   },
   {
-   "title": "Eurofighter’da Kritik Temas: Türkiye, Katar ve İngiltere Buluştu",
-   "link": "https://www.savunmasanayist.com/eurofighterda-kritik-temas-turkiye-katar-ve-ingiltere-bulustu/",
-   "date": "2026-12-16T13:01:06Z",
-   "desc": "Türkiye, Katar ve Birleşik Krallık, Eurofighter Typhoon savaş uçaklarının tedarik sürecini ele almak üzere Katar’da üçlü toplantı gerçekleştirdi. Görüşme, Türkiye’nin hem yeni üretim uçaklara yönelik siparişini hem de Ka",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Eurofighter-Katar-Toplanti-4.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "Cognitive Defense at Human Speed",
    "link": "https://www.rand.org/pubs/commentary/2026/12/cognitive-defense-at-human-speed.html",
    "date": "2026-12-16T12:00:00Z",
@@ -1162,6 +1186,14 @@
    "desc": "RESTON, Va.— The Pentagon is planning to focus its unmanned systems effort on eight different types of drones, Secretary of Defense Pete Hegseth told defense industry executives here Dec. 15. The aim is to dramatically e",
    "img": "https://www.airandspaceforces.com/app/uploads/2026/09/HegsethStateoftheForce-4-of-8-900x600.jpg",
    "source": "afmag"
+  },
+  {
+   "title": "Recording: RUSI/Atlantic Council Cloud Sovereignty",
+   "link": "https://www.rusi.org/research-event-recordings/recording-rusiatlantic-council-cloud-sovereignty",
+   "date": "2026-12-16T00:00:00Z",
+   "desc": "A webinar discussing the launch of the RUSI/Atlantic Council Cloud Sovereignty Dataset.",
+   "img": null,
+   "source": "rusi"
   },
   {
    "title": "Episode 136: Inside NATO's 2026 Cyber Coalition Exercise",
@@ -1300,14 +1332,6 @@
    "source": "aviationist"
   },
   {
-   "title": "UK military weaknesses exposed at CDS’ RUSI speech",
-   "link": "https://www.airforce-technology.com/features/uk-military-weaknesses-exposed-at-cds-rusi-speech/",
-   "date": "2026-12-15T13:02:42Z",
-   "desc": "The UK military is run-down and ineffectual as a sovereign fighting force, although defence and government figures contest any criticism.",
-   "img": null,
-   "source": "airforcetech"
-  },
-  {
    "title": "Under Prabowo, Indonesia’s Foreign Policy is Failing",
    "link": "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing/",
    "date": "2026-12-15T08:30:22Z",
@@ -1328,22 +1352,6 @@
    "link": "https://www.rusi.org/explore-our-research/publications/external-publications/oral-evidence-house-lords-liaison-committee-fraud",
    "date": "2026-12-15T00:00:00Z",
    "desc": "Georgia Jones, Research Analyst at the Centre for Finance and Security at RUSI, gave oral evidence to the House of Lords Liaison Committee as part of its follow-up to the 2022 report of the Fraud Act 2006 and Digital Fra",
-   "img": null,
-   "source": "rusi"
-  },
-  {
-   "title": "The Accidental Conscript: Lessons from Turkey for UK National Service",
-   "link": "https://www.rusi.org/explore-our-research/publications/commentary/accidental-conscript-lessons-turkey-uk-national-service",
-   "date": "2026-12-15T00:00:00Z",
-   "desc": "When a British taxi driver unexpectedly found himself completing military service in Turkey, it prompted a question: might the UK be asking the wrong question about national service?",
-   "img": null,
-   "source": "rusi"
-  },
-  {
-   "title": "Episode 7: Small Wars in Eras of Great Power Competition: Prof Jacob Shapiro",
-   "link": "https://www.rusi.org/podcasts/talking-strategy/episode-7-small-wars-eras-great-power-competition-prof-jacob-shapiro",
-   "date": "2026-12-15T00:00:00Z",
-   "desc": "Great power competition conjures images of big wars, but competition frequently manifests in smaller conflicts where the risks of escalation can be managed.",
    "img": null,
    "source": "rusi"
   },
@@ -1402,14 +1410,6 @@
    "desc": "In recent months, the cyber risks posed by frontier artificial intelligence models have become impossible to ignore. Just two years ago, the world’s most powerful AI models were inferior to a high-school-level hacker on ",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Recording: Annual CDS Lecture 2026",
-   "link": "https://www.rusi.org/members-event-recordings/recording-annual-cds-lecture-2026",
-   "date": "2026-12-14T00:00:00Z",
-   "desc": "Our flagship Annual Chief of the Defence Staff Lecture examining the state of our Armed Forces and the security challenges shaping our future, given by Air Chief Marshal Sir Richard Knighton.",
-   "img": null,
-   "source": "rusi"
   },
   {
    "title": "A Look at the Colorful Assembly Ships of the USAAF’s 8th Air Force",
@@ -1488,14 +1488,6 @@
    "link": "https://www.rand.org/pubs/commentary/2026/11/a-chance-to-help-the-many-angelenos-living-out-of-vehicles.html",
    "date": "2026-11-24T16:50:00Z",
    "desc": "Los Angeles should treat vehicle dwellers as a distinct population with a high capacity to exit homelessness. Reaching more of them earlier—while their jobs, families, and cars still connect them to stability—is one way ",
-   "img": null,
-   "source": "rand"
-  },
-  {
-   "title": "Will Teens Just Stay Up Later If School Starts Later? California Says No.",
-   "link": "https://www.rand.org/pubs/commentary/2026/11/will-teens-just-stay-up-later-if-school-starts-later.html",
-   "date": "2026-11-18T16:00:00Z",
-   "desc": "Every time a school district considers a later start time, the same objection surfaces: teens will just stay up later. It's an understandable worry. But now we have national data that suggest otherwise.",
    "img": null,
    "source": "rand"
   }
