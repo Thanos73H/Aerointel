@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T20:59:30Z",
+ "generated": "2026-12-18T00:17:10Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,9 +186,9 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-17T20:45:09Z",
+   "latest": "2026-12-17T22:49:09Z",
    "error": null,
-   "ms": 199
+   "ms": 148
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-17T20:34:46Z",
    "error": null,
-   "ms": 147
+   "ms": 90
   },
   {
    "id": "defenseone",
@@ -204,15 +204,15 @@
    "count": 12,
    "latest": "2026-12-17T20:32:11Z",
    "error": null,
-   "ms": 322
+   "ms": 87
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-17T04:13:52Z",
+   "latest": "2026-12-17T23:45:31Z",
    "error": null,
-   "ms": 274
+   "ms": 238
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-17T15:46:04Z",
    "error": null,
-   "ms": 124
+   "ms": 130
   },
   {
    "id": "twz",
@@ -228,23 +228,23 @@
    "count": 12,
    "latest": "2026-12-17T20:54:55Z",
    "error": null,
-   "ms": 252
+   "ms": 114
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-17T09:00:12Z",
+   "latest": "2026-12-17T21:05:42Z",
    "error": null,
-   "ms": 335
+   "ms": 122
   },
   {
    "id": "rand",
    "status": "ok",
-   "count": 9,
-   "latest": "2026-12-16T15:35:00Z",
+   "count": 10,
+   "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 256
+   "ms": 129
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-17T11:00:18Z",
    "error": null,
-   "ms": 1111
+   "ms": 1132
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-17T01:03:32Z",
    "error": null,
-   "ms": 101
+   "ms": 124
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-17T00:00:00Z",
    "error": null,
-   "ms": 362
+   "ms": 329
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-17T08:58:56Z",
    "error": null,
-   "ms": 489
+   "ms": 388
   },
   {
    "id": "savunmasanayist",
@@ -284,7 +284,7 @@
    "count": 10,
    "latest": "2026-12-17T12:38:04Z",
    "error": null,
-   "ms": 770
+   "ms": 551
   },
   {
    "id": "defensehere",
@@ -292,7 +292,7 @@
    "count": 10,
    "latest": "2026-12-17T17:47:47Z",
    "error": null,
-   "ms": 1607
+   "ms": 1339
   }
  ],
  "trending": [
@@ -318,11 +318,51 @@
   },
   {
    "term": "Sentinel",
-   "n": 5,
+   "n": 4,
    "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "Former Air Force Secretary, Others Sue to Regain Security Clearances",
+   "link": "https://www.airandspaceforces.com/former-air-force-secretary-lawsuit-trump-security-clearances/",
+   "date": "2026-12-17T23:45:31Z",
+   "desc": "Former Air Force Secretary Frank Kendall and 10 other plaintiffs have filed a federal lawsuit against President Donald Trump’s administration, seeking to regain security clearances they say were improperly revoked, in a ",
+   "img": "https://www.airandspaceforces.com/app/uploads/2024/04/kendal-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+   "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
+   "date": "2026-12-17T22:49:09Z",
+   "desc": "Senator Thom Tillis slammed the specially designated envoys attempting to broker peace between Russia and Ukraine for declining to say Russia illegally invaded Ukraine, adding that he believed the next Congress has a “re",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2305351308.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "Meink: Space Force Will Consider Inland Locations for 3rd Launch Site",
+   "link": "https://www.airandspaceforces.com/meink-space-force-inland-locations-3rd-launch-site/",
+   "date": "2026-12-17T21:21:58Z",
+   "desc": "This is the second in a two-part series on the future of launch for the Space Force. Read Part 1, on the near-term crunch , here. ORLANDO, Fla. —The Space Force is developing the requirements for a future third launch ra",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/10134346-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "19 Senior Master Sergeants Promoted to Backfill Declined Chief Slots",
+   "link": "https://www.airandspaceforces.com/usaf-promotes-19-e-8s-to-backfill-declined-chief-slots/",
+   "date": "2026-12-17T21:18:29Z",
+   "desc": "The Air Force has selected an additional 19 senior master sergeants for promotion to chief master sergeant in the first test of its new Supplemental Order of Merit List. The service created the new list to identify and p",
+   "img": "https://www.airandspaceforces.com/app/uploads/2024/11/7757846-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "Outcomes from the G20 Summit",
+   "link": "https://warontherocks.com/outcomes-from-the-g20-summit/",
+   "date": "2026-12-17T21:05:42Z",
+   "desc": "The Group of 20 (G20) met in Miami for its annual summit on Dec. 14 and 15. With most of the countries sending their heads of state, the event offered President Donald Trump an opportunity to show off two of his properti",
+   "img": null,
+   "source": "warontherocks"
+  },
   {
    "title": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
    "link": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
@@ -410,6 +450,14 @@
    "desc": "PARIS — The European Union’s flagship defense research and development fund plans to allocate €1 billion (US$1.1 billion) in 2027 for projects that include an electromagnetic railgun, high-power laser weapons and trackin",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2298941433.jpg",
    "source": "defensenews"
+  },
+  {
+   "title": "Regulation Tightened and Gun Deaths Fell. Now Rules Are Looser. Will the Toll Grow Again?",
+   "link": "https://www.rand.org/pubs/commentary/2026/12/regulation-tightened-and-gun-deaths-fell-now-rules.html",
+   "date": "2026-12-17T18:35:00Z",
+   "desc": "After homicides spiked in 2020 and 2021, the Biden administration introduced a series of measures intended to keep guns out of the hands of those most likely to use them to commit crimes. Did those new policies play a de",
+   "img": null,
+   "source": "rand"
   },
   {
    "title": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
@@ -617,14 +665,6 @@
    "date": "2026-12-17T13:00:30Z",
    "desc": "VIENNA — German lawmakers approved €20.7 billion ($22.16 billion) in defense procurement projects on Wednesday, rounding out a year of significant purchases by the Berlin government. Included in the new package are decis",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2299606946.jpg",
-   "source": "defensenews"
-  },
-  {
-   "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
-   "link": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
-   "date": "2026-12-17T13:00:00Z",
-   "desc": "The Defense Department is trying to recruit “elite engineers” to serve in its newly formed Hybrid Advanced Weapons and Kill-Chains Development Group, according to an announcement published this month. The HAWK Dev Group ",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/tech-force-cover.jpg",
    "source": "defensenews"
   },
   {
@@ -1268,14 +1308,6 @@
    "source": "rand"
   },
   {
-   "title": "Sentinel ICBM, After Major Cost Breach, Ready for Big Year Ahead",
-   "link": "https://www.airandspaceforces.com/sentinel-icbm-after-major-cost-breach-ready-for-big-year-ahead/",
-   "date": "2026-12-15T02:58:10Z",
-   "desc": "The Air Force’s next intercontinental ballistic missile is set to reach a major—and long-awaited—milestone in 2027 with the first test launch of the LGM-35A Sentinel. But even as Sentinel is set to replace the Cold War-e",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/09/260914-F-AF000-1003-900x600.jpeg",
-   "source": "afmag"
-  },
-  {
    "title": "Oral Evidence to the House of Lords Liaison Committee on Fraud",
    "link": "https://www.rusi.org/explore-our-research/publications/external-publications/oral-evidence-house-lords-liaison-committee-fraud",
    "date": "2026-12-15T00:00:00Z",
@@ -1332,28 +1364,12 @@
    "source": "defenseone"
   },
   {
-   "title": "Air Force Wants New Portable Air Traffic Control Hub Called TACOS",
-   "link": "https://www.airandspaceforces.com/air-force-air-traffic-command-hub-tacos/",
-   "date": "2026-12-14T20:44:13Z",
-   "desc": "The Air Force wants an industry blueprint for a portable air traffic control hub that fits in a 20-by-20-foot space and fuses multi-domain data from radar, Link 16 tactical data links, weather feeds, battle management, a",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/ATC-NJ-900x600.jpg",
-   "source": "afmag"
-  },
-  {
    "title": "The Information Front: Ukraine Looks to Europe as Elections Near",
    "link": "https://warontherocks.com/the-information-front-ukraine-looks-to-europe-as-elections-near/",
    "date": "2026-12-14T20:30:34Z",
    "desc": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukr",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "What Exactly Is the Rapidly Expanding Space Data Network? Space Force Leaders Explain",
-   "link": "https://www.airandspaceforces.com/space-data-network-space-force-leaders-explain/",
-   "date": "2026-12-14T20:15:56Z",
-   "desc": "ORLANDO, Fla. —The Space Force has launched 200-plus communications satellites in a matter of months as part of its new Space Data Network Backbone and will have regional coverage imminently, leaders said recently. In th",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/9995753-900x600.jpg",
-   "source": "afmag"
   },
   {
    "title": "Airbus begins flight testing of upgraded Tiger Mk III attack helicopter",
@@ -1432,14 +1448,6 @@
    "link": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
    "date": "2026-12-11T08:30:45Z",
    "desc": "American command of the sea has degraded to its lowest point in 80 years. China has the world’s largest fleet, supported by anti-ship ballistic missiles that have fundamentally changed naval warfare. Third-rate continent",
-   "img": null,
-   "source": "warontherocks"
-  },
-  {
-   "title": "A Conversation with President Edgars Rinkēvičs of Latvia",
-   "link": "https://warontherocks.com/a-conversation-with-president-edgars-rinkevics-of-latvia/",
-   "date": "2026-12-10T19:10:53Z",
-   "desc": "Just before Thanksgiving, Ryan sat down in New York with Latvian President Edgars Rinkēvičs, whose country was holding its one-month presidency of the United Nations Security Council. Rinkēvičs discusses Latvia’s bets on",
    "img": null,
    "source": "warontherocks"
   },
