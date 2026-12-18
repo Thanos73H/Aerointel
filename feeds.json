@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:06:29Z",
+ "generated": "2026-12-18T21:15:21Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,17 +186,17 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-18T16:31:25Z",
+   "latest": "2026-12-18T20:13:53Z",
    "error": null,
-   "ms": 110
+   "ms": 103
   },
   {
    "id": "breakingdefense",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-18T16:35:00Z",
+   "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 107
+   "ms": 89
   },
   {
    "id": "defenseone",
@@ -204,15 +204,15 @@
    "count": 12,
    "latest": "2026-12-17T20:32:11Z",
    "error": null,
-   "ms": 126
+   "ms": 100
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-18T00:26:00Z",
+   "latest": "2026-12-18T20:40:47Z",
    "error": null,
-   "ms": 154
+   "ms": 107
   },
   {
    "id": "airforcetech",
@@ -220,23 +220,23 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 127
+   "ms": 86
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-18T01:06:00Z",
+   "latest": "2026-12-18T18:59:12Z",
    "error": null,
-   "ms": 175
+   "ms": 82
   },
   {
    "id": "warontherocks",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-18T08:30:12Z",
+   "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 218
+   "ms": 110
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 171
+   "ms": 41
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-18T16:38:51Z",
    "error": null,
-   "ms": 1212
+   "ms": 1095
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-17T01:03:32Z",
    "error": null,
-   "ms": 252
+   "ms": 157
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 172
+   "ms": 50
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-18T10:10:54Z",
    "error": null,
-   "ms": 460
+   "ms": 370
   },
   {
    "id": "savunmasanayist",
@@ -284,27 +284,26 @@
    "count": 10,
    "latest": "2026-12-18T13:36:49Z",
    "error": null,
-   "ms": 515
+   "ms": 449
   },
   {
    "id": "defensehere",
-   "status": "ok",
-   "count": 10,
-   "latest": "2026-12-17T18:58:15Z",
-   "error": null,
-   "ms": 1312
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "ParseError: mismatched tag: line 1, column 165"
   }
  ],
  "trending": [
   {
-   "term": "F-35",
-   "n": 7,
-   "sources": 5
+   "term": "Ukraine",
+   "n": 6,
+   "sources": 3
   },
   {
-   "term": "Lockheed",
+   "term": "F-35",
    "n": 5,
-   "sources": 4
+   "sources": 3
   },
   {
    "term": "Europe",
@@ -323,6 +322,78 @@
   }
  ],
  "items": [
+  {
+   "title": "Air Force Seeks To Split Emergency Ops From Larger C2 Network",
+   "link": "https://www.airandspaceforces.com/air-force-seeks-to-split-emergency-ops-from-larger-c2-network/",
+   "date": "2026-12-18T20:40:47Z",
+   "desc": "The Air Force wants to decouple emergency management capabilities from its existing command-and-control system, which serves as the eyes and ears for at least 70 installations and more than 100 forward operating bases wo",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/pointing-screen-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "2026 Closes with Summits, Ceasefires, and Risks",
+   "link": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/",
+   "date": "2026-12-18T20:15:51Z",
+   "desc": "Welcome to The Adversarial. Every other week, we’ll provide you with expert analysis on America’s greatest challengers: China, Russia, Iran, North Korea, and jihadists. Read more below.***IranIran and the United States c",
+   "img": null,
+   "source": "warontherocks"
+  },
+  {
+   "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+   "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+   "date": "2026-12-18T20:13:53Z",
+   "desc": "Germany is making a strong bid to upgrade its mobile warfare capabilities with two heavy-hitting munitions contracts announced this week. RTX’s Raytheon was awarded a contract valued at $1.9 billion to manufacture truck-",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Patriot-Germany.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
+   "link": "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/",
+   "date": "2026-12-18T20:00:00Z",
+   "desc": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. ",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/05/9620068-scaled-e1787768503338-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "When high-density edge computing requires a different thermal-management approach",
+   "link": "https://breakingdefense.com/2026/12/when-high-density-edge-computing-requires-a-different-thermal-management-approach/",
+   "date": "2026-12-18T19:44:00Z",
+   "desc": "[Sponsored] With cooling technology derived from the high performance computing infrastructure industry, battlefield processing is rethought.",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Icepiercer-1.png",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
+   "link": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+   "date": "2026-12-18T18:59:12Z",
+   "desc": "German defense contractor Rheinmetall says it is prepared to establish a new shipyard in Florida to build GMF140 frigates if the U.S. Navy agrees to buy them. The announcement underscores increasingly intense internation",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/gmf140-shipyard-us-shipyard-tampa-Rheinmetall.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
+   "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
+   "date": "2026-12-18T17:57:06Z",
+   "desc": "A weapons project backed by Ukraine’s Ministry of Defense unveiled a new smart sighting system this week that allows an operator to peer around a corner without fully exposing his body. The funding initiative Brave1 refe",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Brave1-Smart-Sight-cover.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+   "link": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
+   "date": "2026-12-18T17:36:40Z",
+   "desc": "",
+   "img": "https://cdn.jwplayer.com/videos/FWNFaz5j-5ZsksG4j.mp4",
+   "source": "defensenews"
+  },
+  {
+   "title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
+   "link": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+   "date": "2026-12-18T17:29:09Z",
+   "desc": "Ukraine launched a new attack on the Kerch Bridge . The Friday morning strike briefly halted rail traffic across the key span linking occupied Crimea and Russia, according to Russian authorities. Satellite imagery circul",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/Kerch-Bridge-satellite.jpg?quality=85",
+   "source": "twz"
+  },
   {
    "title": "Cabinet wanted next deterrent ‘totally independent’ of US",
    "link": "https://ukdefencejournal.org.uk/cabinet-wanted-next-deterrent-totally-independent-of-us/",
@@ -369,6 +440,14 @@
    "date": "2026-12-18T15:51:34Z",
    "desc": "“The Israeli ATMOS was the only tender that met the military capability requirements for a Finnish Navy coastal artillery system,” Defense Minister Antti Häkkänen said.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/atmos-scaled-e1797609053393-1024x577.jpg",
+   "source": "breakingdefense"
+  },
+  {
+   "title": "To build drones for the front lines, you have to go to the front lines",
+   "link": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
+   "date": "2026-12-18T15:39:00Z",
+   "desc": "[Sponsored] “The Ukrainians were laughing at us and saying, ‘You guys are waiting for GPS and it doesn’t exist here.’”",
+   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Red-Cat-GSG-1-1024x768.jpg",
    "source": "breakingdefense"
   },
   {
@@ -668,14 +747,6 @@
    "source": "breakingdefense"
   },
   {
-   "title": "Cerberus finalizes buy of Airbus US space business",
-   "link": "https://breakingdefense.com/2026/12/cerberus-finalizes-buy-of-airbus-us-space-business/",
-   "date": "2026-12-17T19:30:39Z",
-   "desc": "“The business will operate as Republic Space, an independent, U.S.-owned mission-critical satellite platform serving national security and commercial missions,” the Cerberus announcement said.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/ARROW450sat02v2_web2-e1797535645514-1024x577.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
    "link": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
    "date": "2026-12-17T19:19:46Z",
@@ -690,14 +761,6 @@
    "desc": "A federal judge ruled this week that the Trump administration cannot force states to make election and immigration rule changes before they receive counterterrorism and homeland security grants. Chief U.S. ‌District Judg",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/17/20261217_FEMA_Dragos_Condrea-2/large.jpg",
    "source": "defenseone"
-  },
-  {
-   "title": "Almanya’dan Rheinmetall’e 1 milyar avroyu aşan mühimmat siparişi",
-   "link": "https://defensehere.com/tr/almanyadan-rheinmetalle-1-milyar-avroyu-asan-muhimmat-siparisi/",
-   "date": "2026-12-17T18:58:15Z",
-   "desc": "Alman Silahlı Kuvvetleri (Bundeswehr), savunma sanayisi şirketi Rheinmetall’e 1 milyar avroyu aşan değerde 155 milimetrelik topçu mühimmatı siparişi verdi. Rheinmetall tarafından yapılan açıklamaya göre sipariş, 20 Hazir",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/images.jpeg",
-   "source": "defensehere"
   },
   {
    "title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
@@ -724,38 +787,6 @@
    "source": "rand"
   },
   {
-   "title": "Türkiye ile Kuveyt savunma sanayisi işbirliğini görüştü",
-   "link": "https://defensehere.com/tr/turkiye-ile-kuveyt-savunma-sanayisi-isbirligini-gorustu/",
-   "date": "2026-12-17T18:34:07Z",
-   "desc": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Kuveyt Savunma Bakanı Şeyh Abdullah Ali Abdullah Al Salem Al Sabah ile bir araya gelerek iki ülke arasındaki savunma sanayisi işbirliğini görüştü. Görgün, ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
-   "link": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/",
-   "date": "2026-12-17T18:29:00Z",
-   "desc": "Rocket Lab’s acquisition gives the launch provider control of Iridium’s 66-satellite constellation and valuable L-band spectrum rights as it expands its role in national security space missions.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2022/03/Iridium--1024x576.jpeg",
-   "source": "breakingdefense"
-  },
-  {
-   "title": "First squadron to shoot down Japanese plane in WWII resurrected for F-35 training",
-   "link": "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
-   "date": "2026-12-17T18:08:54Z",
-   "desc": "The 47th Fighter Squadron, whose legacy was born out of the skies of Pearl Harbor on Dec. 7, 1941, is once again taking flight. The 47th Fighter Squadron, known fondly as the “Termites,” has been reactivated as a trainin",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10146780.jpg",
-   "source": "defensenews"
-  },
-  {
-   "title": "Congress leaves a long defense to-do list heading into 2027",
-   "link": "https://breakingdefense.com/2026/12/congress-leaves-a-long-defense-to-do-list-heading-into-2027/",
-   "date": "2026-12-17T18:01:00Z",
-   "desc": "Despite reaching a deal on a government funding stopgap, lawmakers have struggled to move the ball forward on other defense priorities.",
-   "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU50.00_00_36_16.Still001-1024x576.jpg",
-   "source": "breakingdefense"
-  },
-  {
    "title": "Saab to supply Poland with deployable digital air traffic towers",
    "link": "https://www.airforce-technology.com/news/saab-poland-digital-air-traffic/",
    "date": "2026-12-17T18:00:40Z",
@@ -764,92 +795,12 @@
    "source": "airforcetech"
   },
   {
-   "title": "Altı Avrupa ülkesi ortak KBRN izleme sistemi tedarik edecek",
-   "link": "https://defensehere.com/tr/alti-avrupa-ulkesi-ortak-kbrn-izleme-sistemi-tedarik-edecek/",
-   "date": "2026-12-17T17:47:47Z",
-   "desc": "Avusturya, Hırvatistan, Almanya, Litvanya, Slovakya ve Slovenya, Schiebel’in CAMCOPTER S-100 insansız hava sistemini de içeren Avrupa KBRN izleme sisteminin ortak tedarikine yönelik bir Ortak Bildiri imzaladı. Schiebel’i",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Congress passes sweeping veterans benefits bill",
-   "link": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
-   "date": "2026-12-17T17:40:31Z",
-   "desc": "",
-   "img": "https://cdn.jwplayer.com/videos/XuPEDnU1-5ZsksG4j.mp4",
-   "source": "defensenews"
-  },
-  {
-   "title": "AB ile Ukrayna arasında stratejik savunma sanayisi ortaklığı mutabakatı imzalandı",
-   "link": "https://defensehere.com/tr/ab-ile-ukrayna-arasinda-stratejik-savunma-sanayisi-ortakligi-mutabakati-imzalandi/",
-   "date": "2026-12-17T17:18:17Z",
-   "desc": "Avrupa Birliği (AB) ile Ukrayna arasında savunma sanayisinde işbirliğinin güçlendirilmesi amacıyla stratejik ortaklık mutabakat zaptı imzalandı. Ukrayna Devlet Başkanı Volodimir Zelenskiy, Brüksel’deki temasları kapsamın",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Danimarka, F-35 filosu için JSM füzesi tedarik edecek",
-   "link": "https://defensehere.com/tr/danimarka-f-35-filosu-icin-jsm-fuzesi-tedarik-edecek/",
-   "date": "2026-12-17T17:11:54Z",
-   "desc": "KONGSBERG, Danimarka’ya Joint Strike Missile (JSM) füzesi tedarik etmek üzere yaklaşık 2,4 milyar Norveç kronu değerinde bir sözleşme imzaladı. Böylece Danimarka, F-35 savaş uçakları için JSM’yi tercih eden yedinci ülke ",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Rosatom, modernize edilmiş nükleer yakıtla Akademik Lomonosov Yüzer NGS’nin ekonomik verimliliğini artıracak",
-   "link": "https://defensehere.com/tr/rosatom-modernize-edilmis-nukleer-yakitla-akademik-lomonosov-yuzer-ngsnin-ekonomik-verimliligini-artiracak/",
-   "date": "2026-12-17T17:02:33Z",
-   "desc": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom, Çukotka’nın Pevek kentinde faaliyet gösteren dünyanın tek yüzer nükleer güç santrali (NGS) Akademik Lomonosov’un reaktörleri için yeni nesil nükleer yakıt geliştirme çalışmal",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Lockheed Martin, PrSM Increment 4 füzesinin ilk uçuş testini gerçekleştirdi",
-   "link": "https://defensehere.com/tr/lockheed-martin-prsm-increment-4-fuzesinin-ilk-ucus-testini-gerceklestirdi/",
-   "date": "2026-12-17T17:02:28Z",
-   "desc": "Lockheed Martin, ABD Kara Kuvvetlerinin PrSM Increment 4 programı için geliştirdiği füzenin ilk uçuş testini gerçekleştirdi. Testte füzenin HIMARS üzerinden fırlatılması ve hızlandırıcı motordan ramjet motoruna geçişi il",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
-   "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
-   "date": "2026-12-17T16:59:43Z",
-   "desc": "U.S. lawmakers scrambled on Wednesday to find a way to pass a $1.15 trillion defense policy bill after opposition by Democrats and conservative Republicans stalled it in the House of Representatives. The Republican-contr",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-17T105238Z_3_LYNXNPEMBF2C8_RTROPTP_4_USA-CONGRESS.jpg",
-   "source": "defensenews"
-  },
-  {
-   "title": "Avrupa ülkeleri Ukrayna için ortak Patriot füze rezervi oluşturmayı planlıyor",
-   "link": "https://defensehere.com/tr/avrupa-ulkeleri-ukrayna-icin-ortak-patriot-fuze-rezervi-olusturmayi-planliyor/",
-   "date": "2026-12-17T16:52:33Z",
-   "desc": "Bazı Avrupa ülkeleri, Rusya-Ukrayna savaşında Kiev’in hava savunmasındaki açıklarını kapatmak amacıyla Avrupa’daki müttefikler arasında ortak bir Patriot hava savunma füzesi havuzu oluşturmayı planlıyor. Almanya’nın önde",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Haluk Görgün, Kuveyt Birinci Başbakan Yardımcısı ve İçişleri Bakanı ile görüştü",
-   "link": "https://defensehere.com/tr/haluk-gorgun-kuveyt-birinci-basbakan-yardimcisi-ve-icisleri-bakani-ile-gorustu/",
-   "date": "2026-12-17T16:40:23Z",
-   "desc": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Kuveyt Birinci Başbakan Yardımcısı ve İçişleri Bakanı Şeyh Fahad Yousuf Saud Al Sabah tarafından Beyan Sarayı’nda kabul edildi. Görgün, sosyal medya hesabı",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons",
    "link": "https://www.twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons",
    "date": "2026-12-17T16:33:39Z",
    "desc": "Lockheed Martin is expanding its portfolio of bleeding-edge laser weapon projects, with a strong focus on air defense and force protection . TWZ sat down with Jack Cheung, who leads the company’s Directed Energy Programs",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Laser-Systems-Engagement.jpg?quality=85&w=2048",
    "source": "twz"
-  },
-  {
-   "title": "Ukrayna-Avrupa ortak yapımı antibalistik füze 2027’de göreve başlayacak",
-   "link": "https://defensehere.com/tr/ukrayna-avrupa-ortak-yapimi-antibalistik-fuze-2027de-goreve-baslayacak/",
-   "date": "2026-12-17T16:20:27Z",
-   "desc": "Fransa Cumhurbaşkanı Emmanuel Macron, Ukrayna ve Avrupa ülkelerinin ortaklaşa geliştirdiği ilk antibalistik füzenin 2027’nin başında test edileceğini ve aynı yıl içerisinde operasyonel hale getirileceğini açıkladı. Freyj",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/bot-1786092225-84a01a.webp",
-   "source": "defensehere"
   },
   {
    "title": "Defence concerns emerge from UK’s ‘Hope for Britain’ plan",
@@ -1244,14 +1195,6 @@
    "source": "afmag"
   },
   {
-   "title": "We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch",
-   "link": "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
-   "date": "2026-12-15T21:34:42Z",
-   "desc": "Lockheed Martin has conducted the first flight test of its Precision Strike Missile (PrSM) Increment 4 offering, launching the ramjet-powered weapon from an M142 High Mobility Artillery Rocket System (HIMARS) and demonst",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/PRSM-INCREMENT-4.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "Realists at Odds: The Greatest Family Feud in International Affairs",
    "link": "https://warontherocks.com/realists-at-odds-the-greatest-family-feud-in-international-affairs/",
    "date": "2026-12-15T21:05:50Z",
@@ -1274,22 +1217,6 @@
    "desc": "After arriving at Seoul Air Base on Nov. 23, the first of three C-390 Millennium airlifters ordered by South Korea has now been officially handed over to the Republic of Korea Air Force. Ordered in 2023 , winning out ove",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/C390ROKAF_1.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
-   "link": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
-   "date": "2026-12-15T18:56:34Z",
-   "desc": "Russia appears to have fielded a heavier-hitting version of its jet-powered Geran-5 one-way attack drone , designated Geran-5K and reportedly nicknamed “Pelargonia,” and may have already used it against the wrecked Anton",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/Geran-5K-Pelargonia.jpg?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "Air Force Seeks AI Agents to Unify Air and Missile Defense Data for AOCs",
-   "link": "https://www.airandspaceforces.com/air-force-seeks-ai-agents-to-unify-air-and-missile-defense-data/",
-   "date": "2026-12-15T18:31:35Z",
-   "desc": "The Air Force is looking to commercial software and possible artificial intelligence agents to help it create a common picture for air and missile defense data as part of its larger push to create a next-generation air o",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/finger-pointing-900x600.jpg",
-   "source": "afmag"
   },
   {
    "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
@@ -1400,14 +1327,6 @@
    "link": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
    "date": "2026-12-14T09:00:20Z",
    "desc": "Two phenomena are colliding in the defense technology market: a massive infusion of venture capital and cuts to the Pentagon’s independent test and evaluation enterprise. Taken together, they portend a perfect storm of r",
-   "img": null,
-   "source": "warontherocks"
-  },
-  {
-   "title": "AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed",
-   "link": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/",
-   "date": "2026-12-14T08:30:12Z",
-   "desc": "In recent months, the cyber risks posed by frontier artificial intelligence models have become impossible to ignore. Just two years ago, the world’s most powerful AI models were inferior to a high-school-level hacker on ",
    "img": null,
    "source": "warontherocks"
   },
