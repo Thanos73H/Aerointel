@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T00:17:10Z",
+ "generated": "2026-12-18T05:42:21Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-17T22:49:09Z",
    "error": null,
-   "ms": 148
+   "ms": 181
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-17T20:34:46Z",
    "error": null,
-   "ms": 90
+   "ms": 137
   },
   {
    "id": "defenseone",
@@ -204,15 +204,15 @@
    "count": 12,
    "latest": "2026-12-17T20:32:11Z",
    "error": null,
-   "ms": 87
+   "ms": 647
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-17T23:45:31Z",
+   "latest": "2026-12-18T00:26:00Z",
    "error": null,
-   "ms": 238
+   "ms": 205
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-17T15:46:04Z",
    "error": null,
-   "ms": 130
+   "ms": 125
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-17T20:54:55Z",
+   "latest": "2026-12-18T01:06:00Z",
    "error": null,
-   "ms": 114
+   "ms": 209
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-17T21:05:42Z",
    "error": null,
-   "ms": 122
+   "ms": 376
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 10,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 129
+   "ms": 140
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-17T11:00:18Z",
    "error": null,
-   "ms": 1132
+   "ms": 1026
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-17T01:03:32Z",
    "error": null,
-   "ms": 124
+   "ms": 94
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-17T00:00:00Z",
    "error": null,
-   "ms": 329
+   "ms": 77
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-17T08:58:56Z",
    "error": null,
-   "ms": 388
+   "ms": 553
   },
   {
    "id": "savunmasanayist",
@@ -284,37 +284,36 @@
    "count": 10,
    "latest": "2026-12-17T12:38:04Z",
    "error": null,
-   "ms": 551
+   "ms": 467
   },
   {
    "id": "defensehere",
-   "status": "ok",
-   "count": 10,
-   "latest": "2026-12-17T17:47:47Z",
-   "error": null,
-   "ms": 1339
+   "status": "error",
+   "count": 0,
+   "latest": null,
+   "error": "ParseError: mismatched tag: line 1, column 166"
   }
  ],
  "trending": [
   {
    "term": "F-35",
-   "n": 8,
-   "sources": 5
+   "n": 7,
+   "sources": 4
   },
   {
    "term": "Reaper",
-   "n": 7,
-   "sources": 6
+   "n": 5,
+   "sources": 4
   },
   {
    "term": "Lockheed",
-   "n": 6,
-   "sources": 5
+   "n": 5,
+   "sources": 4
   },
   {
    "term": "Iran",
-   "n": 6,
-   "sources": 6
+   "n": 5,
+   "sources": 5
   },
   {
    "term": "Sentinel",
@@ -323,6 +322,22 @@
   }
  ],
  "items": [
+  {
+   "title": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
+   "link": "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
+   "date": "2026-12-18T01:06:00Z",
+   "desc": "Raytheon has received a contract worth nearly $2 billion to supply new upgraded truck-based Patriot surface-to-air missile systems to Germany. The company says the improvements leverage lessons learned from the ongoing c",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/germany-patriot-system-upgrade-plans-ukraine-lessons-learned.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Another NDAA Vote Fails, Policy Bill May Slip to Next Congress",
+   "link": "https://www.airandspaceforces.com/ndaa-vote-fails-congress-policy-bill-2027/",
+   "date": "2026-12-18T00:26:00Z",
+   "desc": "Congress appears increasingly unlikely to pass a key defense policy bill by the end of the year, which would delay military construction projects and pay raises and bonuses for troops. It could also allow the new Democra",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/06/0525_US_Capitol_editorial-scaled-1-900x600.jpg",
+   "source": "afmag"
+  },
   {
    "title": "Former Air Force Secretary, Others Sue to Regain Security Clearances",
    "link": "https://www.airandspaceforces.com/former-air-force-secretary-lawsuit-trump-security-clearances/",
@@ -484,36 +499,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "Altı Avrupa ülkesi ortak KBRN izleme sistemi tedarik edecek",
-   "link": "https://defensehere.com/tr/alti-avrupa-ulkesi-ortak-kbrn-izleme-sistemi-tedarik-edecek/",
-   "date": "2026-12-17T17:47:47Z",
-   "desc": "Avusturya, Hırvatistan, Almanya, Litvanya, Slovakya ve Slovenya, Schiebel’in CAMCOPTER S-100 insansız hava sistemini de içeren Avrupa KBRN izleme sisteminin ortak tedarikine yönelik bir Ortak Bildiri imzaladı. Schiebel’i",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Congress passes sweeping veterans benefits bill",
    "link": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
    "date": "2026-12-17T17:40:31Z",
    "desc": "",
    "img": "https://cdn.jwplayer.com/videos/XuPEDnU1-5ZsksG4j.mp4",
    "source": "defensenews"
-  },
-  {
-   "title": "AB ile Ukrayna arasında stratejik savunma sanayisi ortaklığı mutabakatı imzalandı",
-   "link": "https://defensehere.com/tr/ab-ile-ukrayna-arasinda-stratejik-savunma-sanayisi-ortakligi-mutabakati-imzalandi/",
-   "date": "2026-12-17T17:18:17Z",
-   "desc": "Avrupa Birliği (AB) ile Ukrayna arasında savunma sanayisinde işbirliğinin güçlendirilmesi amacıyla stratejik ortaklık mutabakat zaptı imzalandı. Ukrayna Devlet Başkanı Volodimir Zelenskiy, Brüksel’deki temasları kapsamın",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Danimarka, F-35 filosu için JSM füzesi tedarik edecek",
-   "link": "https://defensehere.com/tr/danimarka-f-35-filosu-icin-jsm-fuzesi-tedarik-edecek/",
-   "date": "2026-12-17T17:11:54Z",
-   "desc": "KONGSBERG, Danimarka’ya Joint Strike Missile (JSM) füzesi tedarik etmek üzere yaklaşık 2,4 milyar Norveç kronu değerinde bir sözleşme imzaladı. Böylece Danimarka, F-35 savaş uçakları için JSM’yi tercih eden yedinci ülke ",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Outgoing HASC Cyber chair talks CYBERCOM, cyber rules of engagement and more",
@@ -524,44 +515,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "Rosatom, modernize edilmiş nükleer yakıtla Akademik Lomonosov Yüzer NGS’nin ekonomik verimliliğini artıracak",
-   "link": "https://defensehere.com/tr/rosatom-modernize-edilmis-nukleer-yakitla-akademik-lomonosov-yuzer-ngsnin-ekonomik-verimliligini-artiracak/",
-   "date": "2026-12-17T17:02:33Z",
-   "desc": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom, Çukotka’nın Pevek kentinde faaliyet gösteren dünyanın tek yüzer nükleer güç santrali (NGS) Akademik Lomonosov’un reaktörleri için yeni nesil nükleer yakıt geliştirme çalışmal",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Lockheed Martin, PrSM Increment 4 füzesinin ilk uçuş testini gerçekleştirdi",
-   "link": "https://defensehere.com/tr/lockheed-martin-prsm-increment-4-fuzesinin-ilk-ucus-testini-gerceklestirdi/",
-   "date": "2026-12-17T17:02:28Z",
-   "desc": "Lockheed Martin, ABD Kara Kuvvetlerinin PrSM Increment 4 programı için geliştirdiği füzenin ilk uçuş testini gerçekleştirdi. Testte füzenin HIMARS üzerinden fırlatılması ve hızlandırıcı motordan ramjet motoruna geçişi il",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
    "link": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
    "date": "2026-12-17T16:59:43Z",
    "desc": "U.S. lawmakers scrambled on Wednesday to find a way to pass a $1.15 trillion defense policy bill after opposition by Democrats and conservative Republicans stalled it in the House of Representatives. The Republican-contr",
    "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-17T105238Z_3_LYNXNPEMBF2C8_RTROPTP_4_USA-CONGRESS.jpg",
    "source": "defensenews"
-  },
-  {
-   "title": "Avrupa ülkeleri Ukrayna için ortak Patriot füze rezervi oluşturmayı planlıyor",
-   "link": "https://defensehere.com/tr/avrupa-ulkeleri-ukrayna-icin-ortak-patriot-fuze-rezervi-olusturmayi-planliyor/",
-   "date": "2026-12-17T16:52:33Z",
-   "desc": "Bazı Avrupa ülkeleri, Rusya-Ukrayna savaşında Kiev’in hava savunmasındaki açıklarını kapatmak amacıyla Avrupa’daki müttefikler arasında ortak bir Patriot hava savunma füzesi havuzu oluşturmayı planlıyor. Almanya’nın önde",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
-   "title": "Haluk Görgün, Kuveyt Birinci Başbakan Yardımcısı ve İçişleri Bakanı ile görüştü",
-   "link": "https://defensehere.com/tr/haluk-gorgun-kuveyt-birinci-basbakan-yardimcisi-ve-icisleri-bakani-ile-gorustu/",
-   "date": "2026-12-17T16:40:23Z",
-   "desc": "Cumhurbaşkanlığı Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, Kuveyt Birinci Başbakan Yardımcısı ve İçişleri Bakanı Şeyh Fahad Yousuf Saud Al Sabah tarafından Beyan Sarayı’nda kabul edildi. Görgün, sosyal medya hesabı",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons",
@@ -578,14 +537,6 @@
    "desc": "The arrangement amounts to “one of the largest defense export deals in Israel’s history,” the Israeli Defense Ministry said.",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261217_elbit_missile_HANDOUT-e1797524585102-1024x577.png",
    "source": "breakingdefense"
-  },
-  {
-   "title": "Ukrayna-Avrupa ortak yapımı antibalistik füze 2027’de göreve başlayacak",
-   "link": "https://defensehere.com/tr/ukrayna-avrupa-ortak-yapimi-antibalistik-fuze-2027de-goreve-baslayacak/",
-   "date": "2026-12-17T16:20:27Z",
-   "desc": "Fransa Cumhurbaşkanı Emmanuel Macron, Ukrayna ve Avrupa ülkelerinin ortaklaşa geliştirdiği ilk antibalistik füzenin 2027’nin başında test edileceğini ve aynı yıl içerisinde operasyonel hale getirileceğini açıkladı. Freyj",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/bot-1786092225-84a01a.webp",
-   "source": "defensehere"
   },
   {
    "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
@@ -636,28 +587,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "Tayvanlı şirket TSMC, ABD’deki yeni fabrikasında 2 nanometre çipler üretecek",
-   "link": "https://defensehere.com/tr/tayvanli-sirket-tsmc-abddeki-yeni-fabrikasinda-2-nanometre-cipler-uretecek/",
-   "date": "2026-12-17T13:54:55Z",
-   "desc": "Dünyanın en büyük çip üreticisi Tayvanlı TSMC, ABD’nin Texas eyaletinde kuracağı fabrikada ileri teknoloji 2 nanometre çipler üretmeyi planlıyor. Tayvan ajansı CNA’nın haberine göre, Brazos şehrinde kurulması planlanan f",
-   "img": null,
-   "source": "defensehere"
-  },
-  {
    "title": "Babcock and Leonardo propose M-346 system for RAF training and Red Arrows",
    "link": "https://www.airforce-technology.com/news/babcock-leonardo-m-346-aircraft/",
    "date": "2026-12-17T13:42:10Z",
    "desc": "Babcock has signed an MoU with Leonardo to offer the UK Royal Air Force an M-346-based system for advanced pilot training and the Red Arrows.",
    "img": null,
    "source": "airforcetech"
-  },
-  {
-   "title": "Geleceğin mühendisleri HAVELSAN’ın geliştirdiği milli teknolojilerle tanıştı",
-   "link": "https://defensehere.com/tr/gelecegin-muhendisleri-havelsanin-gelistirdigi-milli-teknolojilerle-tanisti/",
-   "date": "2026-12-17T13:14:10Z",
-   "desc": "Çocukların bilim, teknoloji ve mühendislik alanlarına ilgisini artırmak ve onları uygulamalı deneyimlerle buluşturmak amacıyla HAVELSAN tarafından hayata geçirilen “Mühendis Çocuk Yollarda” Projesi, Tutum, Yatırım ve Tür",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261217-43387325-43387312-GELECEGIN_MUHENDISLERI_HAVELSANIN_GELISTIRDIGI_MILLI_TEKNOLOJILERLE_TANISTI.jpg",
-   "source": "defensehere"
   },
   {
    "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
@@ -1218,22 +1153,6 @@
    "desc": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S. Defense Planning and How to Fix Them,” where he argued that U.S. military planners have not tested whether they could actually move, sustain, and re",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development",
-   "link": "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development",
-   "date": "2026-12-15T18:09:27Z",
-   "desc": "In an unexpected announcement, General Atomics says it restarted production of MQ-9A Reaper drones to meet demands from the U.S. Air Force and other customers. A new Block 10 version is also in the works. A key driver he",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/mq-9-reaper-production-restart-new-variant-development.jpg?quality=85",
-   "source": "twz"
-  },
-  {
-   "title": "General Atomics Reopens MQ-9 Production Line After Reaper Losses Against Iran",
-   "link": "https://www.airandspaceforces.com/general-atomics-reopens-mq-9-production-line-after-reaper-losses-against-iran/",
-   "date": "2026-12-15T18:01:26Z",
-   "desc": "General Atomics Aeronautical Systems is reopening its MQ-9A Reaper production line, following months of Air Force losses of the key drone in operations against Iran . The company confirmed it has restarted the MQ-9 line ",
-   "img": "https://www.airandspaceforces.com/app/uploads/2026/10/9898048-900x600.jpg",
-   "source": "afmag"
   },
   {
    "title": "SİPER BLOK 2’den İlk Dik Atış: Yeni Hedefi Doğrudan Vurdu",
