@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:50:09Z",
+ "generated": "2026-12-19T11:14:05Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-19T02:14:00Z",
    "error": null,
-   "ms": 151
+   "ms": 190
   },
   {
    "id": "breakingdefense",
@@ -196,7 +196,7 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 126
+   "ms": 141
   },
   {
    "id": "defenseone",
@@ -204,7 +204,7 @@
    "count": 12,
    "latest": "2026-12-19T01:48:54Z",
    "error": null,
-   "ms": 483
+   "ms": 336
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-19T03:04:06Z",
    "error": null,
-   "ms": 392
+   "ms": 2583
   },
   {
    "id": "airforcetech",
@@ -220,7 +220,7 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 118
+   "ms": 126
   },
   {
    "id": "twz",
@@ -228,7 +228,7 @@
    "count": 12,
    "latest": "2026-12-19T02:00:03Z",
    "error": null,
-   "ms": 190
+   "ms": 370
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 485
+   "ms": 321
   },
   {
    "id": "rand",
@@ -244,23 +244,23 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 198
+   "ms": 239
   },
   {
    "id": "ukdj",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-18T16:38:51Z",
+   "latest": "2026-12-19T11:00:41Z",
    "error": null,
-   "ms": 1275
+   "ms": 1082
   },
   {
    "id": "aviationist",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-17T01:03:32Z",
+   "latest": "2026-12-18T22:09:16Z",
    "error": null,
-   "ms": 139
+   "ms": 169
   },
   {
    "id": "rusi",
@@ -268,31 +268,31 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 106
+   "ms": 495
   },
   {
    "id": "eurosd",
    "status": "ok",
    "count": 6,
-   "latest": "2026-12-18T10:10:54Z",
+   "latest": "2026-12-19T07:57:59Z",
    "error": null,
-   "ms": 561
+   "ms": 508
   },
   {
    "id": "savunmasanayist",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-18T13:36:49Z",
+   "latest": "2026-12-19T10:24:22Z",
    "error": null,
-   "ms": 897
+   "ms": 759
   },
   {
    "id": "defensehere",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-18T17:52:35Z",
+   "latest": "2026-12-18T20:07:21Z",
    "error": null,
-   "ms": 2107
+   "ms": 1611
   }
  ],
  "trending": [
@@ -302,27 +302,75 @@
    "sources": 3
   },
   {
-   "term": "F-35",
-   "n": 5,
-   "sources": 3
-  },
-  {
    "term": "Europe",
    "n": 5,
-   "sources": 4
-  },
-  {
-   "term": "Sentinel",
-   "n": 4,
    "sources": 4
   },
   {
    "term": "Pentagon",
    "n": 4,
    "sources": 4
+  },
+  {
+   "term": "NATO",
+   "n": 4,
+   "sources": 3
+  },
+  {
+   "term": "Korea",
+   "n": 4,
+   "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "Then Foreign Secretary called contractor gap ’embarrassing’",
+   "link": "https://ukdefencejournal.org.uk/then-foreign-secretary-called-contractor-gap-embarrassing/",
+   "date": "2026-12-19T11:00:41Z",
+   "desc": "Jack Straw, then Foreign Secretary, pressed in 2006 for the government to regulate British private military and security companies, calling the lack of controls over their overseas work a potentially embarrassing anomaly",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "MI5 ‘pressure’ encouraged BBC to scale back staff vetting",
+   "link": "https://ukdefencejournal.org.uk/mi5-pressure-encouraged-bbc-to-scale-back-staff-vetting/",
+   "date": "2026-12-19T10:49:08Z",
+   "desc": "Pressure from the Security Service forced the BBC to cut back the number and types of staff it vetted in 1960, a Cabinet Office review of the corporation’s files found, according to Cabinet Office papers released at the ",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "NATO and EU meet on Russian hostile activity",
+   "link": "https://ukdefencejournal.org.uk/nato-and-eu-meet-on-russian-hostile-activity/",
+   "date": "2026-12-19T10:40:51Z",
+   "desc": "NATO and the European Union held an informal joint meeting of the North Atlantic Council and the EU’s Political and Security Committee on Russia’s malign activity on 15 December, according to NATO . The meeting was co-ch",
+   "img": null,
+   "source": "ukdj"
+  },
+  {
+   "title": "Brezilya 16 Adet Daha Gripen-E Savaş Uçağı Alıyor",
+   "link": "https://www.savunmasanayist.com/brezilya-16-adet-daha-gripen-e-savas-ucagi-aliyor/",
+   "date": "2026-12-19T10:24:22Z",
+   "desc": "Brezilya, Saab ile 16 adet ilave Gripen E savaş uçağı için 2,1 milyar dolarlık sözleşme değişikliği imzaladı. Yeni uçakların Brezilya’da Embraer tarafından monte edilmesi planlanırken ülkenin toplam Gripen siparişi 52’ye",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2020/08/Gripen-min.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "ASELSAN TOLUN-F’den Tek Atışta 4 Vuruş",
+   "link": "https://www.savunmasanayist.com/aselsan-tolun-fden-tek-atista-4-vurus/",
+   "date": "2026-12-19T08:37:56Z",
+   "desc": "ASELSAN, parçacık tesirli harp başlığına sahip TOLUN F mühimmatının F-16 savaş uçağından dörtlü salvo atışını başarıyla gerçekleştirdi. SADAK 4T Çoklu Taşıma Salanı ile çoklu angajman kabiliyeti kazanan TOLUN F mühimmatl",
+   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/ASELSAN-TOLUN-F.jpg",
+   "source": "savunmasanayist"
+  },
+  {
+   "title": "Raytheon Supplies Mobile Patriot Units to Germany",
+   "link": "https://euro-sd.com/2026/12/news/industry-news/55014/raytheon-patriot/",
+   "date": "2026-12-19T07:57:59Z",
+   "desc": "The U.S. defense contractor Raytheon, a subsidiary of RTX, has received a contract worth $1.9 billion (1.8 billion euros) to … mehr... The post Raytheon Supplies Mobile Patriot Units to Germany appeared first on European",
+   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Patriot-Werfer-Courtesy-Photo-_Allied-Joint-Force-Command-Naples-Photo-by-Kevin-Schrief--300x201.jpg",
+   "source": "eurosd"
+  },
   {
    "title": "CSO Schiess Celebrates Space Force’s 7th Birthday with Big Plans for ’27",
    "link": "https://www.airandspaceforces.com/cso-schiess-space-force-7th-birthday-plans-2027/",
@@ -372,6 +420,14 @@
    "source": "twz"
   },
   {
+   "title": "Romania and Turkey Scrambled F-16s Four Times in One Day After Black Sea Radar Contacts",
+   "link": "https://theaviationist.com/2026/12/18/romania-turkey-scrambled-f-16s-four-times/",
+   "date": "2026-12-18T22:09:16Z",
+   "desc": "Four separate episodes involving unidentified aerial targets were reported near Romania’s Black Sea coast on Dec. 18, including one in which two targets entered Romanian airspace, triggering repeated fighter scrambles an",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Romania-F-16-Drone-Alert-1.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
    "link": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
    "date": "2026-12-18T21:39:15Z",
@@ -404,12 +460,28 @@
    "source": "defensenews"
   },
   {
+   "title": "KM Havacılık, ilk üretimini 2028’in ilk çeyreğinde gerçekleştirecek",
+   "link": "https://defensehere.com/tr/km-havacilik-ilk-uretimini-2028in-ilk-ceyreginde-gerceklestirecek/",
+   "date": "2026-12-18T20:07:21Z",
+   "desc": "Kahramanmaraş’ın savunma ve havacılık sanayisinde önemli bir üretim merkezi haline gelmesini amaçlayan KM Havacılık yatırımında çalışmalar devam ediyor. KMTSO ile TUSAŞ işbirliğinde hayata geçirilen proje kapsamında, Kah",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/AA-20261218-43397366-43397365-KM_HAVACILIK_ILK_URETIMINI_2028IN_ILK_CEYREGINDE_GERCEKLESTIRMEYI_HEDEFLIYOR.jpg",
+   "source": "defensehere"
+  },
+  {
    "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
    "link": "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/",
    "date": "2026-12-18T20:00:00Z",
    "desc": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. ",
    "img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/05/9620068-scaled-e1787768503338-1024x577.jpg",
    "source": "breakingdefense"
+  },
+  {
+   "title": "Kolombiya ve Ukrayna’dan İHA karşıtı kalkan işbirliği",
+   "link": "https://defensehere.com/tr/kolombiya-ve-ukraynadan-iha-karsiti-kalkan-isbirligi/",
+   "date": "2026-12-18T19:59:20Z",
+   "desc": "Kolombiya Cumhurbaşkanı Abelardo de la Espriella, Ukrayna Devlet Başkanı Volodimir Zelenskiy ile gerçekleştirdiği telefon görüşmesinde, İHA karşıtı savunma sistemi geliştirilmesine yönelik işbirliğini ele aldı. De la Esp",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "When high-density edge computing requires a different thermal-management approach",
@@ -426,6 +498,14 @@
    "desc": "German defense contractor Rheinmetall says it is prepared to establish a new shipyard in Florida to build GMF140 frigates if the U.S. Navy agrees to buy them. The announcement underscores increasingly intense internation",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/gmf140-shipyard-us-shipyard-tampa-Rheinmetall.jpg?quality=85",
    "source": "twz"
+  },
+  {
+   "title": "Brezilya, 16 adet daha Gripen E savaş uçağı alıyor: Toplam sipariş 52’ye yükseldi",
+   "link": "https://defensehere.com/tr/brezilya-16-adet-daha-gripen-e-savas-ucagi-aliyor-toplam-siparis-52ye-yukseldi/",
+   "date": "2026-12-18T18:04:25Z",
+   "desc": "İsveçli savunma ve havacılık şirketi Saab ile Brezilyalı havacılık şirketi Embraer , Brezilya Hava Kuvvetlerinin (FAB) savaş uçağı filosunu genişletmek amacıyla Gripen programında yeni bir aşamaya geçti. Saab, Brezilya F",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/Embraer-and-Saab-Advance-Agreement-for-production-of-additional-Gripen-fighters-2.jpeg",
+   "source": "defensehere"
   },
   {
    "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
@@ -572,28 +652,12 @@
    "source": "defensehere"
   },
   {
-   "title": "Almanya’dan Rheinmetall’e 1 milyar avroyu aşan mühimmat siparişi",
-   "link": "https://defensehere.com/tr/almanyadan-rheinmetalle-1-milyar-avroyu-asan-muhimmat-siparisi/",
-   "date": "2026-12-18T15:02:50Z",
-   "desc": "Alman Silahlı Kuvvetleri (Bundeswehr), savunma sanayisi şirketi Rheinmetall’e 1 milyar avroyu aşan değerde 155 milimetrelik topçu mühimmatı siparişi verdi. Rheinmetall tarafından yapılan açıklamaya göre sipariş, 20 Hazir",
-   "img": "https://defensehere.com/wp-content/uploads/2026/12/images.jpeg",
-   "source": "defensehere"
-  },
-  {
    "title": "Sweden’s French-designed frigates to get Bofors guns",
    "link": "https://ukdefencejournal.org.uk/swedens-french-designed-frigates-to-get-bofors-guns/",
    "date": "2026-12-18T15:00:11Z",
    "desc": "BAE Systems has been awarded a contract by Naval Group for eight naval gun systems for Sweden’s new Luleå-class frigates, made up of four Bofors 57Mk3 and four Bofors 40Mk4 mounts, enough for one of each on every ship in",
    "img": null,
    "source": "ukdj"
-  },
-  {
-   "title": "IDEF 2027 Defenders of Tomorrow iş birliği protokolü imzalandı",
-   "link": "https://defensehere.com/tr/idef-2027-defenders-of-tomorrow-is-birligi-protokolu-imzalandi/",
-   "date": "2026-12-18T14:36:38Z",
-   "desc": "Teknopark İstanbul tarafından düzenlenen HASAT 2026 etkinliği kapsamında, IDEF 2027 bünyesinde hayata geçirilecek Defenders of Tomorrow (D.O.T.) girişimcilik alanına ilişkin iş birliği protokolü imzalandı. Protokol, Savu",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Brazil to buy 16 more Gripens in $2.1B deal",
@@ -628,20 +692,12 @@
    "source": "breakingdefense"
   },
   {
-   "title": "İkinci Duyurdu: SİPER Ailesinde Seri Üretim ve Yeni Kabiliyet",
+   "title": "Murat İkinci Duyurdu: SİPER Ailesinde Seri Üretim ve Yeni Kabiliyet",
    "link": "https://www.savunmasanayist.com/ikinci-duyurdu-siper-ailesinde-seri-uretim-ve-yeni-kabiliyet/",
    "date": "2026-12-18T13:36:49Z",
    "desc": "ROKETSAN Genel Müdürü Murat İkinci, SİPER ailesinden BLOK 1’in kalifikasyonunun tamamlandığını ve uzun süredir seri üretimde olduğunu açıkladı. İkinci, SİPER BLOK 2’nin de çok kısa bir süre içinde seri üretime geçeceğini",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/06/s2.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "Almanya’da AB misyonu kapsamında eğitilen Ukraynalı asker sayısı 30 bini aştı",
-   "link": "https://defensehere.com/tr/almanyada-ab-misyonu-kapsaminda-egitilen-ukraynali-asker-sayisi-30-bini-asti/",
-   "date": "2026-12-18T13:29:11Z",
-   "desc": "Almanya’da Avrupa Birliği (AB) Ukrayna Askeri Yardım Misyonu (EUMAM Ukraine) kapsamında bugüne kadar 30 binden fazla Ukraynalı askere eğitim verildi. Alman Silahlı Kuvvetlerinin (Bundeswehr) Özel Eğitim Komutanlığından y",
-   "img": null,
-   "source": "defensehere"
   },
   {
    "title": "Pentagon warned Britain off lobbying for Rolls-Royce engine",
@@ -676,6 +732,14 @@
    "source": "defensenews"
   },
   {
+   "title": "Boeing Australia Ready to Start MQ-28 Production in 2027",
+   "link": "https://theaviationist.com/2026/12/18/boeing-australia-mq-28-production-in-2027/",
+   "date": "2026-12-18T12:39:23Z",
+   "desc": "Boeing completed a new 10,000 square meters MQ-28 Production Facility in Australia, where production of the Ghost Bat is planned to begin in early 2027. Boeing Australia has announced on Dec. 17, 2026 , the completion of",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/07/9774108.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "No date for restarting exercises cut this year",
    "link": "https://ukdefencejournal.org.uk/no-date-for-restarting-exercises-cut-this-year/",
    "date": "2026-12-18T12:00:26Z",
@@ -698,30 +762,6 @@
    "desc": "Türkiye’nin Eurofighter Typhoon tedarik süreci kapsamında Birleşik Krallık’ta eğitim gören ikinci Türk pilot, ilk yalnız uçuşunu başarıyla tamamladı. Türkiye’nin Eurofighter Typhoon savaş uçağı tedarik sürecine yönelik e",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/09/eurofighter-ingiltere-pilot-egitim.jpg",
    "source": "savunmasanayist"
-  },
-  {
-   "title": "BAE wins US Army deal to upgrade Hercules recovery vehicles",
-   "link": "https://ukdefencejournal.org.uk/bae-wins-us-army-deal-to-upgrade-hercules-recovery-vehicles/",
-   "date": "2026-12-18T11:00:30Z",
-   "desc": "BAE Systems has received a $136.8 million contract from the US Army to upgrade fielded M88A2 HERCULES armoured recovery vehicles, the only operational vehicle able to recover the M1 Abrams tank, according to the company ",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "No plan to hand Army Wildcats to the Fleet Air Arm",
-   "link": "https://ukdefencejournal.org.uk/no-plan-to-hand-army-wildcats-to-the-fleet-air-arm/",
-   "date": "2026-12-18T11:00:11Z",
-   "desc": "There are no plans to convert any of the British Army’s Wildcat AH1 helicopters to the Royal Navy’s HMA2 standard for the Fleet Air Arm once they start leaving service from 2027, according to an answer given in Parliamen",
-   "img": null,
-   "source": "ukdj"
-  },
-  {
-   "title": "Babcock picks Devonport to build Patria 6×6 armoured vehicle",
-   "link": "https://ukdefencejournal.org.uk/babcock-picks-devonport-to-build-patria-6x6-armoured-vehicle/",
-   "date": "2026-12-18T10:41:52Z",
-   "desc": "Babcock intends to build the Patria 6×6 armoured vehicle at Devonport Royal Dockyard, where it built more than 700 Jackals for the British Army, subject to contract and approvals under the Common Armoured Vehicle System ",
-   "img": null,
-   "source": "ukdj"
   },
   {
    "title": "Enforce Tac 2027 combines growth with new momentum",
@@ -972,6 +1012,14 @@
    "source": "savunmasanayist"
   },
   {
+   "title": "Leonardo Team Up With Babcock to Offer M-346 for UK Jet Trainer Requirement",
+   "link": "https://theaviationist.com/2026/12/17/leonardo-babcock-m346-uk/",
+   "date": "2026-12-17T10:33:31Z",
+   "desc": "Leonardo and UK firm Babcock have signed an MoU setting out a joint bid for the UK’s new jet trainer requirement, offering the M-346 Block 20 for advanced pilot training and for the Red Arrows display team. New productio",
+   "img": "https://theaviationist.com/wp-content/uploads/2026/12/m346ukbid_1.jpg",
+   "source": "aviationist"
+  },
+  {
    "title": "Forecast: Israel defence market data (2026-2035)",
    "link": "https://www.airforce-technology.com/features/forecast-israel-defence-market-data-2026-2035/",
    "date": "2026-12-17T10:26:46Z",
@@ -1018,14 +1066,6 @@
    "desc": "Uncertainty about the second Trump administration’s commitment to European security has triggered an intense debate about how a Europeanized NATO should fight with limited or no American support. If Europeans can retain ",
    "img": null,
    "source": "warontherocks"
-  },
-  {
-   "title": "Sentinel’de Fatura Kabardı: 185 Milyar Dolar",
-   "link": "https://www.savunmasanayist.com/sentinelde-fatura-kabardi-185-milyar-dolar/",
-   "date": "2026-12-17T07:27:38Z",
-   "desc": "ABD’nin yeni nesil kıtalararası balistik füze programı Sentinel’in maliyet tahmini, 2020’deki 77,7 milyar dolarlık ilk öngörünün iki katını aşarak 185 milyar dolara çıktı. Maliyetlerin yasal eşiği aşması üzerine Pentagon",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Sentinel-Northrop-Grumman.jpg",
-   "source": "savunmasanayist"
   },
   {
    "title": "Defense Business Brief: 1:1 with the Army’s chief weapons buyer",
@@ -1172,14 +1212,6 @@
    "source": "rand"
   },
   {
-   "title": "Cumhurbaşkanı Erdoğan: F-35 Meselesi Ayrı, KAAN Ayrı",
-   "link": "https://www.savunmasanayist.com/cumhurbaskani-erdogan-f-35-meselesi-ayri-kaan-ayri/",
-   "date": "2026-12-16T14:13:37Z",
-   "desc": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD’den F-35 savaş uçağı tedarikinin milli muharip uçak KAAN’ı ve diğer kritik savunma sanayii projelerini etkilemeyeceğini söyledi. Miami’deki G20 Liderler Zirvesi dönüşünde gazetecil",
-   "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/12/Turk-F-35.jpg",
-   "source": "savunmasanayist"
-  },
-  {
    "title": "US breaks cover with Elite 8 defence revolution",
    "link": "https://www.airforce-technology.com/features/us-breaks-cover-with-elite-8-defence-revolution/",
    "date": "2026-12-16T13:17:12Z",
@@ -1201,14 +1233,6 @@
    "date": "2026-12-16T11:23:52Z",
    "desc": "SK Group, through its subsidiary IWI (Israel Weapon Industries), has completed a strategic investment in Swarmly, a leading European developer … mehr... The post SK Group Makes Strategic Investment in Swarmly appeared fi",
    "img": "https://euro-sd.com/wp-content/uploads/2026/12/Swarmly-H12-Poseidon-credit-Swarmly-Kopie-300x170.jpg",
-   "source": "eurosd"
-  },
-  {
-   "title": "Global Ordnance Holdings Acquires AG3 Labs",
-   "link": "https://euro-sd.com/2026/12/news/industry-news/54979/global-ordnance-ag3-labs/",
-   "date": "2026-12-16T09:49:20Z",
-   "desc": "Acquisition adds U.S.-built attritable aircraft, swarm software, and mesh networking as the Pentagon moves to buy more than 200,000 small … mehr... The post Global Ordnance Holdings Acquires AG3 Labs appeared first on Eu",
-   "img": "https://euro-sd.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-9.53.04-AM-834x1024-Kopie-300x155.jpg",
    "source": "eurosd"
   },
   {
@@ -1425,30 +1449,6 @@
    "date": "2026-12-13T17:39:28Z",
    "desc": "CCTV’s report from Zhuhai Airshow provides clearer footage of the manned tiltrotor’s flight testing, which has apparently been undergoing for some time, and reveals some interesting differences from earlier unofficial im",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/China-Tiltrotor-Zhuhai-1.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "F-15EX Eagle II Tasks YFQ-44 CCA to Fire AIM-120 at Live Target for the First Time",
-   "link": "https://theaviationist.com/2026/12/12/f-15ex-eagle-ii-tasks-yfq-44-cca-to-fire-aim-120/",
-   "date": "2026-12-12T19:18:27Z",
-   "desc": "During the Emerald Flag test event, an F-15EX Eagle II, with USAF Chief of Staff Gen Ken Wilsbach on board, teamed with and tasked a YFQ-44 Fury to fire an AIM-120 at a live target for the first time ever. As previously ",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/CCA_Emerald_Flag_261209-F-GA295-5020.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "First Tiger Mk III Prototype Begins Flight Trials",
-   "link": "https://theaviationist.com/2026/12/12/first-tiger-mk-iii-prototype-begins-flight-trials/",
-   "date": "2026-12-12T18:37:12Z",
-   "desc": "Airbus Helicopters has begun flight testing the upgraded Tiger, featuring new sensors, avionics, electronic warfare systems and weapons for the French and Spanish armies. The first Tiger Mark III (Mk III) helicopter prot",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/Tiger-MkIII-Upgrade-1-scaled.jpg",
-   "source": "aviationist"
-  },
-  {
-   "title": "USAF Awards Seven Contracts for MQ-9 Reaper Successor Program",
-   "link": "https://theaviationist.com/2026/12/11/usaf-contracts-mq-9-reaper-successor-mma/",
-   "date": "2026-12-11T22:24:34Z",
-   "desc": "Partnering with the Defense Innovation Unit, the Air Force has awarded contracts to seven companies to develop prototypes of low-cost, modular drones for ISR and strike that can also carry missiles like the JASSM and LRA",
-   "img": "https://theaviationist.com/wp-content/uploads/2026/12/USAF-Reaper-Replacement-MMA-1-.jpg",
    "source": "aviationist"
   },
   {
