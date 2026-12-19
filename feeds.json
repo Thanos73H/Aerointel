@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:45:51Z",
+ "generated": "2026-12-19T05:50:09Z",
  "sources": [
   {
    "id": "defensenews",
@@ -186,9 +186,9 @@
    "id": "defensenews",
    "status": "ok",
    "count": 10,
-   "latest": "2026-12-18T20:13:53Z",
+   "latest": "2026-12-19T02:14:00Z",
    "error": null,
-   "ms": 112
+   "ms": 151
   },
   {
    "id": "breakingdefense",
@@ -196,23 +196,23 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 157
+   "ms": 126
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-18T23:22:24Z",
+   "latest": "2026-12-19T01:48:54Z",
    "error": null,
-   "ms": 83
+   "ms": 483
   },
   {
    "id": "afmag",
    "status": "ok",
    "count": 9,
-   "latest": "2026-12-18T20:40:47Z",
+   "latest": "2026-12-19T03:04:06Z",
    "error": null,
-   "ms": 316
+   "ms": 392
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 141
+   "ms": 118
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-18T23:20:00Z",
+   "latest": "2026-12-19T02:00:03Z",
    "error": null,
-   "ms": 225
+   "ms": 190
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 161
+   "ms": 485
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 150
+   "ms": 198
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-18T16:38:51Z",
    "error": null,
-   "ms": 851
+   "ms": 1275
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-17T01:03:32Z",
    "error": null,
-   "ms": 77
+   "ms": 139
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 240
+   "ms": 106
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-18T10:10:54Z",
    "error": null,
-   "ms": 199
+   "ms": 561
   },
   {
    "id": "savunmasanayist",
@@ -284,14 +284,15 @@
    "count": 10,
    "latest": "2026-12-18T13:36:49Z",
    "error": null,
-   "ms": 567
+   "ms": 897
   },
   {
    "id": "defensehere",
-   "status": "error",
-   "count": 0,
-   "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 166"
+   "status": "ok",
+   "count": 10,
+   "latest": "2026-12-18T17:52:35Z",
+   "error": null,
+   "ms": 2107
   }
  ],
  "trending": [
@@ -316,12 +317,44 @@
    "sources": 4
   },
   {
-   "term": "Korea",
+   "term": "Pentagon",
    "n": 4,
    "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "CSO Schiess Celebrates Space Force’s 7th Birthday with Big Plans for ’27",
+   "link": "https://www.airandspaceforces.com/cso-schiess-space-force-7th-birthday-plans-2027/",
+   "date": "2026-12-19T03:04:06Z",
+   "desc": "Chief of Space Operations Gen. Douglas A. Schiess shared a birthday message with Guardians in advance of the Dec. 20 anniversary of the Space Force’s founding, praising their efforts in 2026 and promising “a lot to look ",
+   "img": "https://www.airandspaceforces.com/app/uploads/2026/12/10144715-scaled-900x600.jpg",
+   "source": "afmag"
+  },
+  {
+   "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+   "link": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+   "date": "2026-12-19T02:14:00Z",
+   "desc": "ORANGE COUNTY, Va. — L3Harris Technologies broke ground Friday on a more than $1 billion expansion of its solid rocket motor campus, a project the company says will triple manufacturing of critical defense munitions to m",
+   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/Virginia-VAPF_Dec26_1220.jpg",
+   "source": "defensenews"
+  },
+  {
+   "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
+   "link": "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+   "date": "2026-12-19T02:00:03Z",
+   "desc": "Nestled between Lithuania and Poland and strategically located on the Baltic Sea, the Russian exclave of Kaliningrad has become the focus of growing concern in Europe . A large surge of Russian cargo flights there has ra",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/GettyImages-1036674168.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo",
+   "link": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
+   "date": "2026-12-19T01:48:54Z",
+   "desc": "CULPEPER, Virginia — Eighty miles away from the Capitol, where lawmakers were at risk of fumbling a decades-long streak of passing the annual defense bills, seven shovels tossed dirt into the air at L3Harris’s newest eff",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/18/Screenshot_2026_12_18_at_8.43.18PM/large.png",
+   "source": "defenseone"
+  },
   {
    "title": "Army’s divers are putting underwater robots to work",
    "link": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
@@ -403,6 +436,22 @@
    "source": "defensenews"
   },
   {
+   "title": "Almanya, Leopard tanklarının üreticisi KNDS’nin yüzde 50 hissesini 6,6 milyar avroya alıyor",
+   "link": "https://defensehere.com/tr/almanya-leopard-tanklarinin-ureticisi-kndsnin-yuzde-50-hissesini-66-milyar-avroya-aliyor/",
+   "date": "2026-12-18T17:52:35Z",
+   "desc": "Almanya federal hükümeti, Alman Kalkınma Bankası (KfW) aracılığıyla KNDS NV ‘nin yüzde 50 hissesini satın almak üzere sözleşme imzaladı. Almanya Federal Savunma Bakanlığından (BMVg) yapılan açıklamada, federal hükümet ad",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/Foto_KNDS_LEOPARD_2_A_RC_3_0_2_06d28b1f47-1024x790-1.jpg",
+   "source": "defensehere"
+  },
+  {
+   "title": "BİK Genel Müdürü Çay’dan “malenformasyon” uyarısı",
+   "link": "https://defensehere.com/tr/bik-genel-muduru-caydan-malenformasyon-uyarisi/",
+   "date": "2026-12-18T17:42:20Z",
+   "desc": "Basın İlan Kurumu (BİK) Genel Müdürü Abdülkadir Çay, Ondokuz Mayıs Üniversitesi İletişim Fakültesi tarafından Samsun’da düzenlenen “Dijital Dönüşüm ve Dezenformasyon ile Mücadele” seminerinde dijitalleşmenin medya üzerin",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
    "link": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
    "date": "2026-12-18T17:36:40Z",
@@ -417,6 +466,14 @@
    "desc": "Ukraine launched a new attack on the Kerch Bridge . The Friday morning strike briefly halted rail traffic across the key span linking occupied Crimea and Russia, according to Russian authorities. Satellite imagery circul",
    "img": "https://www.twz.com/wp-content/uploads/2026/12/Kerch-Bridge-satellite.jpg?quality=85",
    "source": "twz"
+  },
+  {
+   "title": "Thales, Hollanda’ya ilave GM200 MM/C radarları tedarik edecek",
+   "link": "https://defensehere.com/tr/thales-hollandaya-ilave-gm200-mm-c-radarlari-tedarik-edecek/",
+   "date": "2026-12-18T17:18:15Z",
+   "desc": "Thales, Hollanda Kraliyet Hava Kuvvetlerine ilave GM200 MM/C radar sistemleri tedarik etmek üzere Hollanda Savunma Bakanlığı bünyesindeki Malzeme ve Bilgi Teknolojileri Komutanlığı (COMMIT) ile sözleşme imzaladı. Şirket,",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Cabinet wanted next deterrent ‘totally independent’ of US",
@@ -459,6 +516,14 @@
    "source": "defensenews"
   },
   {
+   "title": "QFI, Ukrayna için 10 bin Linza 3.0 İHA’nın üretimini planlanandan önce tamamladı",
+   "link": "https://defensehere.com/tr/qfi-ukrayna-icin-10-bin-linza-3-0-ihanin-uretimini-planlanandan-once-tamamladi/",
+   "date": "2026-12-18T16:09:42Z",
+   "desc": "Quantum Systems ile Frontline Robotics’in Almanya-Ukrayna ortak girişimi Quantum Frontline Industries (QFI), Ukrayna için sipariş edilen 10 bin adet Linza 3.0 çok maksatlı insansız hava aracının üretimini 10 ayda tamamla",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
    "link": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/",
    "date": "2026-12-18T15:51:34Z",
@@ -475,6 +540,22 @@
    "source": "breakingdefense"
   },
   {
+   "title": "KONGSBERG, Kanada’nın mayın karşı tedbirleri programı için sonar sistemi tedarik edecek",
+   "link": "https://defensehere.com/tr/kongsberg-kanadanin-mayin-karsi-tedbirleri-programi-icin-sonar-sistemi-tedarik-edecek/",
+   "date": "2026-12-18T15:30:44Z",
+   "desc": "KONGSBERG, Dominion Dynamics tarafından Kanada Kraliyet Donanması için geliştirilen insansız mayın karşı tedbirleri sisteminde kullanılacak HISAS2020 sentetik açıklıklı sonar ve diğer sensörlerin tedarikçisi olarak belir",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Bayraktar TB2, 1,5 milyon uçuş saatini tamamladı",
+   "link": "https://defensehere.com/tr/bayraktar-tb2-15-milyon-ucus-saatini-tamamladi/",
+   "date": "2026-12-18T15:21:49Z",
+   "desc": "Türkiye’nin ilk milli silahlı insansız hava aracı (SİHA) Bayraktar TB2, 2014 yılında envantere girmesinden bu yana 1,5 milyon uçuş saatini aştı. Baykar tarafından yapılan açıklamada, farklı coğrafyalarda ve zorlu harekât",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
    "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
    "link": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
    "date": "2026-12-18T15:09:00Z",
@@ -483,12 +564,36 @@
    "source": "breakingdefense"
   },
   {
+   "title": "Alman savunma şirketi Rheinmetall, ABD’de tersane kurmak için mutabakat zaptı imzaladı",
+   "link": "https://defensehere.com/tr/alman-savunma-sirketi-rheinmetall-abdde-tersane-kurmak-icin-mutabakat-zapti-imzaladi/",
+   "date": "2026-12-18T15:06:57Z",
+   "desc": "Alman savunma sanayisi şirketi Rheinmetall, ABD’deki iştiraki American Rheinmetall aracılığıyla Florida eyaletinde faaliyet gösteren liman işletmecisi Port Tampa Bay ortaklığında yeni bir tersane kurmayı planlıyor. Düsse",
+   "img": null,
+   "source": "defensehere"
+  },
+  {
+   "title": "Almanya’dan Rheinmetall’e 1 milyar avroyu aşan mühimmat siparişi",
+   "link": "https://defensehere.com/tr/almanyadan-rheinmetalle-1-milyar-avroyu-asan-muhimmat-siparisi/",
+   "date": "2026-12-18T15:02:50Z",
+   "desc": "Alman Silahlı Kuvvetleri (Bundeswehr), savunma sanayisi şirketi Rheinmetall’e 1 milyar avroyu aşan değerde 155 milimetrelik topçu mühimmatı siparişi verdi. Rheinmetall tarafından yapılan açıklamaya göre sipariş, 20 Hazir",
+   "img": "https://defensehere.com/wp-content/uploads/2026/12/images.jpeg",
+   "source": "defensehere"
+  },
+  {
    "title": "Sweden’s French-designed frigates to get Bofors guns",
    "link": "https://ukdefencejournal.org.uk/swedens-french-designed-frigates-to-get-bofors-guns/",
    "date": "2026-12-18T15:00:11Z",
    "desc": "BAE Systems has been awarded a contract by Naval Group for eight naval gun systems for Sweden’s new Luleå-class frigates, made up of four Bofors 57Mk3 and four Bofors 40Mk4 mounts, enough for one of each on every ship in",
    "img": null,
    "source": "ukdj"
+  },
+  {
+   "title": "IDEF 2027 Defenders of Tomorrow iş birliği protokolü imzalandı",
+   "link": "https://defensehere.com/tr/idef-2027-defenders-of-tomorrow-is-birligi-protokolu-imzalandi/",
+   "date": "2026-12-18T14:36:38Z",
+   "desc": "Teknopark İstanbul tarafından düzenlenen HASAT 2026 etkinliği kapsamında, IDEF 2027 bünyesinde hayata geçirilecek Defenders of Tomorrow (D.O.T.) girişimcilik alanına ilişkin iş birliği protokolü imzalandı. Protokol, Savu",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Brazil to buy 16 more Gripens in $2.1B deal",
@@ -529,6 +634,14 @@
    "desc": "ROKETSAN Genel Müdürü Murat İkinci, SİPER ailesinden BLOK 1’in kalifikasyonunun tamamlandığını ve uzun süredir seri üretimde olduğunu açıkladı. İkinci, SİPER BLOK 2’nin de çok kısa bir süre içinde seri üretime geçeceğini",
    "img": "http://www.savunmasanayist.com/wp-content/uploads/2026/06/s2.jpg",
    "source": "savunmasanayist"
+  },
+  {
+   "title": "Almanya’da AB misyonu kapsamında eğitilen Ukraynalı asker sayısı 30 bini aştı",
+   "link": "https://defensehere.com/tr/almanyada-ab-misyonu-kapsaminda-egitilen-ukraynali-asker-sayisi-30-bini-asti/",
+   "date": "2026-12-18T13:29:11Z",
+   "desc": "Almanya’da Avrupa Birliği (AB) Ukrayna Askeri Yardım Misyonu (EUMAM Ukraine) kapsamında bugüne kadar 30 binden fazla Ukraynalı askere eğitim verildi. Alman Silahlı Kuvvetlerinin (Bundeswehr) Özel Eğitim Komutanlığından y",
+   "img": null,
+   "source": "defensehere"
   },
   {
    "title": "Pentagon warned Britain off lobbying for Rolls-Royce engine",
@@ -795,14 +908,6 @@
    "source": "twz"
   },
   {
-   "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
-   "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
-   "date": "2026-12-17T18:45:00Z",
-   "desc": "PARIS — The European Union’s flagship defense research and development fund plans to allocate €1 billion (US$1.1 billion) in 2027 for projects that include an electromagnetic railgun, high-power laser weapons and trackin",
-   "img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2298941433.jpg",
-   "source": "defensenews"
-  },
-  {
    "title": "Regulation Tightened and Gun Deaths Fell. Now Rules Are Looser. Will the Toll Grow Again?",
    "link": "https://www.rand.org/pubs/commentary/2026/12/regulation-tightened-and-gun-deaths-fell-now-rules.html",
    "date": "2026-12-17T18:35:00Z",
@@ -1027,14 +1132,6 @@
    "source": "afmag"
   },
   {
-   "title": "Oil Tankers Face New Threat In Northern Persian Gulf",
-   "link": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
-   "date": "2026-12-16T20:11:44Z",
-   "desc": "Iran struck a crude oil tanker deep in the northern Persian Gulf, far from the Strait of Hormuz, as drones also hit tankers loading at Iraq’s Basrah oil port. While Iran has repeatedly struck ships in and around the Stra",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/AttackedIraqTankerSumer.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "Skyranger 35: Rheinmetall Delivers to International Customers",
    "link": "https://euro-sd.com/2026/12/news/land/54988/skyranger-35-rheinmetall/",
    "date": "2026-12-16T19:04:24Z",
@@ -1195,14 +1292,6 @@
    "source": "rusi"
   },
   {
-   "title": "Air Force Wants Special Kit to Rescue C-130s Stuck in Mud",
-   "link": "https://www.airandspaceforces.com/air-force-wants-de-bogging-kit-for-air-crew-recovery-of-c-130s/",
-   "date": "2026-12-15T22:16:39Z",
-   "desc": "The Air Force wants to equip C-130 aircrews with a lightweight self-recovery system designed to free aircraft mired in the soft soil of expeditionary airstrips—without heavy equipment. The C-130 Hercules and its variants",
-   "img": "https://www.airandspaceforces.com/app/uploads/2024/08/240804-F-QE874-1128-900x600.jpeg",
-   "source": "afmag"
-  },
-  {
    "title": "Realists at Odds: The Greatest Family Feud in International Affairs",
    "link": "https://warontherocks.com/realists-at-odds-the-greatest-family-feud-in-international-affairs/",
    "date": "2026-12-15T21:05:50Z",
@@ -1296,14 +1385,6 @@
    "date": "2026-12-14T22:00:00Z",
    "desc": "The Trump administration will give hiring preference to former federal employees laid off as a result of the president's February 2025 executive order, as part of a settlement in a lawsuit challenging those removals. The",
    "img": "https://cdn.defenseone.com/media/img/cd/2026/12/14/trump_6-1/large.png",
-   "source": "defenseone"
-  },
-  {
-   "title": "PACOM, state of Hawaii using AI to detect potential biothreats",
-   "link": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
-   "date": "2026-12-14T21:40:22Z",
-   "desc": "KO OLINA, Hawaii —U.S. Pacific Command and the Hawaii governor’s office are piloting a biodefense program that uses artificial intelligence tools “to monitor air quality and wastewater for pathogens,” Adm. Samuel Paparo ",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/14/8830684_1/large.jpg",
    "source": "defenseone"
   },
   {
