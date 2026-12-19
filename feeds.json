@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:15:21Z",
+ "generated": "2026-12-19T00:45:51Z",
  "sources": [
   {
    "id": "defensenews",
@@ -188,7 +188,7 @@
    "count": 10,
    "latest": "2026-12-18T20:13:53Z",
    "error": null,
-   "ms": 103
+   "ms": 112
   },
   {
    "id": "breakingdefense",
@@ -196,15 +196,15 @@
    "count": 12,
    "latest": "2026-12-18T20:00:00Z",
    "error": null,
-   "ms": 89
+   "ms": 157
   },
   {
    "id": "defenseone",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-17T20:32:11Z",
+   "latest": "2026-12-18T23:22:24Z",
    "error": null,
-   "ms": 100
+   "ms": 83
   },
   {
    "id": "afmag",
@@ -212,7 +212,7 @@
    "count": 9,
    "latest": "2026-12-18T20:40:47Z",
    "error": null,
-   "ms": 107
+   "ms": 316
   },
   {
    "id": "airforcetech",
@@ -220,15 +220,15 @@
    "count": 10,
    "latest": "2026-12-18T16:37:50Z",
    "error": null,
-   "ms": 86
+   "ms": 141
   },
   {
    "id": "twz",
    "status": "ok",
    "count": 12,
-   "latest": "2026-12-18T18:59:12Z",
+   "latest": "2026-12-18T23:20:00Z",
    "error": null,
-   "ms": 82
+   "ms": 225
   },
   {
    "id": "warontherocks",
@@ -236,7 +236,7 @@
    "count": 12,
    "latest": "2026-12-18T20:15:51Z",
    "error": null,
-   "ms": 110
+   "ms": 161
   },
   {
    "id": "rand",
@@ -244,7 +244,7 @@
    "count": 9,
    "latest": "2026-12-17T18:35:00Z",
    "error": null,
-   "ms": 41
+   "ms": 150
   },
   {
    "id": "ukdj",
@@ -252,7 +252,7 @@
    "count": 10,
    "latest": "2026-12-18T16:38:51Z",
    "error": null,
-   "ms": 1095
+   "ms": 851
   },
   {
    "id": "aviationist",
@@ -260,7 +260,7 @@
    "count": 12,
    "latest": "2026-12-17T01:03:32Z",
    "error": null,
-   "ms": 157
+   "ms": 77
   },
   {
    "id": "rusi",
@@ -268,7 +268,7 @@
    "count": 12,
    "latest": "2026-12-18T00:00:00Z",
    "error": null,
-   "ms": 50
+   "ms": 240
   },
   {
    "id": "eurosd",
@@ -276,7 +276,7 @@
    "count": 6,
    "latest": "2026-12-18T10:10:54Z",
    "error": null,
-   "ms": 370
+   "ms": 199
   },
   {
    "id": "savunmasanayist",
@@ -284,14 +284,14 @@
    "count": 10,
    "latest": "2026-12-18T13:36:49Z",
    "error": null,
-   "ms": 449
+   "ms": 567
   },
   {
    "id": "defensehere",
    "status": "error",
    "count": 0,
    "latest": null,
-   "error": "ParseError: mismatched tag: line 1, column 165"
+   "error": "ParseError: mismatched tag: line 1, column 166"
   }
  ],
  "trending": [
@@ -316,12 +316,36 @@
    "sources": 4
   },
   {
-   "term": "Reaper",
+   "term": "Korea",
    "n": 4,
-   "sources": 3
+   "sources": 4
   }
  ],
  "items": [
+  {
+   "title": "Army’s divers are putting underwater robots to work",
+   "link": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
+   "date": "2026-12-18T23:22:24Z",
+   "desc": "JOINT BASE PEARL HARBOR-HICKAM, Hawaii —The Army specializes in land warfare, but it also has hundreds of vessels, and it's responsible for making sure harbors and ports are safe for those vessels to dock. To do that, th",
+   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/18/9636991/large.jpg",
+   "source": "defenseone"
+  },
+  {
+   "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+   "link": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220",
+   "date": "2026-12-18T23:20:00Z",
+   "desc": "Welcome to Bunker Talk. This is a weekend open discussion post for the best commenting crew on the net, in which we can chat about all the stuff that went on this week that we didn’t cover. We can also talk about the stu",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/9379087.jpg?quality=85",
+   "source": "twz"
+  },
+  {
+   "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
+   "link": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+   "date": "2026-12-18T21:39:15Z",
+   "desc": "The maker of a high-power microwave (HPM) system designed to defeat attacking drone swarms says the system could be active on a domestic base and shooting down unauthorized drones by Christmas. Speaking to TWZ on the sid",
+   "img": "https://www.twz.com/wp-content/uploads/2026/12/Epirus-Leonidas-deployment.jpg?quality=85",
+   "source": "twz"
+  },
   {
    "title": "Air Force Seeks To Split Emergency Ops From Larger C2 Network",
    "link": "https://www.airandspaceforces.com/air-force-seeks-to-split-emergency-ops-from-larger-c2-network/",
@@ -1019,14 +1043,6 @@
    "source": "eurosd"
   },
   {
-   "title": "Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test",
-   "link": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
-   "date": "2026-12-16T19:00:22Z",
-   "desc": "HAVOC, a lower-cost hypersonic missile from Ursa Major, got to stretch its legs again earlier this month. On December 8th, HAVOC launched from NASA’s Wallops Island test facility on Virginia’s coast. The test was paid fo",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/UMHS_MR1.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "Marshall awarded up to five-year support contract for French C-130Hs",
    "link": "https://www.airforce-technology.com/news/marshall-aerospace-france-c-130h/",
    "date": "2026-12-16T16:24:12Z",
@@ -1179,14 +1195,6 @@
    "source": "rusi"
   },
   {
-   "title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
-   "link": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
-   "date": "2026-12-15T22:53:16Z",
-   "desc": "With an ongoing and seemingly indefinite naval blockade of the Strait of Hormuz adding billions to the Navy’s current and anticipated expenditures, acting Navy Secretary Hung Cao says that medium uncrewed surface vessels",
-   "img": "https://www.twz.com/wp-content/uploads/2026/12/MUSV-Middle-East-Blockade-Saronic-Marauder-1.jpg?quality=85",
-   "source": "twz"
-  },
-  {
    "title": "Air Force Wants Special Kit to Rescue C-130s Stuck in Mud",
    "link": "https://www.airandspaceforces.com/air-force-wants-de-bogging-kit-for-air-crew-recovery-of-c-130s/",
    "date": "2026-12-15T22:16:39Z",
@@ -1305,14 +1313,6 @@
    "desc": "The lab-based demonstration marks another step toward integrating the F-35’s sensor data into the U.S. Army’s IBCS air and missile defense network, with an in-flight demonstration planned for the future. Northrop Grumman",
    "img": "https://theaviationist.com/wp-content/uploads/2026/12/9766581.jpg",
    "source": "aviationist"
-  },
-  {
-   "title": "CISA installed partially-untested cybersecurity tools at 96 agencies, watchdog finds",
-   "link": "https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/",
-   "date": "2026-12-14T21:00:00Z",
-   "desc": "The Cybersecurity and Infrastructure Security Agency’s Continuous Diagnostics and Mitigation program failed to fully test cybersecurity tools before deploying them across the 96 participating federal agencies, potentiall",
-   "img": "https://cdn.defenseone.com/media/img/cd/2026/12/14/121426CISANG-2/large.jpg",
-   "source": "defenseone"
   },
   {
    "title": "The Information Front: Ukraine Looks to Europe as Elections Near",
